@@ -18,8 +18,9 @@ curator:
   # 并发评估线程数
   max_workers: 4
 
-  # 锁定 DeepSeek 官方谷价优惠时段（只在半价 5 折时段调用 API，避开工作日高峰期 9-12 点、14-18 点，节约话费）
-  enforce_offpeak: true
+  # 关闭高峰期拦截：避免 GitHub Actions 定时队列延迟撞进高峰时段导致整天漏更；
+  # 配合 curate.yml 提前至凌晨谷时触发，平时仍享谷时半价，偶发延迟也能正常出日报
+  enforce_offpeak: false
 
 # 订阅源列表：全部严选权威纯中文媒体（涵盖时政、国际、科技、数码、财经、文娱、体育）
 feeds:

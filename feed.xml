@@ -4,14 +4,14 @@
     <title>AI 深度精选专栏 (Daily Digest)</title>
     <link>https://github.com/Kevin8k86/RSS</link>
     <description>大模型严格把关：纯中文深度好文精读 + 置顶全景日报速览</description>
-    <lastBuildDate>Sun, 13 Dec 2026 08:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:35 +0000</lastBuildDate>
     <generator>RSS AI Curator</generator>
     
     <item>
-        <title>📰 【今日全景日报】一分钟看全天下事 (12-13 版)</title>
+        <title>📰 【今日全景日报】一分钟看全天下事 (12-14 版)</title>
         <link>https://github.com/Kevin8k86/RSS</link>
-        <guid isPermaLink="false">briefing_20261213_164228_ba3f43b4</guid>
-        <pubDate>Sun, 13 Dec 2026 08:42:28 +0000</pubDate>
+        <guid isPermaLink="false">briefing_20261214_170035_be24dafd</guid>
+        <pubDate>Mon, 14 Dec 2026 09:00:35 +0000</pubDate>
         <author>AI 全能主编</author>
         <description><![CDATA[
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1e293b;">
@@ -21,41 +21,531 @@
             </div>
             <div>
                 <div>
-<h3>🌐 【国际要闻与全球焦点】</h3>
-<p><b>澳大利亚海滩恐袭案嫌疑人身份曝光：</b>悉尼邦迪海滩枪击事件嫌疑人为一对父子，曾宣誓效忠“伊斯兰国”，行凶枪支系合法持有。事发最后六分钟响起103声枪响，造成重大伤亡，澳方已启动反恐与枪支管理双重审查，社会舆论聚焦合法持枪漏洞与极端化渗透风险。</p>
-<p><b>旅日大熊猫“晓晓”“蕾蕾”明年1月回国：</b>据中日双方安排，东京上野动物园两只大熊猫将于2027年1月返回中国。此前日本民众排队送别引发关注，此次归国被视为两国濒危物种合作研究阶段性收官，后续租借安排尚未明朗，牵动双边人文交流走向。</p>
+<h3>🌐 国际要闻与全球焦点</h3>
+<p><b>澳大利亚海滩枪击案嫌疑人系父子</b>：两名嫌疑人曾宣誓效忠“伊斯兰国”，行凶枪支为合法持有。事发最后6分钟传出103声枪响，现场有人脚踢被制服的枪手发泄。案件暴露合法持枪监管漏洞，澳社会围绕反恐与枪支管控展开激烈讨论。</p>
+<p><b>以色列政坛变天，中东局势再添变数</b>：以色列政局出现重大变动，地区力量格局面临重新洗牌。分析认为，即便政府更迭，巴以冲突、伊朗核问题等深层矛盾仍难化解，中东短期内难以真正安宁，各方博弈将持续影响全球能源与安全形势。</p>
 </div>
 
 <div>
-<h3>📱 【数码与前沿科技】</h3>
-<p><b>国内手机出货量同比大跌30.7%：</b>中国信通院数据显示，2026年11月国内市场手机出货量2090.3万部，同比下降三成。业内认为换机周期拉长、补贴退坡与消费谨慎叠加所致，厂商加速押注高端与折叠屏，市场洗牌压力进一步加大。</p>
-<p><b>倍思飓风8号200W桌面充电站开售：</b>该产品自带4根伸缩线、共5C+1A接口，配备风冷散热，售价699元。多设备高功率快充需求上升，桌面充电站品类竞争加剧，国产品牌以集成化与性价比抢占办公与差旅场景。</p>
+<h3>📱 数码与前沿科技</h3>
+<p><b>三星电子将于明年3月全球首次量产HBM4E</b>：作为下一代高带宽内存，HBM4E量产将直接服务于AI算力芯片需求。此举意味着三星在存储竞赛中抢先卡位，与SK海力士、美光的竞争进入新阶段，也将影响全球AI服务器供应链的成本与产能格局。</p>
+<p><b>微软回应XBOX玩家解锁《GTA6》成就后遭封禁</b>：微软称系AI审核工具误判，已修复并解封账号。事件引发玩家对平台自动化审核机制的质疑：AI误伤正常用户时，申诉与纠错流程是否足够透明高效，成为游戏平台治理的新焦点。</p>
 </div>
 
 <div>
-<h3>💰 【商业与财经金融】</h3>
-<p><b>红杉中国投资“山姆平替”引关注：</b>虎嗅报道红杉中国出手投资对标山姆会员店的零售新势力。在会员制商超竞争白热化背景下，资本押注本土供应链与性价比路线，能否跑出全国性品牌仍待验证，行业格局或迎新变量。</p>
-<p><b>AI明星公司收入造假传闻发酵：</b>一家已完成三轮融资的AI公司被曝收入造假、项目停摆，引发创投圈对AI泡沫的讨论。与此同时微软承认自家AI不如友商股价反涨，市场更看重务实预期，AI投资正从概念狂热转向业绩检验。</p>
+<h3>💰 商业与财经金融</h3>
+<p><b>50万亿存款到期，九成又存回银行</b>：居民储蓄意愿依然强劲，资金“宁可躺着”也不愿流向消费与投资。分析指出，这反映对未来收入与资产价格的谨慎预期，低利率环境下“存款搬家”迟迟未现，内需提振与资本市场活水仍待政策发力。</p>
+<p><b>腾讯真有危机吗？</b>：围绕腾讯增长放缓、AI投入与业务边界的讨论升温。观点认为，其社交与游戏基本盘仍稳固，但短视频分流、AI竞赛与监管环境构成长期压力，能否在新技术周期中找到第二增长曲线，是市场关注的核心。</p>
 </div>
 
 <div>
-<h3>🎭 【文娱生活与社会热点】</h3>
-<p><b>《怦然心动》导演莱纳与妻子家中遇害：</b>好莱坞知名导演罗伯·莱纳与妻子被发现死于家中，警方尚未证实凶手为其子。莱纳曾执导多部经典影片，消息震动影坛，案件细节与家庭背景成为舆论焦点，后续调查备受关注。</p>
-<p><b>儿童手表“小天才圈”乱象调查：</b>澎湃调查发现，小天才手表内点赞成每日功课，形成攀比社交圈，且有商家可付费解除家长管控。未成年人社交沉迷与平台监管缺位引发家长担忧，呼吁厂商完善青少年模式与内容审核机制。</p>
+<h3>🎭 文娱生活与社会热点</h3>
+<p><b>《怦然心动》导演莱纳与妻子在家中遇害</b>：警方尚未证实凶手是否为其子。这位以温情青春片闻名的导演骤然离世，引发影迷集体悼念，案件细节与家庭悲剧背后的原因成为舆论持续追问的焦点。</p>
+<p><b>演员何晴追悼会举行</b>：其子追思母亲时称“北京这场雪像是为她而下”。何晴曾塑造多个经典荧幕形象，追悼会现场亲友与影迷送别，公众再次回顾其演艺生涯，也引发对一代演员时代记忆的集体怀念。</p>
 </div>
 
 <div>
-<h3>🌍 【时政要闻与大国动向】</h3>
-<p><b>香港特区对黎智英依法定罪获支持：</b>港澳平发表文章，坚决支持香港特区对反中乱港首恶分子黎智英依法定罪，行政长官李家超表示欢迎法庭判决。案件彰显法治权威与维护国家安全决心，外界关注后续量刑及对香港社会稳定的影响。</p>
-<p><b>云南体育局调查“运动员被索要奖金”事件：</b>针对运动员反映被索要奖金一事，云南省体育局回应已成立调查组全面开展调查。事件涉及基层体育管理规范与运动员权益保障，舆论呼吁彻查并公开结果，推动体育系统作风建设。</p>
+<h3>🌍 时政要闻与大国动向</h3>
+<p><b>香港特区对黎智英依法定罪</b>：行政长官李家超欢迎法庭判决，“港澳平”发文坚决支持。案件被视为维护国家安全与香港法治的标志性事件，判决彰显依法办事原则，也为香港社会秩序与长治久安提供重要司法支撑。</p>
+<p><b>云南体育局回应“运动员被索要奖金”事件</b>：已成立调查组全面开展调查。事件涉及基层体育管理中的奖金分配与权力规范问题，舆论关注调查能否还原事实、追责到位，并推动运动员权益保障机制进一步完善。</p>
 </div>
 
 <div>
-<h3>⚽ 【体育竞技综合速递】</h3>
-<p><b>珠海航展飞行表演精彩继续：</b>晴好天气助力珠海航展飞行表演，多支飞行队轮番上演高难度动作，吸引大量观众到场。航展既是航空装备展示窗口，也带动低空经济与文旅热度，公众对国产机型关注度持续升温。</p>
-<p><b>云南运动员奖金风波牵动体坛：</b>运动员被索要奖金事件持续发酵，体育局成立调查组。此事折射基层训练单位利益分配与激励机制问题，业内呼吁完善奖金发放透明制度，切实保障运动员合法权益与训练积极性。</p>
+<h3>⚽ 体育竞技综合速递</h3>
+<p><b>旅日大熊猫“晓晓”“蕾蕾”将于明年1月回国</b>：两只大熊猫结束在日展出行程，按协议返回中国。消息引发日本民众不舍与中方网友欢迎，熊猫外交再度成为中日民间交流的温情话题，也牵动后续合作展出的安排。</p>
+<p><b>云南体育局就运动员奖金争议成立调查组</b>：事件持续发酵，涉及运动员训练保障与奖金发放透明度。体育系统内部管理与权益保护问题被推上台面，公众期待调查结果公开，为基层竞技体育治理提供改进契机。</p>
 </div>
             </div>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代</title>
+        <link>https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&amp;at_campaign=rss</link>
+        <guid isPermaLink="false">20d06d46253ddb2859073cc9c8be7bfcd1fb8b826c5c722b12a4b2f92f20da5e</guid>
+        <pubDate>Sun, 13 Dec 2026 05:02:29 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以日美汽车贸易史为镜，剖析中国车企全球化面对的政策壁垒与时代差异，结合美国众议院禁令等最新事实，提供历史比较与产业战略视角，具长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 税的明规则和潜规则</title>
+        <link>https://www.ftchinese.com/story/5c5d16e9-016c-4bbd-a049-7ef5db698dc3</link>
+        <guid isPermaLink="false">8b259789906d9ead50546ddb811d776580742fbf362a7c268b1b9f09157ac2d7</guid>
+        <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以财税明暗规则为线索，串联富豪补税、遗产税与明清赋税困境，提供透视国家兴衰的长期分析框架，信息密度高且具历史纵深。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            徐瑾：富豪补税、中产遗产税、明清赋税困境以及经济现状，看起来没关系，其实都是一个路线；通过财税的潜规则和明规则，可以透视一个国家兴衰。
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 懂解剖术语的AI，未必教得会你发力</title>
+        <link>https://www.ftchinese.com/story/8e864f89-8f54-4ab4-b0cd-f34e90b88c67</link>
+        <guid isPermaLink="false">570ae3afe12ccf8031a7a27dba86173c53160a8b04a8fe7aa5d2856145a36b50</guid>
+        <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：从AI健身指导切入，揭示算法在低门槛日常场景中因缺乏真人纠正而累积劳损的风险，视角独特，对AI应用边界有长期警示价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            张昕之：算法的风险藏在低门槛的日常小事里。没有真人教练在旁纠正，AI那体贴入微的问候、笃定自若的语气，再配上一套精准乃至诘屈聱牙、实则有误的指令，带来的便是日积月累的劳损。
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] “矫治优先”还是加强打击犯罪？——从纽约华人抗议浪潮看美国刑事司法理念之争</title>
+        <link>https://www.ftchinese.com/story/f2016961-ebdd-4c33-869d-86d8a7f7b042</link>
+        <guid isPermaLink="false">fe70abc29173cf6395f2e5b0d7864ad339e38329f5677592c1baba090369e458</guid>
+        <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以纽约华人抗议为切口，剖析美国刑事司法“矫治优先”与“打击犯罪”的理念冲突，并指出华人社区跨族裔共识构建的深层挑战，兼具事实密度与长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            孙昱：这次抗议展现了美国华人社区空前的社会动员能力，但如何在坚持自身公共安全诉求的同时，与其他族裔及政治群体建立共识，将是华人社区面临的更为复杂的挑战。
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 中美关系是否已经触底？脆弱的平衡能维持多久？</title>
+        <link>https://www.ftchinese.com/story/1625b92b-a4cf-43af-a76f-63abaa1436ba</link>
+        <guid isPermaLink="false">5433b978e8dce2b0931d9eea0d5a579d20c14c9ce54bb9d84039d26f4f652332</guid>
+        <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：资深中美关系专家访谈，提供结构性分歧、特朗普政策不确定性及战略误判等具体分析框架，对理解双边关系脆弱平衡有长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            冯郁青：乔治•H•W•布什中美关系基金会主席兼首席执行官方大为受访认为，中美关系正出现近年来少见的积极变化，但结构性分歧、特朗普政策的不确定性以及双方对彼此战略意图的误判，仍可能随时打破脆弱的平衡。
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件</title>
+        <link>https://www.ifanr.com/1700857?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+        <guid isPermaLink="false">b2597b1e2d92eef2a8122c78424ec2b72757a05f89ecdf6b3672bc4555e56d49</guid>
+        <pubDate>Mon, 14 Dec 2026 04:12:13 +0000</pubDate>
+        <author>山宗</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：记录系统级GUI Agent从高调发布到一年内下线的完整轨迹，是AI硬件落地受挫的典型案例，对评估端侧智能体商业化路径有长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221374517-2.jpg" /></p>
+<p>一年前，豆包手机试图让 AI 接管手机屏幕；一年后，豆包手机助手最引人关注的系统级智能体功能，即将正式下线。</p>
+<p>就在刚刚，豆包手机助手团队发布公告，宣布因功能调整，将于今晚 22 时下线系统级智能体服务，包括图形界面智能体等功能，涉及努比亚 M153、努比亚 NaviX Ultra 两款机型。</p>
+<p>上述机型的豆包 App 及语音助手等功能仍可正常使用。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221372702-1.jpg" /></p>
+<div class="editor-image-source">
+<p>图｜<img alt="🔗" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f517.png" style="height: 1em;" /> https://community.doubao-dev.com/post_detail?id=225398784258</p>
+</div>
+<p>对于此次调整带来的不便，豆包手机助手团队表示歉意，已购用户可联系努比亚官方客服，通过字节商城内购的用户则可联系字节商城客服。</p>
+<p>时间拨回到 2025 年 12 月 1 日，字节跳动正式发布豆包手机助手技术预览版，并与中兴通讯合作推出首款搭载该助手的工程样机努比亚 M153，售价 3499 元。</p>
+<p>按照字节跳动当时公布的规划，豆包无意自研手机，希望通过与手机厂商在操作系统层面的合作，将 AI 能力深度融入智能手机。</p>
+<p>豆包手机助手最大的创新，在于将 GUI Agent（图形界面智能体）引入手机操作系统，让 AI 像人一样理解屏幕内容，通过模拟点击、滑动、输入等操作，跨应用完成复杂任务。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221374517-2.jpg" /></p>
+<p>比如，过去需要用户在多个电商 App 之间反复比较的商品价格，只需要向豆包交代一句话，AI 就能自主完成搜索商品、比较价格等一系列操作。</p>
+<p>点外卖、订车票、查询快递取件码等日常任务，同样可以交给 AI 处理。</p>
+<p>这种近似于「手机自动驾驶」的体验，很快在科技圈引发广泛讨论。原本面向开发者和科技爱好者的努比亚 M153 迅速售罄，二手交易平台上的挂售价格一度接近万元。</p>
+<p>然而，来自移动互联网生态的阻力，比市场预想中来得更快。</p>
+<p>产品亮相仅数天，豆包手机助手在部分主流应用中的自动化操作便陆续受到限制，围绕应用权限、账号安全和自动化操作的争议也随之升温。</p>
+<p>此后，豆包手机助手开始调整部分功能，并尝试建立一套与第三方应用协作的规则。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221375146-3.jpg" /></p>
+<p>今年 9 月 14 日，时隔九个多月，豆包手机助手正式推出消费者版本。两天后，被外界视为「豆包手机二代」的努比亚 NaviX Ultra 正式开售，标志着豆包手机从工程样机走向大众消费市场。</p>
+<p>除了升级交互体验、记忆功能和智能体任务执行能力，豆包还推出了名为 SAEP（Screen Automation Execution Protocol）的屏幕自动化操作声明协议，将是否允许 AI 操作应用的选择权交给第三方开发者。</p>
+<p>开发者既可以拒绝 AI 操作整个 App，也可以针对特定页面和功能设置限制。例如，允许 AI 辅助编辑内容，但禁止 AI 执行最终的发送、发布或删除操作。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221375792-4.jpg" /></p>
+<p>一个月后，随着 SAEP 协议为期 30 天的公示期结束，豆包手机助手公布了拒绝操作应用清单，大量用户日常使用的高频应用都选择了拒绝。</p>
+<p>对于一款主打跨应用自动化操作的 AI 手机而言，高频应用的缺席，直接影响了系统级智能体的使用体验。</p>
+<p>如今，距离消费者版本发布刚好过去三个月，豆包手机助手宣布下线两款机型的系统级智能体服务。</p>
+<p>不过，即便放在今天，豆包手机助手依然是手机端智能体完成度最高的产品之一，甚至可以说，它活成了苹果 Siri 梦想中的样子。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221377587-5.jpg" /></p>
+<p>当不少手机厂商还在围绕 AI 搜索、图片编辑、文字润色等功能做文章时，豆包已经率先将跨应用、自主执行任务的系统级智能体体验带到了普通用户手中。</p>
+<p>从过去一年的发展来看，相较于技术能力，豆包手机助手面临的更大挑战，来自移动互联网既有的商业生态。</p>
+<p>移动互联网围绕一个个独立的 App 建立起成熟的商业生态，用户打开应用、浏览内容、完成交易，每一个环节都蕴藏着商业价值。</p>
+<p>而 AI Agent 试图改变这种延续了十几年的交互方式。当用户习惯直接向 AI 表达需求，搜索信息、选择商品乃至决定使用哪个平台，都可能由智能体代劳。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797221378210-6.jpg" /></p>
+<p>从用户打开 App，到 AI 代替用户打开 App，看似只是交互方式的变化，背后却涉及移动互联网的流量分配、商业利益和服务规则。</p>
+<p>豆包手机助手的价值，恰恰在于它提前把下一代智能手机的交互方式做成了一个真实可用的产品，也让整个行业提前面对了迟早需要解决的问题。</p>
+<p>当 AI 已经学会如何使用手机，移动互联网还需要回答一个新的问题，如何为 AI 留出一个位置。</p>
+<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 今年流行抢第一轮</title>
+        <link>https://www.huxiu.com/article/4913339.html?f=rss</link>
+        <guid isPermaLink="false">2b62b15303c8100d3c8f7e305b3efe738137922fdc8bc5536f533433b6a1df28</guid>
+        <pubDate>Mon, 14 Dec 2026 16:10:49 +0800</pubDate>
+        <author>投资界</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：揭示一级市场估值泡沫下投资人争抢首轮的策略转向，以具体估值数据与投资人一线观察支撑，对理解当前AI投资周期有参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&amp;mid=2247749421&amp;idx=1&amp;sn=d930252b7b1777b1e8d9f96d78802aa3&amp;chksm=edb8c705a8d212953e18bf8b48405654d3f872170938204c8ceb02ead922745a1be3371ee404#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 投资界 </span></a><span class="text-remarks">，作者：吴琼</span></p><p><br /></p><p>后面太贵。</p><p><br /></p><p>报道/投资界PEdaily</p><p><br /></p><p>“今年最大的共识就是投第一轮。”</p><p><br /></p><p>投资界SuperLink大会上，英诺基金创始合伙人李竹聊起今年自己感触最深的一幕。</p><p><br /></p><p>究其原因，他坦言“估值涨太快”。</p><p><br /></p><p>放眼望去，这一年热门赛道融资节奏加快，项目估值水涨船高——首轮估值动辄5亿美金起，明星项目同时融三轮，这一轮进来还得承诺下一轮，这是大家以往投资生涯从未见过的景象。</p><p><br /></p><p>但不投，或许就此错过一个时代。于是，投资人打破过往A/B/C轮的秩序，集中涌向项目估值最低的窗口——争抢明星项目首轮，成为心照不宣的策略。</p><p><br /></p><p class="text-big-title" label="大标题">今年盛产豪华首轮</p><p><br /></p><p class="text-big-title" label="大标题">后面谁来接？</p><p><br /></p><p>这是前所未有的一幕。</p><p><br /></p><p>一位资深早期投资人向我们聊起，早期科技项目的估值逻辑，早已不同以往——2010年到2020年间，早期项目估值大多在5000万左右，超过1亿估值的早期项目就算很贵。但是这两年，随着AI浪潮席卷而来，科技项目的估值水平大幅提升。</p><p><br /></p><p>“尤其是大模型、具身智能等方向，项目估值一上来就是1亿美金。”事实上，这还是相对保守的说法，头部项目的首轮估值门槛早已超乎想象。</p><p><br /></p><p>印象深刻的是林俊旸。今年3月，他以一句“bye my beloved qwen”离开千问。直到5个月后，Pragmatik Labs正式公布，首轮投资方也一同揭晓：红杉中国、高榕创投共同领投，腾讯和上海未来产业基金参与支持。彼时消息流出，公司首轮融资估值20亿美元。</p><p><br /></p><p>7月，墨奇智能刷新国内具身智能赛道首轮公开融资规模纪录——由阿里巴巴、腾讯联袂投资，蓝驰创投、君联资本、华业天成、高榕资本、中科创星、源码资本、光合创投、柏睿资本、58产业基金等十余家一线机构共同参投。至此，成立半年时间，墨奇智能投后估值一举突破70亿元。</p><p><br /></p><p>有人愿意下注，自然有其合理性。越是明星项目，越想争抢入场券。</p><p><br /></p><p>于是我们看到创投机构开始扎堆早期明星项目，“第一轮的竞争也变得非常激烈”。甚至合伙人要带队打进大厂员工离职群，以便第一时间获悉大厂高管创业动态。</p><p><br /></p><p>过去，一级市场有着相对清晰的投资阶段分工。一家企业按天使轮、A轮、成长轮、PE逐步发展，对应的轮次有着相应的估值逻辑，投资机构也大多各有侧重，形成接力投资。但如今热门赛道估值一路走高，基于想拿到大科技时代船票的迫切心情，VC/PE开始集体往前走。</p><p><br /></p><p>随之而来的结果是，早期飙涨的估值，难免成为B轮、C轮的一道坎。PE投资人投不出，成长期项目融不到。正如李竹呼吁：市场终归要冷静下来，形成一个更加多层次的融资市场。</p><p><br /></p><p class="text-big-title" label="大标题">怪现象</p><p><br /></p><p>“让我感到与以往不同的是，很多企业估值提升非常快，单个项目一年内最多有20倍的提升。”聊起体感，华控基金创始人张扬不由感叹。</p><p><br /></p><p>争抢首轮背后，是今年一级市场的估值狂飙。</p><p><br /></p><p>投资端，K型分化进一步加大——热钱汹涌而来，高度集中在AI、具身智能、量子、核聚变等未来产业。明星项目几轮一起融、估值数月翻倍成为常态。企业过往成长逻辑已不复存在，甚至有人调侃，一级市场出现“配货式融资”。</p><p><br /></p><p>年底复盘，投资人向我们聊起今年看到的极端情况：</p><p><br /></p><p>“注册成立还不到一个月，项目已经到第四轮融资，估值80亿元”，陆石投资创始合伙人、董事长邓钊今年聊到这样一个项目，团队豪华，叙事宏大，但高昂的估值实在无从下手。</p><p><br /></p><p>时间不等人，机构投决的速度已经跟不上估值上涨的速度。“某量子项目，上一轮估值约5亿元，等我们准备出手时已经涨到了30亿元。”</p><p><br /></p><p>过去，投资人往往主导着谈判，但现在已经错位。华睿投资创始合伙人、董事长宗佩民回忆今年接触的一个热门项目，“我们以30亿估值开谈，这是个合理的估值；谈着谈着董事长要求我们发展三个客户。我们推荐客户后，估值调整到60亿；等到再次过会时，估值涨到90亿；签约时，又变成了120亿。”几经反转，最后团队选择放弃。</p><p><br /></p><p>这样的案例不在少数：前沿赛道，明星团队。同样吸引目光的，还有高不可攀的估值。</p><p><br /></p><p>形势倒逼，焦虑裹挟着身处其中的投资人。“今年有些热门项目，进来这一轮的同时还要承诺下一轮，这是我们没有经历过的时代。”即便是历经多轮周期的投资大佬，也对这样一幕感到陌生。</p><p><br /></p><p>投还是不投？海康威视联合创始人、嘉道私人资本创始人、中源协和董事长龚虹嘉坦言当中纠结，“如果不参加，可能就与这一股热潮离得比较远，与新一代年轻创业者形成鸿沟；如果参加，又与过去的价值观和投资哲学有点相违背。”</p><p><br /></p><p>抉择摆在每个人面前：有人选择顺应时势，用高估值换取入场券；也有人反复权衡，最终按住了手。身处时代的洪流之中，没有标准答案，只有各自的选择与代价。</p><p><br /></p><p class="text-big-title" label="大标题">警惕透支</p><p><br /></p><p class="text-big-title" label="大标题">终究，都是要算账的</p><p><br /></p><p>现实开始给出一记教训。</p><p><br /></p><p>上半年，FOMO情绪蔓延，项目估值飞涨。下半年，一二级市场不约而同面临回撤。</p><p><br /></p><p>市场情绪的每一次变化，都深刻影响着行业中的每一个人。</p><p><br /></p><p>“投了这一轮还要把下一轮同时锁住，这不太理性。”达晨财智创始合伙人、董事长刘昼认为，任何新兴行业都会经历“一窝蜂上，再大浪淘沙”的过程，就像2000年互联网泡沫之后，真正走出来的也就几家大公司。</p><p><br /></p><p>他语重心长地提醒，创业者的“胃口”一定要改变——算清楚自己到底需要多少钱、未来两年有多少资金能满足发展，“非理性的膨胀最终可能会伤害整个科技创业生态。”</p><p><br /></p><p>水木校友基金管理合伙人王学辉也警示：一年融三轮的代价就是三年融一轮。毕竟，创投历史上无数案例摆在眼前，高估值会锁死后续融资窗口，一轮不及预期就是死亡螺旋。</p><p><br /></p><p>还是那句：所有命运馈赠的礼物，早已暗中标好了价格。最后，一切终究是要算账的。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 白血病，终于不再是“不治之症”了</title>
+        <link>https://www.huxiu.com/article/4913328.html?f=rss</link>
+        <guid isPermaLink="false">a0570c89599b3cbd53f0c1f86f4cfd9fc950e3478982d02c8aebc06d5c0f77b9</guid>
+        <pubDate>Mon, 14 Dec 2026 16:07:35 +0800</pubDate>
+        <author>网易数读</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以数据复盘白血病发病率与死亡率背离趋势，拆解治疗进展与生存差异，兼具科普深度与事实密度，破除“绝症”刻板印象。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/H9z7PbV8N9QGPFRqOaJXAA" style="text-decoration: none;" target="_blank"><span class="text-remarks">网易数读</span></a><span class="text-remarks">，作者：甄志国，设计：麦土豆、卜卜脆，题图来自：AI生成</span></p><p><br /></p><p>有些病，光听名字，就足以脑补一出人生悲剧。白血病，更是让人心里一紧的存在。</p><p><br /></p><p>很多人听说它，可能是看电视剧的主角突然流鼻血，脸色苍白，检查后被医生宣判为白血病。紧接着就是开始化疗后头发大把地掉，骨髓配型等不到成功的消息，治疗之路漫长痛苦，整个人心如死灰。</p><p><br /></p><p>后来，互联网不断给这种恐惧添砖加瓦。孩子老喊腿疼，家长上网越搜越担心是不是得了白血病；要是谁家刚装修完就有人确诊，评论区很快就会猜是不是甲醛惹的祸。</p><p><br /></p><p>时至今日，白血病还意味着&ldquo;绝症&rdquo;吗？为何有人重返正常生活，有人却很难熬过确诊后的几年？</p><p><br /></p><p class="text-big-title" label="大标题">发病人数变多，死亡却在减少</p><p><br /></p><p>其实光看&ldquo;白血病&rdquo;这三个字，很容易望文生义，以为是血液变白了，其实真正的问题出在骨髓的造血功能上。</p><p><br /></p><p>我们的骨髓每天都在生产血细胞&mdash;&mdash;红细胞输送氧气，白细胞抵抗感染，血小板帮助止血。可一旦造血细胞发生癌变，异常细胞失控增多，正常生产就会受到干扰，贫血、感染和出血都有可能接踵而来 <span class="text-remarks" label="备注"><sup>[1]</sup></span>。</p><p><br /></p><p>而且与肺癌、胃癌等实体肿瘤不同，白血病通常没有一个能靠手术直接切掉的肿块，但它同样属于癌症，也被叫做&ldquo;血癌&rdquo;。</p><p><br /></p><p>不过白血病的病情发展未必都像人们想得那样突然。像急性白血病中的异常细胞多不成熟，往往进展迅速，需要尽快治疗；而慢性白血病则通常发展较慢，有些患者直到做了血常规检查，结果异常才发现<span class="text-remarks" label="备注"><sup> [2]</sup></span>。</p><p><br /></p><p>病情有急缓之别，而把时间拉长，中国白血病的死亡情况也在悄然变化。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/62e9e979-4c6e-46b3-9287-d6993026a260.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>根据全球疾病负担研究<span class="text-remarks" label="备注">（GBD 2021）</span>的估计，1990 年，中国约有 7.62 万人新患白血病，2021 年增长到 10.57 万人，增加了近四成。可同期，白血病死亡人数的估计值却从 6.74 万人降到了 5.89 万人。</p><p><br /></p><p>新增患者变多，并不意味着白血病越来越容易找上门。人口总量增加，老龄化加深，都可能推高新发人数。</p><p><br /></p><p>如果把不同年份的人口换算成相同的年龄结构，会发现 1990&mdash;2021 年中国白血病的发病率从每十万人 7.14 例微增至 7.21 例，整体变化不大；<strong>死亡率则从 6.46 例降至 3.42 例，下降约 47%，死亡情况改善明显。</strong></p><p><br /></p><p>不过，全国死亡率降了，各地的情况却不尽相同。令人意外的是，白血病死亡率排在前面的，并不都是医疗条件相对薄弱的地区。</p><p><br /></p><p>2026 年发表在《中华医学杂志（英文版）》的一项研究，利用全国死亡监测系统的数据，估计了中国 31 个省级地区的白血病死亡情况。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/99f8e778-c7f8-4433-97cf-05892e9b0b1b.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>按其 2020 年估计值，福建、浙江和湖南的年龄标准化死亡率分别为每十万人 4.26、4.24 和 4.11 例，高于全国的 3.49 例；死亡率最低的上海，则为每十万人 1.77 例。</p><p><br /></p><p>这项研究认为，福建、浙江等沿海省份经济较发达，白血病死亡率却仍然偏高，<strong>可能和生活方式的变化，工作中接触苯等有害物质的职业暴露，以及遗传差异有关</strong><span class="text-remarks" label="备注"><sup>&nbsp;[3]</sup></span>。</p><p><br /></p><p>而患病后能获得怎样的治疗，也会影响最后的结局。北京、上海相对充足的医疗资源，能争取到更多治疗机会，也是死亡率较低的重要因素<span class="text-remarks" label="备注"><sup> [3]</sup></span>。</p><p><br /></p><p class="text-big-title" label="大标题">&ldquo;一老一小&rdquo;，最容易被偷袭</p><p><br /></p><p>提到白血病的治疗，可能大家在电视剧里见过这样的桥段：孩子无奈离开学校课堂，父母轮流守在医院病床旁，病历本上记满了用药和复查日期。一家人的生活都要为孩子的治疗腾出时间。</p><p><br /></p><p>不过在血液科候诊区里，陪诊的也可能是子女，等待看病的则是头发花白的父母。因为老年人，同样是白血病的高发人群。</p><p><br /></p><p>根据 GBD 估计，2021 年，中国五岁以下儿童的白血病发病率为每十万人 16.31 人，明显高于学龄儿童和年轻人。</p><p><br /></p><p>此后白血病的发病率一度回落，<strong>但在进入中老年阶段后又重新走高，到 75-79 岁达到每十万人 18.72 人</strong>，甚至超过了五岁以下儿童。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/60e5536f-e8da-4597-b0cf-a51f250d283f.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>除了年龄，&ldquo;重男轻女&rdquo;的白血病，性别间的差异也很明显。</p><p><br /></p><p>同一年龄段，男性的白血病发病率普遍高于女性。尤其是在 85 岁及以上人群中，男性发病率达到惊人的每十万人 32.16 人，女性为 10.49 人，男性约为女性的三倍。</p><p><br /></p><p>年龄不同，患者常见的白血病类型也有所不同。</p><p><br /></p><p>2025 年发表在《柳叶刀&middot;血液病学》的一项中国研究，整合了儿童和成人急性白血病登记资料，纳入了 2016&mdash;2020 年新确诊的 105007 名患者。</p><p><br /></p><p>在这批患者中，1&mdash;14 岁组约 75.6% 属于急性淋巴细胞白血病，22.1% 属于急性髓系白血病。到了 15&mdash;19 岁，急性髓系白血病的占比已经超过一半，40&mdash;59 岁达到 81.4%，75 岁及以上更是达到 89.1%<span class="text-remarks" label="备注"><sup> [4]</sup></span>。</p><p><br /></p><p>要解释两者的区别，还得回到骨髓这座&ldquo;造血工厂&rdquo;的两条主要的生产线&mdash;&mdash;&ldquo;髓系&rdquo;生产红细胞、血小板和一部分白细胞；&ldquo;淋巴系&rdquo;则生产另一类白细胞，也就是淋巴细胞，负责制造抗体、识别和攻击病原体等<span class="text-remarks" label="备注"><sup> [5]</sup></span>。</p><p><br /></p><p>哪条生产线上的细胞发生了癌变，形成的白血病也会按异常细胞的出身，被归为&ldquo;髓系&rdquo;或&ldquo;淋巴系&rdquo;白血病。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/e2b142e9-1e4e-49ae-b295-683d49041765.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>但无论哪种急性白血病，患者都可能反复发热感染，或有淤青甚至出血，害得原本爱跑爱跳的孩子连嬉闹玩耍都提不起劲，也让老人家以往轻松走完的一段路变得格外费力。</p><p><br /></p><p>急性白血病进展快，治疗得抓紧，而且即便病情好转，还不算走到了终点。儿童急性淋巴细胞白血病通常以多种药物联合化疗为基础，即使症状消失、检查结果改善，也需要继续治疗，减少复发机会 <span class="text-remarks" label="备注"><sup>[6][7]</sup></span>。</p><p><br /></p><p>老年急性髓系白血病患者则常常面临两难，疾病等不起，但身体却未必吃得消高强度治疗。原有的心肺疾病或身体虚弱，都可能限制治疗选择，需要医生结合具体情况调整方案 <span class="text-remarks" label="备注"><sup>[8]</sup></span>。</p><p><br /></p><p class="text-big-title" label="大标题">最容易误解的癌症，不再是绝症</p><p><br /></p><p>一轮治疗下来，白血病的病情暂时稳住，患者总算能盼望日子慢慢恢复如常。但上述根据中国急性白血病登记的研究发现，<strong>不同年龄患者的生存情况相差很大</strong> <span class="text-remarks" label="备注"><sup>[4]</sup></span>。</p><p><br /></p><p>就以五年总生存率来说，这个指标估计了患者从确诊起五年后仍然存活的概率。结果显示，2016&mdash;2020 年确诊的患者中，14 岁以下儿童的五年总生存率估计为 81.9%。</p><p><br /></p><p>可到了 40&mdash;59 岁和 60&mdash;74 岁，这个比例分别降到了 36.4% 和 14.9%，75 岁及以上更是只有 4.8% <span class="text-remarks" label="备注"><sup>[4]</sup></span>。</p><p><br /></p><p>显然儿童得了白血病就是绝症的印象，已经和现实相距甚远。而老年白血病患者的治疗，仍有不少难关要过。</p><p><br /></p><p><strong>但不管怎么说，白血病也该摘掉&ldquo;不治之症&rdquo;的标签了。</strong>北大人民医院主任医师张晓辉早在今年八月，在国家卫健委发布会上表示如今白血病可治可控，即便病情棘手，医生也能结合多种治疗手段，帮助患者康复<span class="text-remarks" label="备注"><sup> [9]</sup></span>。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/36fd7682-6c58-4c55-9bf5-c99c454b6bdb.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>另一个白血病最常见的误区，还有它为什么会发生。对不少家属来说，除了向医生询问治疗方案，也可能翻来覆去地思考&ldquo;好端端的，怎么就得了这个病？&rdquo;。</p><p><br /></p><p>父母可能想起家里装修不久的房子，担心因为房间还没散够味，就急着搬了进去。年轻的白血病患者可能怀疑租过的&ldquo;串串房&rdquo;，看房时墙面干净、家具崭新，搬进去才发现屋里总有股散不掉的味道。</p><p><br /></p><p>这样的担忧并非毫无来由。甲醛确实能致癌，包括引起髓系白血病。不过支持这一结论的研究，涉及的是接触较高水平甲醛的工业工人等，不能直接套用到普通家庭的居住环境<span class="text-remarks" label="备注"><sup> [10]</sup></span>。</p><p><br /></p><p>仅凭住过新装修的房子，还不足以认定白血病就是装修造成的。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/f25c7bc9-d7fc-42d6-b40c-ae648b5141dd.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>根据 GBD 估计，2021 年，职业性甲醛暴露对应的中国白血病健康寿命损失约为 1.10 万年，职业性苯暴露约为 2.25 万年。</p><p><br /></p><p>但在研究纳入的四项危险因素里，排序却有些出人意料。吸烟和高 BMI 指数对应的白血病健康寿命损失，分别约为 18.78 万年和 14.4 万年，比前面两项职业暴露都高出不少。</p><p><br /></p><p>要知道香烟燃烧产生的烟雾里，除了有与白血病发生相关的最强致癌物苯之外，还有砷、铅等有毒物质<span class="text-remarks" label="备注"><sup> [11]</sup></span>。</p><p><br /></p><p>至于要留意体重上涨的原因，一项纳入约 524 万名英国成年人的研究发现，<strong>BMI 指数每增加 5kg/m&sup2;，白血病发生风险相对升高约 9% </strong><span class="text-remarks" label="备注"><sup>[12]</sup></span>。</p><p><br /></p><p>说到底，装修污染要注意，但也别回家却照样点上一支烟，还对年年上涨的体重视而不见，忽视了白血病的罪魁祸首。</p><p><br /></p><p>毕竟，新柜子的甲醛味道会让人想起开窗，可抽了十几年的烟，只可能让人想到再来一包。</p><p><br /></p><p><span class="text-remarks" label="备注">（本文科学性已由女王大学病理及分子医学硕士 伍丽青 审核）</span></p><p><br /></p><p><span class="text-remarks" label="备注">参考文献：</span></p><p><span class="text-remarks" label="备注">[1] Watt， S. M.， &amp; Roubelakis， M. G. (2025). Deciphering the Complexities of Adult Human Steady State and Stress-Induced Hematopoiesis: Progress and Challenges. International journal of molecular sciences， 26(2)， 671.</span></p><p><span class="text-remarks" label="备注">[2] Chennamadhavuni， A.， Iyengar， V.， Mukkamalla， S. K. R.， &amp; Shimanovsky， A. (2023). Leukemia. In StatPearls. StatPearls Publishing.</span></p><p><span class="text-remarks" label="备注">[3] Yuan， L.， Yin， P.， He， M.， Qi， J.， Zhou， M.， &amp; Zhao， Y. (2026). Mortality and premature life lost from leukemia in China， 2005-2020: A study based on the National Mortality Surveillance System. Chinese Medical Journal， 139(11)， 1649&ndash;1657.</span></p><p><span class="text-remarks" label="备注">[4] Yin， W.， Yan， X.， Cai， J.， Han， B.， Yin， P.， Lu， G.， ... &amp; Zheng， T. (2025). Incidence， mortality， and survival associated with acute leukaemia subtypes by age group in China: a population-based cancer registry analysis and cohort study. The Lancet Haematology， 12(10)， e808-e822.</span></p><p><span class="text-remarks" label="备注">[5] Laurenti， E.， &amp; G&ouml;ttgens， B. (2018). From haematopoietic stem cells to complex differentiation landscapes. Nature， 553(7689)， 418&ndash;426.</span></p><p><span class="text-remarks" label="备注">[6] Wang， W.， Dong， Y.， Ji， M.， Zhang， X.， &amp; Cai， J. (2023). Health utility of children with acute lymphoblastic leukemia in China. Frontiers in public health， 10， 1069336.</span></p><p><span class="text-remarks" label="备注">[7] Inaba， H.， Greaves， M.， &amp; Mullighan， C. G. (2013). Acute lymphoblastic leukaemia. Lancet (London， England)， 381(9881)， 1943&ndash;1955.</span></p><p><span class="text-remarks" label="备注">[8] D&ouml;hner， H.， Weisdorf， D. J.， &amp; Bloomfield， C. D. (2015). Acute Myeloid Leukemia. The New England journal of medicine， 373(12)， 1136&ndash;1152.</span></p><p><span class="text-remarks" label="备注">[9] 第一财经. (2026). 国家卫健委发布会：白血病不再是不治之症. Retrieved 11 November 2026 from https://mp.weixin.qq.com/s/ICDnNfMDmVfL2m0OTVXSFQ.</span></p><p><span class="text-remarks" label="备注">[10] Beane Freeman， L. E.， Blair， A.， Lubin， J. H.， Stewart， P. A.， Hayes， R. B.， Hoover， R. N.， &amp; Hauptmann， M. (2009). Mortality from lymphohematopoietic malignancies among workers in formaldehyde industries: the National Cancer Institute Cohort. Journal of the National Cancer Institute， 101(10)， 751&ndash;761.</span></p><p><span class="text-remarks" label="备注">[11] Fircanis， S.， Merriam， P.， Khan， N.， &amp; Castillo， J. J. (2014). The relation between cigarette smoking and risk of acute myeloid leukemia: an updated meta-analysis of epidemiological studies. American journal of hematology， 89(8)， E125&ndash;E132.</span></p><p><span class="text-remarks" label="备注">[12] Bhaskaran， K.， Douglas， I.， Forbes， H.， dos-Santos-Silva， I.， Leon， D. A.， &amp; Smeeth， L. (2014). Body-mass index and risk of 22 specific cancers: a population-based cohort study of 5&middot;24 million UK adults. Lancet (London， England)， 384(9945)， 755&ndash;765.</span></p><p><br /></p><p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/H9z7PbV8N9QGPFRqOaJXAA" style="text-decoration: none;" target="_blank"><span class="text-remarks">网易数读</span></a><span class="text-remarks">，作者：甄志国，设计：麦土豆、卜卜脆</span></p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.6分] 金宾宣布再停产一年，波本威士忌卖不动了？</title>
+        <link>https://www.huxiu.com/article/4913332.html?f=rss</link>
+        <guid isPermaLink="false">7398a14b9c6ed34ee6c5f40a292ff2c99256a17bdc6fd8f5064f3bd2475fc02e</guid>
+        <pubDate>Mon, 14 Dec 2026 15:51:00 +0800</pubDate>
+        <author>烈酒商业©</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.6 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以金宾核心酒厂停产延至2027年底为切口，结合产能数据与全球需求放缓、库存压力及中国渠道价格走低等调查，具行业周期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=Mzk0NjUxMDA5NQ==&amp;mid=2247533608&amp;idx=1&amp;sn=3ccd675f7245887d54b9cff81091b083&amp;chksm=c2699b3884e119812877ec7b15d25d898207012d872bb51e485d781b6e467f4ea535b768df06#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 烈酒商业 </span></a><span class="text-remarks">，作者：WBO</span></p><p><br /></p><p>三得利旗下美国威士忌品牌金宾（Jim Beam）近期确认，将继续暂停其位于美国肯塔基州克莱蒙特的核心酒厂生产，停产时间延长至2027年底。这意味着，原定于2026年进行的一年期停产计划，将至少再延续一年。</p><p><br /></p><p>作为全球知名的波本威士忌品牌，金宾连续调整生产节奏，背后是全球威士忌需求放缓与库存压力持续增加。与此同时，在中国市场，金宾也面临着渠道价格走低、消费场景收缩等问题。具体情况如何？烈酒商业对此进行了调查。</p><p><br /></p><p class="text-big-title" label="大标题">01</p><p><br /></p><p class="text-big-title" label="大标题">金宾核心酒厂再停产一年，生产调整持续</p><p><br /></p><p>金宾此次停产计划的调整，发生在其位于美国肯塔基州克莱蒙特的核心酒厂，该酒厂年产能约为3400万升。</p><p><br /></p><p>12月7日，三得利全球烈酒总裁兼CEO格雷格·休斯（Greg Hughes）确认，该酒厂的蒸馏生产将持续暂停至2027年底。此前，金宾已于2025年12月宣布，自2026年1月起暂停该酒厂生产一年，原计划在2027年恢复运营，如今这一时间表再次延后。</p><p><br /></p><p>对于此次调整，三得利方面表示，克莱蒙特酒厂仍是公司在肯塔基州生产布局中的重要组成部分，暂停生产期间将继续推进基础设施升级。与此同时，金宾的生产将主要转移至位于波士顿的Booker Noe酒厂。</p><p><br /></p><p>需要注意的是，克莱蒙特酒厂并非全面关闭。停产主要针对核心蒸馏生产，其仓储、陈酿、装瓶以及游客接待业务仍将继续，厂区内的小型蒸馏设施也会维持运营。</p><p><br /></p><p>从最初的一年停产到如今延长至2027年底，金宾的生产调整已经持续了一段时间。这一变化既与酒厂基础设施升级有关，也反映出企业正在重新评估市场需求与现有产能之间的关系。</p><p><br /></p><p>事实上，金宾的调整并非孤立事件。美国波本威士忌行业正在经历一轮库存与产能再平衡。</p><p><br /></p><p>根据肯塔基州酿酒商协会（KDA）2026年11月公布的数据，2025年当地酒厂新灌装橡木桶数量较上一年减少约30%，全年蒸馏产量降至213万桶，为2019年以来最低水平。但即便如此，截至2026年1月1日，肯塔基州仍有1750万桶陈酿中的烈酒库存，其中波本威士忌达到1660万桶，均创下历史新高。</p><p><br /></p><p class="text-big-title" label="大标题">02</p><p><br /></p><p class="text-big-title" label="大标题">国内库存压力持续，波本威士忌市场增长遇阻</p><p><br /></p><p>在中国市场，金宾近年来同样面临着库存与动销方面的压力。此前记者调查发现，金宾在国内渠道积累了较多库存，尤其是白标产品，即业界俗称的“白占边”，部分经销商手中仍有数百箱库存，前期积压的产品至今仍在通过低价销售逐步消化。</p><p><br /></p><p>这一情况目前并没有发生明显改变，渠道端的价格压力仍在延续。据记者了解，2026年12月，金宾在国内部分商超渠道的700ml单瓶售价已经低至40—50元区间，部分终端价格与经销商渠道调货价相差不大。对于经销商而言，产品虽然仍有一定的市场流通量，但利润空间已经十分有限。</p><p><br /></p><p>“金宾在中国市场面临的问题，并不只是渠道库存。波本威士忌整体的消费认知和市场基础仍然相对有限。与苏格兰威士忌、日威相比，波本威士忌在国内的消费者认知度相对较低，除了部分威士忌爱好者，其消费场景更多集中在调酒和部分酒吧渠道，尚未形成广泛的日常饮用需求。”深圳洋酒经销商李宏分析道。</p><p><br /></p><p>即便在调酒市场，金宾也面临着越来越多的竞争者。过去，波本威士忌凭借价格优势，在Highball等调酒场景中拥有一定竞争力。但随着鸡尾酒消费的发展，金酒、朗姆酒、伏特加以及各类风味烈酒都在争夺调酒基酒市场，酒吧和消费者的选择不断增加，金宾的价格优势也不再那么突出。</p><p><br /></p><p>“主要是夜场渠道收缩了，现在不只是金宾，杰克丹尼这些用于调酒的美国威士忌，表现都不理想。”上海洋酒经销商王晓华补充道。</p><p><br /></p><p>中国海关总署公布的2026年1—10月美国威士忌进口数据印证了这个现象：进口量为343.01万升，同比下降17.22%；进口额为1813.09万美元，同比增长3.31%。考虑到金宾、杰克丹尼2个品牌构成了美国威士忌进口量的基本盘，可见整体呈现缩量态势。</p><p><br /></p><p>还有一个渠道值得关注，即时零售近两年是金宾等品牌的重要发力渠道。烈酒商业了解到，部分即时零售平台更倾向于推广自营调酒产品及组合套餐，通过基酒、饮料、冰杯等组合降低消费者的尝试门槛。对于金宾这样的品牌产品而言，既要面对其他基酒的竞争，也需要与平台自营产品争夺价格和流量，渠道优势并不明显。</p><p><br /></p><p>从国际市场来看，金宾近五年的销量变化整体也在下行。根据最新公布的全球百万箱烈酒销售数据，2025年金宾全球销量为1090万箱，近五年增长率为-3.6%。也可见其重要的美国本土和欧洲等市场需求也有所下滑。</p><p><br /></p><p>对于金宾而言，延长核心酒厂停产时间，是调整生产节奏、控制库存增长的一种方式。但生产端的收缩并不能直接解决消费端的问题。从国内渠道到全球市场，如何消化已有库存、重新拓展消费需求，仍是金宾以及波本威士忌行业需要面对的挑战。</p><p><br /></p><p>*受访者均为化名</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 造车12年，贾跃亭错过了中国汽车工业的黄金十年</title>
+        <link>https://www.huxiu.com/article/4913335.html?f=rss</link>
+        <guid isPermaLink="false">0abe604826992c51408e8530b5ee9e5dfeda528ff2632e2d920b93f990937c3c</guid>
+        <pubDate>Mon, 14 Dec 2026 16:06:06 +0800</pubDate>
+        <author>汽车财报</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以FF退出造车为切口，复盘贾跃亭12年40亿美元投入与2025年预测26.68万辆对4辆交付的悬殊落差，并对比宇通-宁德时代-汇川的产业链分工，揭示中美造车路径差异，事实密度高、有长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/W0iWFTJZwGR_aW8z4r4R_g" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 汽车财报 </span></a><span class="text-remarks">，作者：汽车财报工作室</span></p><p><br /></p><p>12月14日，贾跃亭宣布，法拉第未来（FF）决定退出整车制造，计划将汽车业务及相关资产整体出售。一家美国投行已经受托，替他在全球寻找买家。</p><p><br /></p><p>按贾跃亭自己的说法，过去12年，他在美国造车花了将近40亿美元。翻看FF当年递给华尔街的融资材料，里面有个颇有意思的省钱方案。</p><p><br /></p><p>为了把豪华电动车造得便宜些，贾跃亭还打算造一款送快递的车。这款车有大、中、小三个尺寸，和旗舰车型FF 91用同一个整车平台。</p><p><br /></p><p>FF把物流车的销量也算进了降本计划，指望多出来的订单能压低一批关键零部件的采购价。</p><p><br /></p><p>2021年初，FF给2025年做的销量预测是26.68万辆乘用车，外加3.5万辆物流车。四年后，FF交出的全年成绩是4辆。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/2d8e52ad-e27f-4cda-a3b4-79a745eee2a6.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>把商用车和乘用车的生意合起来算，在中国汽车工业里倒是有个先例。十年前，宁德时代和汇川技术有个共同的客户，靠大客车起家的郑州宇通。后来，一家给特斯拉供电池，另一家给理想供电驱。</p><p><br /></p><p>同样是靠多类车型分摊开发和制造成本，两边的分工完全不同。FF打算自己把乘用车和物流车都造出来；而在中国，是上游供应商先接下客车大单、练出成熟团队，再把现成的技术和产能提供给后来的乘用车企。</p><p><br /></p><p>过去十二年，贾跃亭把主要精力放在大洋彼岸，而中国的新能源汽车供应链在另一边快速成形。</p><p><br /></p><p class="text-big-title" label="大标题">01丢掉南沙工厂后，FF 81四年换了三个产地</p><p><br /></p><p>2017年7月，贾跃亭赴美。一个月后，FF租下加州汉福德一座现成的厂房，打算赶在2018年底前交车。在选址公告里，FF特意提到，汉福德恰好位于美国最大的两个电动车市场之间，往南是洛杉矶，往北是硅谷。</p><p><br /></p><p>年初在拉斯维加斯亮相的FF 91，装了一块130度的大电池，电芯由FF与韩国LG化学合作开发。选在加州造这样一辆昂贵的电动车，有个现成的参照。就在FF 91发布当天，特斯拉公布了上一年的成绩，靠Model S和Model X，全年交付约7.62万辆。</p><p><br /></p><p>2018年4月8日，FF关联公司睿驰汽车以3.641亿元拍下广州南沙一块工业用地，比特斯拉在上海临港拿地早了半年。根据《澎湃新闻》当年对恒大与FF仲裁案的报道，南沙工厂原计划生产FF的第二款车FF 81。</p><p><br /></p><p>南沙对一家造车新势力的期望相当高。土地移交后一个月内动工，24个月内建成投产。按40.1万平方米的占地面积和公告要求的投资强度、土地产出率折算，项目投资门槛约33亿元，年产出要达到约565亿元。</p><p><br /></p><p>拿今天的汽车销售收入做个粗略参照。2024年，小米汽车开始交付，全年汽车收入321亿元。第二年，两大车系合计交付41.1万辆，汽车收入达到1033亿元。南沙的年产出目标介于两者之间。</p><p><br /></p><p>广州要一座大批量生产的汽车工厂。贾跃亭也指望FF 81上量。按后来披露的产品规划，FF 81最多可以沿用FF 91六成的零部件。工程师为FF 81开发的零件，还可以反过来装回FF 91，降低旗舰车的成本。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/999de24d-3645-4ef0-8087-a2fc146421db.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>2018年秋天，贾跃亭与恒大围绕提前注资和公司控制权展开争夺。双方连第一笔8亿美元该怎么花都有分歧。贾跃亭称，恒大曾承诺，花在中国业务和南沙项目上的2亿多美元，日后会还给FF用于首款车量产。恒大方面称，拿出2亿美元建设南沙基地，双方一开始就有约定。</p><p><br /></p><p>两款车将来有望共用六成零件，眼下却在争同一笔现金。</p><p><br /></p><p>当年11月，贾跃亭在全员会上宣布，FF 81改在美国率先生产，与FF 91共用汉福德的生产线。年底，南沙项目留给了恒大。到2022年2月，FF又与韩国零部件企业Myoung Shin签约，准备把FF 81交给它在群山的工厂代工。</p><p><br /></p><p>四年间，同一款车的生产计划从广州改到加州，又改到韩国。改成混线生产和委托代工，都有节约建厂投资的考虑。同期来上海建厂的特斯拉，在电池上找到了另一种省钱的办法。</p><p><br /></p><p class="text-big-title" label="大标题">02宇通养出的供应链，帮特斯拉省下了重资产开支</p><p><br /></p><p>特斯拉递交给美国证券交易委员会的2019年二季报里，有两笔关于工厂的费用。一笔在美国内华达州，另一笔在上海临港。</p><p><br /></p><p>在内华达，松下出钱买设备，在特斯拉的超级工厂里生产电芯。特斯拉计划按约定价格买下这些设备的全部产出。按照美国会计准则，这套安排构成融资租赁。机器由松下投资，租赁资产和相应的负债进了特斯拉的报表。</p><p><br /></p><p>截至2019年6月底，特斯拉在这项合作下累计资本化的设备成本达16.4亿美元。</p><p><br /></p><p>在上海，马斯克同样作了分量很重的承诺。按土地协议，特斯拉要在五年里完成140.8亿元资本开支，从2023年底起，每年贡献22.3亿元税收。</p><p><br /></p><p>到了买电芯这一步，条件宽松了许多。2020年2月，宁德时代披露与特斯拉的首份供货协议。两年供货期内，采购量完全由特斯拉按实际需求下单决定。</p><p><br /></p><p>内华达是双方为一座工厂共同投资，上海这份是采购现成供应商的产品。两种合作的差别，在车卖得比预期少的时候最值钱。</p><p><br /></p><p>特斯拉当然有议价的本钱。光是2018年，Model 3就交付了14.58万辆。宁德时代的底气，则可以从客户名单里找。</p><p><br /></p><p>2016年，FF宣布与LG化学合作。这一年，宁德时代给宇通集团做了50.66亿元生意，占全年营收的34%。</p><p><br /></p><p>它的前五大客户中，还有厦门金龙和中国中车。到2019年，工信部有效目录里的4600多款新能源车型，已有1900多款由宁德时代配套。</p><p><br /></p><p>汇川技术的2016年报里，也专门提到了与宇通客车合作开发电机控制器的经历。到2024年，旗下的汇川联合动力一年卖出371万台套电驱系统，第一大客户是理想汽车。仅理想一家，全年就向它采购了56亿元的电驱和电源系统。</p><p><br /></p><p>客车上的一套电控，装进家用轿车还要重新开发。先前那批客车订单，已经帮供应商养起一支工程师队伍。跑了几年的车送回厂检修，工程师还能从中找出设计和工艺的毛病。下一批客户来时，供应商可以拿着过去几年的交货记录参加竞标。</p><p><br /></p><p>在2020年三季度股东信里，特斯拉把上海工厂的几件事写在同一段里。电池采购成本下降，本地采购比例提高，国产Model 3补贴后起售价降至24.99万元。随着售价下调，上海工厂又加了第三个班次。次年，特斯拉汽车业务毛利率从25.6%升至29.3%。公司将上海工厂增产和本地采购带来的成本改善列为重要原因。</p><p><br /></p><p>这一年，特斯拉也成了宁德时代的第一大客户，占它全年收入的一成。五年前，宁德时代从第一大客户宇通那里拿到的收入，占比还在三分之一左右。</p><p><br /></p><p>一家电池厂越做越大，对头号客户的依赖反而越来越轻。一家车企高估了来年的销量，电池厂还有机会从别家接到生意。</p><p><br /></p><p class="text-big-title" label="大标题">03小米在亦庄造车，用上了奔驰培育的本地配套</p><p><br /></p><p>2021年3月，雷军宣布造车。四个月后，贾跃亭带着FF在纳斯达克挂牌。当年10月，FF披露，旗舰车96%的关键零部件已选定供应商，量产工装完成了91%。这时，小米汽车公司刚注册一个月。</p><p><br /></p><p>2024年5月，小米SU7上市近两个月，工厂正准备开双班。小米汽车通知消费者，5月25日零时起锁单的标准版，随机装配弗迪或宁德时代的电芯。两种配置的CLTC续航都是700公里，充电15分钟都能补充350公里续航，质保条款也一样。</p><p><br /></p><p>在2025年报中，FF在谈及动力电池时仍提醒投资人，尽管市场上有多家电芯企业可选，公司完成全部资格认证的供应商只有一家，临时更换的余地很小。</p><p><br /></p><p>开发、标定和验证两套电池方案，要多花一笔钱。雷军宣布造车时，小米手握1080亿元现金储备，付得起。中国市场也给了他花这笔钱的机会。两家电池厂都愿意为同一款二十多万元的轿车配套，还能把续航和补能做到同一水平。</p><p><br /></p><p>电芯可以从外地运到北京。另一些零件，距离要按小时来算。</p><p><br /></p><p>在北京亦庄，北汽李尔给三五公里外的北京奔驰和小米汽车供应座椅。从接单到生产、送货，前后只用四个小时。小米选址亦庄，用上了北京奔驰多年培育的本地配套资源。</p><p><br /></p><p>更有意思的是，这批供应商后来也需要小米。</p><p><br /></p><p>今年，上市公司渤海汽车在回复上交所的收购问询时，披露了两家零部件企业按终端车企划分的收入。北汽模塑做保险杠等外饰件，廊坊莱尼做线束。后者给北京奔驰供货超过十年，后来拿到了小米SU7和YU7低压成套线束的独家订单。</p><p><br /></p><p>把两张表加起来看，2024年，两家企业来自北京奔驰的相关收入合计52.74亿元，来自小米的收入8.35亿元。2025年，奔驰这边降到44.86亿元，小米那边升至31.81亿元。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/f31405e2-e783-42bf-bea4-263a02ccd5c0.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>一年里，奔驰少了7.88亿元，小米多了23.47亿元。尤其是廊坊莱尼，到2025年，北京奔驰和小米占它主营业务收入的比例分别为52%和46%，两家客户已经快要平分这家公司的生意。</p><p><br /></p><p>同一份文件里，还有一家做座椅骨架的廊坊安道拓。它同样给北京奔驰供货。2025年，来自北京奔驰的收入从约4亿元降至2.29亿元，全年主营业务收入也由5.32亿元降到4.28亿元。它的客户名单里，少了小米。</p><p><br /></p><p>产业集群的价值，在老客户的订单开始减少时看得尤其清楚。赶上新车型开发，拿到定点，原有的工程团队就有了下一份活儿。等到新车上市、销量榜上出现赢家，这轮生意早已分完。北汽模塑在2022年就拿到了小米第一款车的定点，离SU7开卖还有两年。</p><p><br /></p><p>今年6月，宁德时代、北汽、京能和小米共同投资的电池厂在亦庄下线了首颗电芯，规划年产能15GWh。小米在这家企业里持股5%。雷军当年用上了亦庄现成的配套，如今他也出资给亦庄添了一座工厂。</p><p><br /></p><p class="text-big-title" label="大标题">04没有销量打底，FF中途改设计花掉了上亿美元</p><p><br /></p><p>2024年初，《汽车商业评论》采访贾跃亭，问到FF的供应链布局。他把这件事列为公司的重大失误。按他的说法，当时绝大多数供应商集中在欧美，上市后转向中国的动作又慢了。</p><p><br /></p><p>国际能源署统计，2022年，中国市场电池包均价比北美低20%，2025年价差扩大到30%。该统计覆盖电动车和储能，具体到FF 91，还得看电芯规格、采购数量和双方的付款条件。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/6688bf72-cd24-4823-9f38-565c2cd68f19.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>一款车已经做了好几年，再回头改设计、降成本，又是什么代价？FF年报里有一笔在建工程处置，记录了其中一部分。</p><p><br /></p><p>2021年，FF重新设计了一批零部件，推进降本计划，随之弃用了一批供应商工装、机器和设备。全年处置的相关在建工程价值7205.5万美元。其中6419.1万美元计入当期费用，另外786.4万美元冲减应付账款。</p><p><br /></p><p>另外，新方案往前走，还要花钱。2022年，FF重新组织供应商推进量产，单是外购工程、设计和测试服务的开支，就比上一年增加了约1亿美元。</p><p><br /></p><p>对一家已经卖出几十万辆车的企业而言，换个便宜零件，重新开模、做试验的费用，可以靠以后每辆车省下的钱收回来。销量越大，工程师越有理由为几十块钱的差价改一次设计。</p><p><br /></p><p>FF的麻烦在于，车要便宜一点才有机会多卖。要把车做便宜，财务部门先得相信将来有足够多的人买。</p><p><br /></p><p>2021年上市，FF实际融得约9.91亿美元，扣掉交易费用和偿还部分债务，剩下约7.67亿美元。2022年一年，经营活动和购置厂房设备合计净流出5.06亿美元。与此同时，一些供应商因为过去的付款记录，开始要求提前收款。直到2023年8月，FF才交出第一辆车。</p><p><br /></p><p>在美国造车，企业也有办法把规模做起来。另一家美国电动车公司Rivian，就做成了贾跃亭当年写在融资材料里的那笔快递车生意。</p><p><br /></p><p>2023年2月，Rivian把自研的Enduro电驱装上了送快递的厢式货车，用一台电机驱动前轮。三个月后，搭载两台同系列电机的R1T皮卡在伊利诺伊州下线。</p><p><br /></p><p>Rivian的第一家商用车客户是亚马逊，后者还参与了车辆开发。今年前三季度，亚马逊给Rivian带来了16.18亿美元收入，主要来自电动厢式货车的销售。</p><p><br /></p><p>Rivian自己去找亚马逊，理想买电驱时，汇川早就找过宇通。两条路都能走通。差别在于，创业者开发第一款乘用车时，还得分出多少人和钱，去开拓另一个市场。</p><p><br /></p><p class="text-big-title" label="大标题">05十年之后，FF只能向河北采购整套造车方案</p><p><br /></p><p>今年2月4日，FF控制的GlobeX与河北寰宙汽车销售有限公司签订了工程服务协议，准备在美国投产400伏纯电版FX Super One。</p><p><br /></p><p>造一辆FF 91，FF要向约200家供应商采购约2200种零部件。到了FX Super One，大部分零部件和工程服务都集中到一家供应商手里。中国企业能提供的服务，已经细到协助在中国调试座舱软件，以及为加州工厂设计车辆返修工艺。</p><p><br /></p><p>报价单里，研发费6.2亿元，包含中国境内的产线改造和试验认证等费用，汉福德工厂的制造工程另行议价。零部件开发费有两种付款方式，一种按进度分四次预付，另一种一次付清。合同举例说明哪些部件可能需要一次付清，点名的正是动力电池。</p><p><br /></p><p>双方连将来量产后订单偏少的因素也算好了。年度采购量低于约定目标的八成，中方有权就差额部分对应的管理利润和平台使用费要求补偿，或提高次年的收费。具体金额另行协商。</p><p><br /></p><p>项目在开发阶段就停了下来。按双方签署的补充协议，出于商业安排和提升产品竞争力的考虑，GlobeX提议自4月3日起暂停项目。到那天，已有1.16亿元款项到期，实际支付3100万元。双方约定，继续履行原协议，先结清欠款。</p><p><br /></p><p>这一个项目的到期欠款本金是8500万元，几乎等于FF整个集团当时的现金家底。往前推三天，3月31日，FF合并报表上的现金及现金等价物为1223.1万美元，按当天汇率中间价折合人民币约8463万元。</p><p><br /></p><p>回头看，FF在中国供应链上的采购清单，恰好记录了这家公司十余年来的位置变化。早期做FF 91，它还能以整车厂的身份挑选中外供应商，按自己的图纸定制大电池和车身部件；到了FX Super One，它买的已经是现成的整车平台、调试好的软件和返修工艺。</p><p><br /></p><p>但即便把研发和制造环节外包出去，整车生意依然需要持续的现金流来履约。在合同里，中方用“采购量低于八成需补偿”和“一次付清电池开发费”锁定了风险；而在另一端，FF已经拿不出下一笔8500万元的工程款。</p><p><br /></p><p>2014年乐视宣布造车时，中国新能源汽车全年的销量还不到8万辆。十二年后，中国汽车供应链已经能把整套量产方案打包出口，贾跃亭却在这场长跑的终点前，把整车业务摆上了投行的待售清单。（作者：汽车财报工作室）</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 考试周临近，AI手表卖爆了</title>
+        <link>https://www.huxiu.com/article/4913330.html?f=rss</link>
+        <guid isPermaLink="false">9868e93e5046db0efef08164640b026afc377d343edb347b29520bb6850d946f</guid>
+        <pubDate>Mon, 14 Dec 2026 15:46:51 +0800</pubDate>
+        <author>界面新闻©</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以二手平台实地检索和韩国作弊数据为切口，揭示AI手表作弊产业链的供需实况与监管盲区，事实密度高，对教育技术治理有长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&amp;mid=2651008905&amp;idx=1&amp;sn=77547866219ae415121b2465ed416cd7&amp;chksm=bca6e6aabb4bbecd84389042e7e3caa4c5983300986537986ef0ec10a14e291e756e5ba5bed7#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 界面新闻 </span></a><span class="text-remarks">，作者：张旭</span></p><p><br /></p><p>自带摄像头、能够联网搜题的智能手表，正被学生用于考场作弊。考试周临近，“拍照搜题”设备需求也快速上涨。</p><p><br /></p><p>如何应对AI作弊，已是全球性问题。韩国注册税务师资格考试最近曝出一起作弊案：第一名考生承认使用生成式AI作弊。整个作弊过程未被监考人员发现。报道称，今年韩国高考查处作弊行为474起，较去年同期增加69.9%，其中涉及智能设备的作弊行为达到112起。</p><p><br /></p><p>回到国内，2026年12月9日，界面新闻在二手电商平台以“拍照搜题手表”为检索词，页面跳出几十款大小接近普通智能手表的产品，价格从178元至698元不等，产品页面关键词高度一致：拍照搜题、学生专用。个别商品图还展示使用场景：使用者将表盘对准摊开的试卷，表带侧边伸出一个可以转动的小摄像头，以此拍照搜题。</p><p><br /></p><p>一名研究生告诉界面新闻，她曾用手表拍照搜题用于英语考试，全程未被发现。</p><p><br /></p><p>在商家的表述里，是否会被发现，取决于使用者的操作。这类智能手表在市面上公开流通，隐蔽的作弊工具不断迭代，也让高校考场的防作弊压力再度凸显。</p><p><br /></p><p class="text-big-title" label="大标题">考试周临近，“拍照搜题”设备需求上涨</p><p><br /></p><p>部分带有“拍照搜题”功能的此类产品，原本定位是面向中小学生的课后作业辅导工具，帮助学生理解题目，减轻家长辅导负担。“双减”政策出台后，面向中小学生的拍照搜题服务随之转型。</p><p><br /></p><p>据教育部官网2021年12月消息，“拍照搜题”类作业App暂时下线整改，缘因这类产品“惰化学生思维能力、影响学生独立思考、违背教育教学规律”。此后，各大平台上的搜题类App陆续收缩，作业帮、小猿搜题的拍照搜题功能相继调整。</p><p><br /></p><p>需求并没有随之消失。市面上出现一批带有小型摄像头的智能手表，可通过作业帮等搜题App或者AI软件识别作答。这类功能原用于作业答疑，如今却被部分学生用于考场答题。</p><p><br /></p><p>在某社交平台的评论区，能看到不少高校学生出售该类手表，也有学生备注预算，留言求购。</p><p><br /></p><p>还有一类是租赁手表。界面新闻在二手电商平台发现，具备上述摄像功能的智能手表按天出租，15元/天，需先交押金269元。商家在商品主页称，“该手表租赁方式灵活，非常适合短期需要高质量学习辅助工具的学生。”</p><p><br /></p><p>“一到期末，要提前10天左右预定。”一名二手电商平台商家告诉界面新闻，期末周大学生需求上涨，如果下单时间晚了，有时候还不一定订得到。界面新闻后续联系到一位IP属地为北京的二手租赁商，对方称，北京同城的库存已经发完，最快从河北调货，也需要一天时间。</p><p><br /></p><p>12月9日，界面新闻以手机维修店主身份，联系上一名在深圳华强北开档口的手表批发商余新。</p><p><br /></p><p>他同时向界面新闻证实，期中、期末等考试节点，需求会集中爆发，但商家不会等到临考才做推广。在他看来，学校本身是一个封闭的流量池，学生群体内部传播性极强，只要有一名学生使用并认可，口碑便会在班级、年级之间不断扩散。</p><p><br /></p><p>天津某高校研究生郑姿刚考完期末考试，就在评论区挂出了自己的手表。她告诉界面新闻，研究生的学期期末考安排得较早，她曾用手表拍照搜题用于此次英语考试，全程未被发现。</p><p><br /></p><p>考试过程中，郑姿先用手表的拍照功能拍题，再打开某生成式AI工具上传题干截图搜索答案。“我感觉手表操作起来还是比较灵敏，提前20分钟交卷。”郑姿说，这类手表相当于一部小型手机。</p><p><br /></p><p>当然也有露出破绽者。重庆某高校本科生小赵，今年暑期期末考试时用手表搜题被监考人员当场发现。“学校让我在开除和退学之间选择。”他说。</p><p><br /></p><p>河北一高校教务老师告诉界面新闻，学期期末考试是由学校自行组织，以她所在学校为例，考场并不会备有金属探测仪，加上手表体积小，作弊行为很难被发现。一旦查实，通常给予学生留校察看处分。但据她了解，华东地区部分高校管理更为严格，若发现学生作弊，会要求其退学。</p><p><br /></p><p class="text-big-title" label="大标题">“学生怎么用，我们管不着”</p><p><br /></p><p>不同价位的搜题智能手表，在运行流畅度、屏幕观感和摄像画质上存在差异。</p><p><br /></p><p>界面新闻在某平台购买了一款售价为298元的华强北S12Promax智能手表。商家称，产品的功能之一是支持拍照搜题。收到产品后，记者从表盘左侧插入SIM卡，激活手表。表盘功能齐全，微信、QQ、抖音等应用均可打开，看上去像一部小型手机。安装AI软件则需按照商家指令下载某应用市场，再从应用宝内安装。整个过程并不顺畅，手表容易黑屏。随后，界面新闻尝试拍照搜题，答案能搜出，但手表屏幕较小，摄像头清晰度不够，拍一道题也要花费不少时间。</p><p><br /></p><p>另一款售价698元的同款手表，页面标注800万像素摄像头。相较低价款，这款手表运行丝滑流畅，手指轻滑便可自如切换页面，各类应用均可正常打开，不需要等待。手表还自带拍照搜题软件“作业帮”，无需自行在应用市场下载。另外，用相机拍出的画质更为清晰，照片直接上传至作业帮，仅需1秒便可呈现答案。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/83c3c455-4fbe-406d-aeb4-ac700fe00089.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">两款价位不同的智能手表，左为298低价位款，右为698高价款。摄影：张旭</p><p><br /></p><p>学生贾悦测试过手表功能，但并未用于考试。她告诉界面新闻，自己学校管得严，查出来会被记大过。在她看来，手表的摄像头传感器太小，拍题也受限，“如果被发现，得不偿失。”</p><p><br /></p><p>界面新闻调查发现，这类手表多来自深圳华强北的白牌工厂，没有正规品牌，依托公模批量生产。机身不带品牌标识，以无品牌的白货形式在电商平台流通。</p><p><br /></p><p>余新的主营业务是带摄像头的小屏智能手表批发，偶尔也做耳机业务。在近20分钟的通话里，他向界面新闻传授售卖底线：可以给客户讲手表自带的搜题功能，但不能引导其作弊。</p><p><br /></p><p>余新的视频号内容都是关于手表的介绍。其中一则视频提到，插卡手表和蓝牙手表最大的区别在于可以插卡，能下载各种软件。手表带有摄像头，可以用来拍照搜题或者日常生活记录都没有问题。</p><p><br /></p><p>对部分学生利用手表作弊的情况，余新有一套自己的说辞：不能向学生提及作弊，只能讲搜题学习有多方便。在余新看来，这一风险跟收益不成正比。</p><p><br /></p><p>入驻电商平台的多数商家与余新持有一致看法。当界面新闻问及是否可用作期末考试拍照搜题，某商家表示，产品仅搜题学习用，请正途使用。但产品页是将“支持AI拍照搜题”“供大学生学习上网”作为宣传亮点。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/9df2dcf9-0279-4662-9fc0-572ae2edc7ac.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">二手平台与电商平台产品宣传页展示。图片来源：截图</p><p><br /></p><p>而多位入驻二手电商平台的商家直接向界面新闻表示，这类手表就是“考试专卖”，均清楚产品背后可供学生用于作弊的隐藏功能。有商家还建议，若用于考试，可选择500万像素的选项，拍照更清楚。</p><p><br /></p><p>被问及产品是否专为搜题设计，余新予以否认。“它不是奔着拍照搜题去研发的。”余新说，手表能刷抖音、听歌、登录微信开视频、回消息，摄像头也可用于扫码付款，“基本就是缩小版的手机”。市面上的品牌运动手表没有类似功能。“我们这款手表就是多个摄像头配置。”</p><p><br /></p><p>余新的客户中，学生占一半，其余是上班族。“还有进厂做工不方便携带手机的人会需要，把手表当成手机替代品。”他提醒，正常卖就行，“就说是学生用的智能手表。”余新告诉界面新闻，自己的档口做了四五年，没有出过问题，“但我们会告诉手下的客服，不要刻意往考试作弊的方向去引导。”</p><p><br /></p><p class="text-big-title" label="大标题">治理之难：设备本身合法</p><p><br /></p><p>国内多所高校已在考场规则中明确禁用智能手表。2026年7月1日，华南农业大学发布通报称，校内已发现并处理多起考生携带智能眼镜等设备入场、企图作弊的行为，并明确智能手表（手环）属于禁带范围，“无论是否开机、是否查看”一经发现即按作弊处理。</p><p><br /></p><p>今年8月，东北农业大学将智能手表与手机并列为“考试作弊高危工具”，要求监考人员重点观察考生“反复查看手腕腕表”等异常动作。11月，南通大学再次重申同一口径，称凡是将手机、智能眼镜、智能手表（手环）、蓝牙耳机、隐形耳机等新型智能穿戴设备带入考场（无论是否开机、是否查看），一经发现，即按作弊处理，成绩记为无效，并视情节轻重给予记过及以上处分。</p><p><br /></p><p>上述高校教师告诉界面新闻，用智能手表拍照搜题，本质仍是作弊，这一点态度要明确。“它本来是通讯工具，带进考场、拿来拍照搜题，破坏了考试公平。”她认为，手表的隐秘性也让学生产生了侥幸心理。</p><p><br /></p><p>国家层面对这类设备的态度早已明确。2012年4月1日起施行的《国家教育考试违规处理办法》第6条之四规定，携带具有发送或者接收信息功能的设备进入考场应当认定为考试作弊。今年6月，教育部发布2026年高考预警信息，其中提到，根据《国家教育考试违规处理办法》，“无论何种理由、无论是否使用，携带手机、智能手表(手环)、智能眼镜等进入考场即构成作弊。”</p><p><br /></p><p>不过，上述规定适用于国家教育考试。一般校内考试规则由各校依据《普通高等学校学生管理规定》自行制定，认定标准和处分尺度并不统一，但仍须符合上位规章。上述教师表示，治理难点还在于，设备本身是合法商品。作为电子产品，正常生产、批发、零售，并不违法。违规的是学生带进考场这一步。这意味着校方需加强监管约束。</p><p><br /></p><p>华东师范大学教育信息技术学系教授、中国人工智能学会智能教育技术专业委员会主任陈向东此前接受中青报采访时表示，学校管理防范只是治标，改变教学内容和评价方式才是治本。“如果一道题，学生只要拍给AI，几秒钟就能得到一个高质量答案，那么除了追究作弊，我们也应该反过来问一句：这样的题，今天还是不是一道好的考试题？”</p><p><br /></p><p>（*以上采访对象均为化名。）</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 腾讯真有危机吗？</title>
+        <link>https://www.huxiu.com/article/4913341.html?f=rss</link>
+        <guid isPermaLink="false">f57025669441216de3955a8addb8c3939cee916d2cda013af774c09e898da007</guid>
+        <pubDate>Mon, 14 Dec 2026 16:15:07 +0800</pubDate>
+        <author>亿邦动力</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以马化腾罕见危机讲话为切口，结合股价腰斩、估值跌至历史低位与康波周期框架，拆解腾讯面临的系统性挑战，具备产业周期视角与长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MjM5NjAxNDE2MA==&amp;mid=2651121766&amp;idx=1&amp;sn=d6ffe322c3d82e6db0f723cd81b61aa3&amp;chksm=bc1b2ea80dcbadfa9e74a454cf319d359d63f358311e73bd397c49bdc491a810d035964f3ea5#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 亿邦动力 </span></a><span class="text-remarks">，作者：杨谭</span></p><p><br /></p><p>一向低调内敛的马化腾在腾讯28周年司庆和总办LinkTime上的讲话变了风格。</p><p><br /></p><p>措辞之严厉，言语之迫切，在腾讯历史上颇为罕见。“生死存亡”“浪已经杀过来了”“现在不是和平年代”“陆战变海战”等，充满了绝境般的危机感。</p><p><br /></p><p>一家年营收超过7500亿元、经营利润超过2800亿元的互联网巨头公司，用这样的语言来描述自己的处境，到底发生了什么？</p><p><br /></p><p>把“危机”这个词在腾讯身上拆开来看，我们会发现：2026年内，腾讯股价已从年初633港元附近的高点一路下行，11月一度跌破350港元，创近一年新低，连一向唱多腾讯的段永平也已经很少再夸腾讯了。资本市场甚至给出了10-12倍左右的前瞻市盈率，这是腾讯历史上少有的低估值还鲜有人问津的时刻。</p><p><br /></p><p>1925年，前苏联经济学家尼古拉·康德拉季耶夫在《经济生活中的长波》中提出过一个理论，人类经济发展每隔一段时间就会出现一波大的周期，学界称为“康波周期”。经后来经济学家改进后的康波周期（又称长波理论）认为，一场大的技术变革会带来50-60年左右的经济红利，其中颠覆性的技术创新是长波形成的根源，每一轮周期都会带来生产与经济的重新分配。</p><p><br /></p><p>市场普遍认为，第五次信息技术革命开始于上世纪80年代，当下已正好走过近50年时间，腾讯作为互联网信息技术革命的最大受益者之一，吃尽了背后的红利。而如今的腾讯，已经走到了这一次康波周期的黄昏位置，旧的周期资产很难再有新的增长，而下一波以AI为主导、新能源与生物技术等多形态并行的周期，腾讯还没有拿稳船票。</p><p><br /></p><p>所以，更准确地说，腾讯的危机，或许是第六次康波切换所带来的周期性危机。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/9802d43d-dc48-4885-9ffd-d900cb3d0803.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">腾讯的康波坐标：第五波周期的黄昏</p><p><br /></p><p>康波周期的核心洞见并不复杂：每一轮长约50到60年的技术革命带来的经济变化，都会经历复苏、繁荣、衰退、萧条的完整节律。而上一波萧条期末端到下一次复苏期起点之间，恰恰是旧技术产业出清与新技术资本积聚同时发生的窗口。</p><p><br /></p><p>纵观历史可以发现，前五次康波周期，均是由革命性技术推动，也都经历过从扩散到耗竭的交替过程。蒸汽机、铁路、电气、石油与汽车、信息技术，每一轮都由一组主导技术点燃，在渗透率爬坡中造就繁荣，又在红利边际递减后进入出清。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/edd34b1f-5744-49f1-ac54-4570600a6979.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>第五轮信息技术周期大约从上世纪80年代左右起步，互联网商业化催生“.com”热潮，2001年泡沫破灭后移动互联网接力，中国借此实现跨越式追赶。2008年金融危机被广泛视为衰退期的标志性事件，2018年以后，信息技术对生产率的边际提升开始逐渐递减。</p><p><br /></p><p>腾讯正是在这轮信息革命周期中崛起，依托的是一组极为清晰的路径：随着互联网、移动互联网以及底层信息技术的发展，腾讯从QQ到微信，抓住了中国互联网由PC到移动迁移的最大流量入口。腾讯凭借强有力的社交关系链和低迁移成本，依靠信息技术所展现的网络效应、规模效应和生态协同，成为了第五次信息技术革命周期中价值捕获能力最强的企业之一。</p><p><br /></p><p>然而，2026年，主流判断已经趋于一致：第五轮以信息技术驱动的康波进入尾声，第六轮以AI人工智能为主导、新能源以及生物技术为辅助的核心康波处于酝酿启动的临界点。</p><p><br /></p><p>腾讯的核心资产价值正在被第六次智能革命的重构力量所侵蚀，它向新周期跃迁所需要的资本强度和组织形态尚未完全形成，旧周期中形成的利润结构以及文化基因让它面对新的市场周期时不得不发生剧烈阵痛。</p><p><br /></p><p>对此，天使投资人、人工智能专家郭涛表示，的确，从康波周期视角来看，第五轮信息技术周期确实步入尾声，过去数十年，互联网依托PC、移动终端完成用户渗透，社交、流量变现模式走到增长瓶颈，增量空间显著收窄。腾讯正是这一轮周期里最成功的受益者，依靠社交基本盘搭建起成熟的商业体系，创造出稳定丰厚的利润。但原有增长逻辑正在失效，用户红利见顶，单纯依靠传统业务很难维持过往增速。AI作为全新技术主线正在冲击原有产业格局，旧周期资产的估值逻辑随之松动，腾讯股价表现也恰好印证了周期交替阶段的典型特征，新旧动能切换往往伴随剧烈震荡。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/45eef0fd-fa41-4f8e-9c1a-809dcdc31a3a.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">战略裂缝：“敢为天下后”的失效</p><p><br /></p><p>众所周知，腾讯过去二十八年的成功，建立在一套“轻”的哲学之上。</p><p><br /></p><p>不管是互联网还是移动互联网时代，软件和社交网络的复制成本极低，其边际成本随着用户的增长会降低，腾讯只需要守住流量阀门，等别人把路趟平再后发制人即可。</p><p><br /></p><p>同时，与这种轻资产模式相匹配的，是“联邦制”的组织架构——各事业群拥有独立的预算、技术和决策权，在各自领地内灵活试错。微信和游戏的崛起，都受益于这种分权逻辑。</p><p><br /></p><p>但大模型时代的预训练底座是一门“重工业”，算力必须提前投入，并且需要长期集中攻坚，各部门分开试错训不出好模型，如果按腾讯以往的方式，等风口明朗再跟进则连上牌桌的资格都没有了。而且更关键的是，这种AI重资产的模式需要算力集中采购、数据集中喂养、模型统一调度，与联邦制的分权惯性存在根本冲突。过去那种引以为豪的分权赛马机制或许会成为消耗和阻碍。</p><p><br /></p><p>另外，腾讯过去“敢为天下后”的文化基因，在当下需要快速创新变革的AI时代已经不具优势。</p><p><br /></p><p>“敢为天下后”所依赖的时间结构在AI时代发生了根本性的倒转。在移动互联网的康波中，后发策略的安全性建立在一个隐含假设之上：先行者探索出的需求是可观测、可复制的，整体的边际成本可控，并且是随着规模增加而大幅递减的，后发者进入时，赛道的边界和规则已经相对清晰，等待的成本有限，甚至可以因为规避了先行者的试错成本而获得“后发优势”。</p><p><br /></p><p>但是，大模型竞争的数据飞轮和规模定律改变了等待的成本函数。模型的每一次迭代都需要海量用户交互数据来驱动下一轮优化，而用户向头部模型的聚集又进一步加速了数据的积累——这是一个在时间上具有超级正反馈和累积效应的循环，而非一个可以被“等一等再复制”所能轻易抹平的坐标。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/a604f14f-2164-477d-8987-e9e79ace66c9.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>更值得警惕的是“AI时差”的度量，从ChatGPT在2022年底引爆全球竞赛，到腾讯在AI赛道上第一次旗帜鲜明地发出自己的声音，中间隔了1200多天。</p><p><br /></p><p>在这1200多天里，字节将AI视为空前的、比PC+Web还要大的行业核心机遇，张一鸣以“创始人工程”的规格推进“研用分离”，让Seed（基础模型研究）和Flow（AI产品创新）两大单元与抖音平级甚至更高来对待。而腾讯的“技术中台+业务联邦”架构设定，TEG（腾讯技术工程事业群）起初需要自负盈亏。</p><p><br /></p><p>然而，AI竞争的残酷之处在于，方向恰恰是在大量投入和试错中被“做”清晰的，而非在投入之前被“看”清晰的。腾讯文化中那种“看准了再出手”的克制，在方向模糊的AI早期阶段，已经变得迟滞了。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/70a757a8-38ab-45a7-9414-f977a197985d.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">腾讯的周期危机：三个印证推论</p><p><br /></p><p>关于腾讯在第五次康波周期中衰退表现，其财务和运营数据中有三个可以印证的角度。</p><p><br /></p><p>首先，是流量池的物理极限已经到顶。2026年9月底，微信及WeChat合并月活跃账户14.49亿。在一个覆盖几乎全部中国移动互联网人口的池子里，继续期待用户数的增长来驱动商业化，已经不再现实。腾讯过去所有的增长叙事，如广告加载、电商渗透、支付交叉销售、游戏分发等，都隐含着一个前提：池子在变大，渗透在加厚。而如今，这个前提消失了。</p><p><br /></p><p>而且，更微妙的变化发生在时长层面。2026年7月，抖音的总使用时长首次超过微信，字节系五款应用合计拿下中国移动互联网Top 50应用总时长的40.9%，腾讯系为29.1%。如今，全民互联网时间已被字节系占据了大部分。</p><p><br /></p><p>流量不再增长，而注意力的竞争在加剧，意味着腾讯生态内部各业务对同一批用户时间的争夺，正在从增量分配变成存量争夺。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/a03ad378-c96f-476d-bc7d-de9f7faa691f.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>其次，腾讯旧引擎的现金流正在被新投入系统性的抽调。2026年第三季度腾讯资本开支814亿元，同比增长527%，超过2025年全年。同时，前三季度累计1662亿元，接近过去三年投入的总和。剔除新AI产品（元宝、混元等）后，经营利润本可同比增长8%，计入之后，则同比下降6.2%，新AI产品单季对利润的拖累已经超过150亿元。</p><p><br /></p><p>尽管旧业务（游戏、广告、金融科技）仍在产生利润，但这些利润的增量，正在被一个尚未形成收入闭环的重资产技术栈道所吸收。管理层在财报电话会上给出的时间表是：2026年余下时间及2027年各季度资本开支将围绕当前峰值波动，可能要到2028年才会好转。</p><p><br /></p><p>另外，资本市场似乎已经提前用定价完成了估值确认。腾讯股价年内下跌已经超过40%，并且第三季度回购规模仅约70亿港元，同比减少近七成。分析来看，回购缩水主要由于AI资本开支挤压的原因，腾讯已经没有更多钱来主动承接自身股票。腾讯管理层早在2026年3月就明确表示，为了增加AI投资，全年回购金额可能低于去年。</p><p><br /></p><p>而另一个更深层的信号在于定价逻辑的切换，腾讯自己也处在了首尾难顾的犹豫阶段。市场不再用互联网平台的市盈率给腾讯定价，开始用新周期下，重资产型AI基础设施公司去审视它。前者看重的是过去腾讯轻资产、高毛利带来的稳定自由现金流，而后者则需要看到算力投入与收入之间的因果链，显然腾讯自己也没有足够的信心看见未来。</p><p><br /></p><p>可以说，腾讯目前站在了两种框架之间的尴尬位置，两边的标准目前又都不满足。</p><p><br /></p><p>更关键的，业务层面，腾讯也呈现出这种结构性的危机感，其多条增长曲线在同一个时间窗口内均逼近了各自的周期边界。</p><p><br /></p><p>比如游戏方面，国内韧性尚存，但海外引擎却失速。数据显示，2026年第三季度腾讯本土游戏收入增长11%，由《三角洲行动》《王者荣耀》等常青产品支撑。但国际游戏收入同比下降9%，剔除汇率后仍下降4%，老款头部产品进入生命周期衰减期，新超级爆款未能及时补位。</p><p><br /></p><p>事实上，中国游戏用户规模6.84亿，同比增长仅0.82%，行业早已经进入存量内卷阶段。长期以来，腾讯在国内的增长更多是接力式的，而非扩张式的，往往都是用新产品的流水接住老产品的衰减。虽然接力赛可以维持一段时间，但它对新产品成功率的依赖，远高于对市场增量的依赖。并且，当下整体的游戏市场正受短剧的强烈冲击。</p><p><br /></p><p>广告方面，视频号是腾讯当前最健康的增长曲线，但它的空间是在追赶者位置上争取的。腾讯第三季度营销服务收入增长18%，视频号使用时长同比提升超过20%；然而，视频号的广告加载率目前约4%-5%，远低于抖音的15%-20%。</p><p><br /></p><p>抖音已经定义了短视频广告的用户耐受度和商家投放习惯，视频号是在一个成熟品类中以追赶者身份提升变现效率，单位增长的获取成本会系统性地高于先行者。另外，视频号的电商GMV与抖音之间存在着数量级的差距，这也进一步限制了广告与交易之间的协同深度。</p><p><br /></p><p>金融科技方面就更加难说，监管已经从“事件冲击”变为“常态化约束”。支付平台嵌入信贷的全链路被纳入金融产品网络营销监管框架，过去依赖支付入口交叉销售信贷产品的增长模式面临持续收窄。与此同时，监管对支付手续费减费让利的要求长期存在，费率承压使得这一板块的增长只能跟随居民消费大盘，而消费大盘本身并不提供超额增速。目前对于这个板块来说，腾讯已经处于一个尴尬又头疼的位置：增长也不是，不增长也不是。</p><p><br /></p><p>将这些线索放在一起，图景似乎就很清晰，尽管腾讯的旧引擎并没有“熄火”，但它们同时进入了低增速、高竞争、强约束的区间。在康波框架下，这正是旧技术范式红利耗尽的典型表征，不是旧技术不再有用，而是它继续扩张的边际回报已经低到无法独立支撑一家巨头企业的增长，最后只能慢慢沦落为一个如传统基础设施一样的服务系统。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-14/e489a85c-1b72-48c5-8342-4d567f102fc7.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">腾讯能抢到第六次AI周期的第几等船票？</p><p><br /></p><p>当然，这次危机叙事中，腾讯在AI上并非毫无进展，只是这一进展对于曾经那个尝尽了第五大周期红利的巨头来说，似乎不足为道。</p><p><br /></p><p>首先是元宝的受挫已经有目共睹，元宝月活与豆包不在一个量级，独立C端的AI大模型已经不是腾讯擅长的战场。剩下的，就是B端的服务，也就是那个被寄予厚望的AI办公助手WorkBuddy。数据显示，第三季度WorkBuddy日活超1000万，年化收入突破5亿美元。而问题是这5亿美元收入，相对于单季814亿元资本开支和152亿元AI利润拖累，仍然是一个需要以年为单位观察的变量。</p><p><br /></p><p>而且，办公已经成为大厂集中抢占的入口，竞争格局瞬息万变。尽管WorkBuddy目前在国内办公AI Agent赛道处于领跑位置，但格局已从"一家独大"演变为腾讯、字节、阿里三足鼎立，字节已经打通豆包+扣子+TRAE Work+飞书全链路闭环，竞争焦点正从单点能力转向生态与入口。用发展的眼光来看，这个赛道未来也并不会成为赢家通吃的局面，而是多寡头并存的竞争格局。</p><p><br /></p><p>可以说，当下的腾讯，旧引擎的黄昏是确定的，新引擎的黎明却还看不见，而站在两者之间的，是正在扩大的现金流缺口。放在康波萧条时期中看，旧技术的盈利模式正在被强制出清，而新的盈利逻辑尚未成形，腾讯所经历的，正是这一宏观过程的真实映照。</p><p><br /></p><p>对此，中国企业资本联盟副理事长柏文喜评价道，马化腾28年跨过PC、移动、产业互联网三次迭代，每次都在业务还健康时先动手，这份“体温正常时承认脆弱”的能力是腾讯被低估的资产。腾讯的机会可能还在，但已经不再是康波必然轮回来的躺赢，而是当下执行的AI战略能否兑现。</p><p><br /></p><p class="text-big-title" label="大标题">回到最开始的那个问题：腾讯到底有没有危机？</p><p><br /></p><p>笔者认为，要回答这个问题，腾讯需要清楚地意识到以下三个关键核心：</p><p><br /></p><p>1目前来看，相比于互联网时代，AI并没有那样强的网络效应，腾讯过去积累的流量池并不必然成为优势。如果腾讯在底层模型上没有一席之地，这对于曾经信息技术时代的王者来说，几乎等于失去了下一次浪潮的核心机会，腾讯还能否像过去一样突出重围？值得怀疑！</p><p><br /></p><p>2长远来看，AI正在改写整个经济函数的斜率，放大和缩小的速度都在极速变化，腾讯秉持的“敢为天下后”的组织基因，在AI智能时代是否会成为潜在包袱？</p><p><br /></p><p>3历史上看，成功跨越两次以上大周期的企业极其少见，像过去大多数互联网企业从PC端到移动端的转移，包括微软在手机方向掉队后选择云计算等，都属于在大的信息技术浪潮中的小波段转型，这种转型也相对容易。而当下摆在腾讯面前的，是AI时代的新三个方向：</p><p><br /></p><ul class="list-paddingleft-2"><li><p>以语言知识输入（出）为基础的AI模型，应用于内容生成场景；</p><p><br /></p></li><li><p>以具身智能机器人等制造业为基础的物理型AI；</p><p><br /></p></li><li><p>以AI for science为基础，在生物医药、新能源、新材料等重大技术上的创新性突破；</p><p><br /></p></li></ul><p>腾讯似乎只有在第一个极度热烈的红海中竞争，后两者，已经没有给腾讯留下实质性的机会。而某种程度上，即便第一个方向腾讯竞争成功，它也完全不足以撑起一场大的技术浪潮，良莠不齐的AI内容反而是一场极大的资源和算力消耗。</p><p><br /></p><p>所以，如果答案是清晰的“有”，当前的危机就是第六轮康波复苏期到来之前的一段暗区，腾讯能否用当下利润买到AI时代的第一等船票就成了关键。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.2分] 国家赔偿中那句“对不起”，该如何说？</title>
+        <link>http://www.infzm.com/contents/347142</link>
+        <guid isPermaLink="false">1c07b60caf9a27b3a08a5e9950fefbc1c0bd449c60c8480e2399424b227f63f1</guid>
+        <pubDate>Sun, 13 Dec 2026 21:55:41 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.2 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以蒋昊宇案切入，揭示国家赔偿中赔礼道歉等非金钱赔偿长期被虚置的制度困境，结合学者分析，具法治实践参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <div><i>2026-12-12 14:30:00</i></div><p><img alt="国家赔偿法的实践中，消除影响、恢复名誉和赔礼道歉没有得到足够重视。视觉中国图" border="0" height="1280" src="https://images.infzm.com/cms/medias/image/26/12/12/f5f1885ff0.jpg" width="1920" /></p>
+<p style="color: #999999; text-align: center;">国家赔偿法的实践中，消除影响、恢复名誉和赔礼道歉没有得到足够重视。视觉中国图</p>
+<p style="text-align: justify;">一场“迟到的道歉”，让国家赔偿中的非金钱赔偿受到关注。</p>
+<p style="text-align: justify;">2023年10月，湘西州中级人民法院作出国家赔偿决定，要求吉首市人民检察院为蒋昊宇（化名）消除影响、恢复名誉，并向他赔礼道歉。三年后，检察院工作人员来到蒋昊宇户籍所在地张贴公告，并提出当面道歉。</p>
+<p style="text-align: justify;">蒋昊宇曾是湖南省吉首市第二中学的一名初中生。2019年5月，14岁的他在学校遭到15名学生围殴，持刀反抗，造成三名学生受伤。同年8月，他因涉嫌故意伤害被刑事拘留。2020年7月，吉首市人民法院认定他的行为构成正当防卫，判决无罪。此前，他已被羁押336天。检察机关随后提出抗诉，直到2022年11月撤回抗诉，无罪判决才正式生效。</p>
+<p style="text-align: justify;">根据国家赔偿决定书，除支付人身自由赔偿金和精神损害抚慰金共约22万元外，吉首市人民检察院还要为他消除影响、恢复名誉并赔礼道歉。<span style="text-align: justify;">（详见南方周末报道<a href="https://www.infzm.com/contents/347140" target="_self">《无罪释放的少年，不接受检察院“迟到的道歉”》</a>）</span></p>
+<p style="text-align: justify;">浙江大学立法研究院副研究员、法学博士蒋成旭长期研究国家赔偿法。在他看来，消除影响、恢复名誉和赔礼道歉，在实践中往往没有得到足够重视。相比明确的金钱赔偿，这三项义务的履行方式和完成标准都比较模糊，也因此留下不少争议。</p>
+<h4>宣告无罪不等于恢复名誉</h4>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>很多人会觉得，法院已经判了无罪，为什么还需要赔偿义务机关消除影响、恢复名誉、赔礼道歉？</p>
+<p style="text-align: justify;"><strong><strong>蒋成旭：</strong><span></span></strong>1994年国家赔偿法出台时，就规定了这三种赔偿方式。它们最早来自民事法律，1987年施行的民法通则就规定，公民的名誉权、荣誉权等受到侵害的，有权要求恢复名誉、消除影响、赔礼道歉。后来在国家赔偿法立法过程中，一些全国人大常委会委员、法律专家和有关部门提出，国家机关侵犯公民的人格权益，也应当为受害人恢复名誉。</p>
+<p style="text-align: justify;">无罪判决和恢复名誉解决的不是同一个问题。无罪判决确认当事人没有犯罪，解决的是法律层面的问题。但当事人此前受到的社会影响，不会因为一纸判决就自然消失。</p>
+<p style="text-align: justify;">尤其是刑事案件。一个人被公安机关采取强制措施，被检察机关公诉，甚至被法院判刑，这些事情本身就可能对他的名誉造成影响。即使后来宣告无罪，这些影响也不会自动消失。消除影响、恢复名誉，就是通过后续措施澄清事实，让当事人在社会生活中恢复原有的名誉。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>国家赔偿法第三十五条把消除影响、恢复名誉和赔礼道歉放在一起。它们分别要解决什么问题？</p>
+<p style="text-align: justify;"><strong><strong>蒋成旭：</strong><span></span></strong>这三项义务在法律上有不同的侧重点。消除影响和恢复名誉通常放在一起讨论。打个比方，一个人原先被错误地当成罪犯，这个信息就像一张错误告示，已经被张贴出去。后来法院宣告他无罪，消除影响就是把那张错误的告示撕下来，让错误信息不再继续传播。恢复名誉则相当于再贴一张正确的告示，让这个人重新回到原本清白的状态。两者的对象主要是第三人，也就是社会公众。</p>
+<p style="text-align: justify;">赔礼道歉则不同。它主要针对受害人本人，要求造成损害的一方对受害人表达歉意，承认自己给对方造成了伤害。</p>
+<p style="text-align: justify;"><strong><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong><span></span></strong>如果当事人不主动提出要求赔礼道歉，检察机关是不是就可以不做？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>不是这样的。国家赔偿法第三十五条规定，国家机关侵犯公民人身权、致人精神损害的，赔偿义务机关应当在侵权行为影响的范围内，为受害人消除影响、恢复名誉，并赔礼道歉。</p>
+<p style="text-align: justify;">从这个条文的立法技术来看，原则上，即使当事人没有在赔偿申请中主动提出，赔偿义务机关也应当履行这几项义务。除非当事人明确表示放弃，不需要赔礼道歉，否则不能简单地认为，当事人没有提出请求，赔偿义务机关就可以不做。</p>
+<p><img alt="蒋成旭。受访者供图" border="0" height="1790" src="https://images.infzm.com/cms/medias/image/26/12/12/664ac8541e.jpg" width="1920" /></p>
+<p style="color: #999999; text-align: center;">蒋成旭。受访者供图</p>
+<h4>多数决定未明确履行期限</h4>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>法律对消除影响、恢复名誉的具体形式，有什么要求？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>没有统一明确的规定。国家赔偿法的表述比较笼统，相关司法解释列举了一些方式，比如在受害人住所地或者所在单位发布相关信息，在侵权行为直接影响范围内的媒体上予以报道等。但具体采取哪种方式、公告贴多久、应该覆盖哪些人群，法律没有逐一规定。</p>
+<p style="text-align: justify;">我检索整理了截至2026年12月初的公开行政赔偿和国家赔偿文书453份，这些文书支持了消除影响、恢复名誉、赔礼道歉中的至少一项。各地做法不一。有的张贴公告，有的登报，有的在中国裁判文书网或法院网站公开赔偿决定书，还有的到当事人所在的村组、社区当众说明。这453份文书里，写明具体载体、形式或地点的只有145份，约占三分之一；有174份只写了一句“在侵权行为影响的范围内”，具体怎么做，由赔偿义务机关自己把握。</p>
+<p style="text-align: justify;">比如，我检索到四川省广安市中级人民法院赔偿委员会2014年的一份决定，要求华蓥市检察院在决定送达后30日内，到当事人曾被执行刑事拘留的村民小组，组织镇、村、组干部和村民代表，当众向他赔礼道歉、消除影响、恢复名誉。那起案件的赔偿义务机关同样是检察院，履行的地点也在村里，和蒋昊宇的案子比较接近。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>你检索的裁判文书中，有多少明确规定了履行期限？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>453份文书里，国家赔偿决定有346份，写明履行期限的只有13份，约占4%；行政诉讼判决有107份，写明期限的有55份，约占一半。也就是说，绝大多数国家赔偿决定没有明确要求赔偿义务机关在多少天内完成消除影响、恢复名誉和赔礼道歉。需要说明的是，检察院、公安机关自己作出的赔偿决定基本不上网，这些数字反映的是法院作出的决定和判决。</p>
+<p style="text-align: justify;">写了期限的13份国家赔偿决定里，有8份是30日，另外有10日的、60日的，也有3个月的。和这些期限相比，3年多显然太长了。设定履行期限，本来就是为了让义务尽快完成；拖到3年以后再履行，已经很难起到及时消除影响的作用。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>既然法律没有明确时限，赔偿义务机关是不是就可以拖很久不道歉？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>现行法律在这方面留白比较多。但没有写明期限，并不意味着可以无限期拖延。国家赔偿法也规定了应当及时履行赔偿义务。最高人民法院2014年的一份指导意见还要求，法院赔偿委员会作出这类决定的，赔偿义务机关应当自收到决定书之日起30日内主动履行。消除影响、恢复名誉本身就有及时性的要求。</p>
+<h4>“法律对道歉的规定过于简略”</h4>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>相比消除影响、恢复名誉，赔礼道歉的完成标准是不是更难界定？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>是的。消除影响、恢复名誉主要面向第三人，关注的是错误信息有没有得到澄清，影响有没有得到消除。赔礼道歉则是赔偿义务机关向受害人本人表达歉意。目前法律没有明确规定赔礼道歉的完成标准，也没有要求必须书面道歉、当面道歉或者公开道歉。鞠躬等肢体动作，也不是法律上的要求。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>赔偿义务机关当面说一句“对不起”，就算履行了赔礼道歉义务吗？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>只说一句“对不起”，恐怕很难让人感受到诚意。一个像样的道歉，至少要有几个基本要素：起码的歉意；说清楚自己代表哪个机关、为什么道歉；承认给当事人造成了哪些损害。</p>
+<p style="text-align: justify;">很遗憾，目前的法律对道歉具体怎么做、要说些什么，都没有作出规定，法院的决定通常也不写明。我检索的文书里，支持赔礼道歉的381份中，写明是口头、书面还是当面道歉的只有68份。所以从法律上看，只要赔偿义务机关有关负责人当面向当事人表达了歉意，过程也有据可查，就很难认定它没有履行。至于书面道歉、召开座谈会道歉等，法律没有强制要求，但赔偿义务机关如果愿意多走一步，效果往往会好得多。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>当事人接受道歉，是赔礼道歉完成的前提吗？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>我认为当事人接受与否，不宜作为法律上认定道歉完成的前提。有学者在研究行政赔偿诉讼时主张，法院审查道歉是否到位，应当采用“受害人接受”的标准，强调道歉要有实际效果，我很认同这个方向。但如果把它理解成“当事人不接受，道歉就永远不算完成”，在法律上就走得太远了，目前这也不是通行的做法。</p>
+<p style="text-align: justify;">因为法律规定赔偿义务机关负有赔礼道歉的义务，并没有规定必须以当事人接受为前提。如果当事人一直不接受，这项义务就始终了结不掉，赔偿义务机关不知道做到哪一步才算完成，法院也难以判断它是否已经履行。</p>
+<p style="text-align: justify;">每个人对道歉的期待都不一样。有的人希望当面道歉，有的人希望书面道歉，还有的人希望在公开场合道歉。法律很难为每一种期待都设定标准，如果完成与否完全取决于当事人的主观感受，执行成本会非常高，法院也很难给出统一的尺度。所以法律只能守住一条底线，底线之上的部分，更多要靠双方协商和机关的诚意。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>不以接受为前提，怎样防止道歉流于形式？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>不能因为不以当事人接受为前提，就认为赔偿义务机关可以敷衍了事。它仍然要以适当的方式表达歉意，说明造成的损害，并把履行过程记录下来。</p>
+<p style="text-align: justify;">可以设想这样一种情况：双方对道歉方式谈不拢，当事人希望书面道歉，赔偿义务机关只同意口头道歉。按照现行法律，如果赔偿义务机关有关负责人当面说清楚自己代表哪个机关、因为什么事情道歉、给当事人造成了哪些损害，并通过录音、录像或者笔录如实记录下来，那么即使当事人不接受，也可以算作尽到了道歉义务。</p>
+<p style="text-align: justify;">但我想强调，这只是法律上的最低要求，并不意味着这样做就足够好。书面道歉成本不高，当事人可以保存，也便于向别人出示，赔偿义务机关多走这一步并不难。正因为法律对道歉的形式和标准规定得过于简略，双方才容易各执一词，这也是修法时值得考虑的问题。</p>
+<h4>“赔礼道歉和内部追责是两回事”</h4>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>那赔礼道歉必须公开进行吗？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>法律没有要求必须公开。赔礼道歉主要是针对受害人本人，私下道歉也可以满足法律上的最低要求。当然，具体采取什么方式，最好由双方协商。比如受害人认为，向自己的父母道歉就可以接受，或者向代理律师道歉也可以，只要受害人认可，法律上就可以视为履行了赔礼道歉义务。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>你前面说，赔礼道歉本身在法学上也存在争议，主要争议点是什么？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>赔礼道歉带有很强的道德属性。法律可以规定赔偿金额，也可以要求机关采取一定行为，但要通过法律强制一个机关表现得更有道德、更有担当，就比较复杂。法律主要是设定行为底线，而不是要求每个机关都成为道德上高尚的主体。</p>
+<p style="text-align: justify;">还有一个问题是责任归属。我国刑事赔偿中，错误逮捕、错判这类情形主要以损害结果为基础，不论办案机关是否有过错，只要发生符合条件的损害，比如冤假错案，国家就要承担赔偿责任。假设一个人非常无辜，只是因为证据指向他，公安机关、检察机关和法院都按照各自的法定程序办案，最终却造成了冤案。在这种情况下，办案机关可能并没有过错，却仍然需要向受害人赔礼道歉。</p>
+<p style="text-align: justify;">一个没有过错的机关，为什么要承担带有道德谴责意味的赔礼道歉义务？这也是学理上一直存在争议的问题。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>其他国家也会遇到这个问题吗？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>日本、德国的国家赔偿责任，一般以国家机关或者工作人员存在过错为前提。这样做的缺点是，受害人要拿到赔偿，先得证明机关有过错，金钱赔偿的门槛比较高。这两个国家另有专门的刑事补偿法律作为补充，被羁押的人后来被宣告无罪，即使办案人员没有过错，国家也要按法定标准给予补偿。我国对错误逮捕、错判这类情形不问过错，只要符合法定情形，比如被宣告无罪，国家就要赔偿，在金钱救济上对受害人更有利。</p>
+<p style="text-align: justify;">我个人认为，修改国家赔偿法时，可以考虑区分刑事赔偿和刑事补偿，但目的不是提高受害人获得金钱救济的门槛。对于没有过错但客观上造成损害的案件，国家仍应支付补偿金，也应消除影响、恢复名誉，但是否还需要承担赔礼道歉义务，可以进一步讨论。即使认为这类案件仍然应当道歉，这种道歉也主要是对当事人所受损害表达歉意和抚慰，并不等于承认办案人员有过错。所以用“致歉”来表述，可能比带有认错意味的“赔礼道歉”更贴切。这和没有过错时国家给的是“补偿”而不是“赔偿”，是同一个道理。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>但从普通人的角度看，机关办错了案子，如果连公开认错的态度都没有，又怎么让人相信它会认真复盘，避免类似的错误再次发生？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>我理解这种感受。我也认同国家机关做错了，就应该坦率承认。但从法律上说，赔礼道歉和内部追责、案件复盘是两回事。一个机关没有公开赔礼道歉，不代表它内部没有追责；反过来，履行了赔礼道歉，也不代表内部一定完成了责任追究。</p>
+<p style="text-align: justify;">这种对外认错比较谨慎的情况，并不只存在于我国。公共机构对外认错，往往要顾虑机构的公信力，也担心一句道歉会牵出更多的责任。一些国家和地区还专门立法，规定道歉本身不构成承认法律责任。所以，要让机关更坦然地道歉，除了要求它“应当”，也要帮它卸下一些不必要的包袱。至于内部做了什么，外界看不到，公众难免不放心。我建议，发生了国家赔偿的案件都应当复盘，复盘的结论可以用适当的方式告诉当事人。</p>
+<h4>“把钱付出去，不是国家赔偿的终点”</h4>
+<p><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span>蒋昊宇被羁押时只有15岁。现行国家赔偿制度对未成年人有特殊安排吗？</span></p>
+<p style="text-align: justify;"><strong><strong></strong><span>蒋成旭</span></strong><strong>：</strong>目前没有专门针对未成年人设置特殊的赔偿标准。蒋昊宇在最需要接受教育的年龄，却没能正常完成学业。国家赔偿对此没有特别规定，可以说是一个遗憾。未成年人正处于成长阶段，错误追诉对他们的影响可能与成年人不同，未来设计赔偿标准时，应该考虑这些特殊损失。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>赔偿金之外，国家还应该为这些当事人做些什么？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>还应该关注他们怎样重新融入社会。国家赔偿法主要解决人身自由损害、精神损害等问题，但当事人恢复自由后，怎样获得心理辅导、继续接受教育、重新就业，现有制度没有形成完整的救济机制。尤其是未成年人，除了赔偿金，还应考虑教育衔接、心理支持和就业帮扶。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>目前国家赔偿法正在修订，关于赔礼道歉的规定，你有什么建议？</p>
+<p style="text-align: justify;"><strong style="text-align: justify;"><strong>蒋成旭：</strong></strong>现在法律本身只写了“赔礼道歉”四个字，由谁道歉、以什么方式、说到什么程度，都还可以再细化。不同案件的情况不一样，道歉的方式和措辞也可以有所区别，这些可以在修法时一并考虑。</p>
+<p style="text-align: justify;">不过法治的进步往往是一个渐进的过程，很多规则需要在实践中慢慢形成共识，很难指望一步到位。就目前来看，各地的实践做法还不够成熟，法律可以先作出原则性规定，让地方在实践中继续探索。等形成比较成熟的做法，再将其吸收到法律条文中。</p>
+<p style="text-align: justify;">我觉得比较有共识的是明确履行期限。至于具体采取什么方式、做到什么程度，还需要结合不同案件的情况。相对而言，消除影响、恢复名誉的效果更容易客观判断，赔礼道歉则涉及更多主观感受，立法上要作出统一规定并不容易。</p>
+<p style="text-align: justify;"><strong><strong style="color: rgb(154, 0, 0);">南方周末：</strong><span></span></strong>你最希望国家赔偿制度有哪些变化？</p>
+<p style="text-align: justify;"><strong>蒋成旭：</strong>在我看来，把钱付出去，不应该是国家赔偿的终点。赔偿标准需要更加合理，也要关注当事人获得赔偿后怎样恢复正常生活。尤其是未成年人，他们在成长阶段受到错误追诉，失去的可能不只是一段自由，还有接受教育、正常成长和融入社会的机会。现有制度对这些后续影响关注得还不够。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 梁杰财遇害，捅破了我们这些纽约华人独善其身的幻想</title>
+        <link>http://www.infzm.com/contents/347169</link>
+        <guid isPermaLink="false">6c53ab3d9a38df555a9953256d278c114dc356b47cb7931324bfde45ab08a2bf</guid>
+        <pubDate>Sun, 13 Dec 2026 21:55:41 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以纽约华人遇害案为切口，结合城市规划师视角剖析移民社区隔离与亚裔安全困境，事实密度高，具长期社会参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <div><i>2026-12-12 17:36:02</i></div><p style="text-align: justify;">我是一名城市规划师，在纽约工作、生活了近十年。去年深秋，我曾坐一小时的地铁去布鲁克林区的Fort Hamilton Parkway站，和几个来自广东的朋友吃地道的粤菜。华人社区里，新老移民在一个个餐厅、菜市场和夜市里，构建起异乡生活的人间烟火。</p>
+<p style="text-align: justify;">一年多以后，在2026年的感恩节前夜，梁杰财，一位刚到纽约布鲁克林工作不久的，来自广东江门的厨师、儿子和父亲，工作近11个小时后，在下班回家的地铁上被暴徒袭击。三名暴徒均为青少年，亦是黑人少数族裔。案件发生的地点正是Fort Hamilton Parkway地铁站，那个充满了华人社区人间烟火的地方。</p>
+<p style="text-align: justify;">昏迷数日后，梁杰财惨死异乡，激起了全纽约乃至跨越中美两国的对于亚裔在美处境的大讨论。他的遇害，让许多人看到了光彩夺目的自由女神像背后那道长长的、令人感到陌生和不安的阴影。</p>
+<h4>日落公园</h4>
+<p style="text-align: justify;">纽约生活着超过60万华人，每14个纽约人中就有一个是华人。这里常被称为全球各个民族和文化的 “大熔炉”，但在由一砖一瓦塑造出的城市肌理中，移民社区大多是各自为阵，并未融合。</p>
+<p style="text-align: justify;">光是在布鲁克林这个大区，就包含了好几个不同种族和文化的飞地：从面积广大的华人社区，到绿点（Greenpoint）的波兰移民社区、布莱顿海滩（Brighton Beach）的俄语和中亚移民社区，再到弗拉特布什（Flatbush）的加勒比海移民社区。</p>
+<p style="text-align: justify;">距离梁杰财被害地仅一公里的自治市公园（Borough Park）社区，则是正统派犹太人的飞地，人们穿着黑色的服饰、遵循着古老的教规，街上的店面招牌甚至没有英文。</p>
+<p style="text-align: justify;">梁杰财生前工作和生活的地方不像曼哈顿的唐人街（Chinatown）那么游客密集。事实上，布鲁克林的华人社区早已超出一个街区的尺度。从八大道（8th Avenue）向南，华人的商业和居住空间一路延伸至本森赫斯特（Bensonhurst）等多个片区。</p>
+<p><img alt="纽约布鲁克林八大道华人社区，商贩在摆摊做生意（图：中新社记者 马德林）" border="0" height="1280" src="https://images.infzm.com/cms/medias/image/26/12/12/12079ed6b2.jpg" width="1920" /></p>
+<p style="color: #999999; text-align: center;">纽约布鲁克林八大道华人社区，商贩在摆摊做生意（图：中新社记者 马德林）</p>
+<p style="text-align: justify;">这些地带多是三四层楼的住宅与商铺，除了餐饮之外，还有着完整的海外华人社群设施。我记得曾经在街角一栋楼房的立面上，看到托儿所、老人中心、移民服务和医师诊所的各种标牌。生老病死的人生维度，在移民社区内被挤压得更短一些。</p>
+<p style="text-align: justify;">这些族裔聚居区的形成，既有移民主动寻找同乡和文化归属的原因，也有美国住房市场中种族隔离的历史遗产。</p>
+<p style="text-align: justify;">20世纪上半叶，大量非裔美国人在“大迁徙”中从美国南部来到纽约，却因住房贷款和房地产市场中的种族歧视，难以进入许多白人社区；布鲁克林中部由此逐渐形成大片非裔聚居区。</p>
+<p style="text-align: justify;">二战后，西语系的波多黎各居民陆续进入布鲁克林；1965年美国移民法改革之后，来自亚洲、加勒比海（非西语）和拉丁美洲的移民又重新塑造了这片城区。到了20世纪80年代，大量华人和墨西哥等拉美国家的移民开始在布鲁克林梁杰财生前居住的社区落脚。这些国内外的迁移，将纽约逐渐打造成各族群相邻、却很少直接混合的斑驳景象。</p>
+<p><img alt="布鲁克林区的外国出生人口的族裔构成。其中，亚裔人口占外国出生人口的28.9%（图：纽约市规划局，2019-2023）" border="0" height="1216" src="https://images.infzm.com/cms/medias/image/26/12/12/1ab8c276e7.jpg" width="1920" /></p>
+<p style="color: #999999; text-align: center;">布鲁克林区的外国出生人口的族裔构成。其中，亚裔人口占外国出生人口的28.9%（图：纽约市规划局，2019-2023）</p>
+<p style="text-align: justify;">根据纽约市政府2025年的一份报告，全市只有约5%的居民生活在白人、非裔、拉丁裔和亚裔人口分别占至少一成的社区里。人口统计上的多元，并不等同于每个街区内部的多元，更不等同于每个人的社会关系都是多元的。</p>
+<p><img alt="纽约各街区外国出生的人口比例（图：纽约市规划局，2019-2023）" border="0" height="1072" src="https://images.infzm.com/cms/medias/image/26/12/12/c02fc65a9e.jpg" width="1072" /></p>
+<p style="color: #999999; text-align: center;">纽约各街区外国出生的人口比例（图：纽约市规划局，2019-2023）</p>
+<p style="text-align: justify;">但或许正是在这种文化和种族之间存在隔离的大背景下，一些陌生的族群所共享的空间才会显得格外的珍贵。布鲁克林华人区的地标，是一个名字特别浪漫的公共空间——日落公园（Sunset Park）。公园的地势很高，人们站在那里，可以一眼看到曼哈顿的金融城以及夕阳在远处自由女神像背后落下的美景。</p>
+<p style="text-align: justify;">但我第一次到日落公园时，最令我感到震惊的倒不是风景，而是不同族裔共存的奇特景象。这是一座邻靠华人和拉丁裔移民社区的公园，由两个族群共享。每天傍晚，靠近西面山坡的大树下，上百个华人大妈们跳着广场舞；旁边的桌椅上，则是拉丁裔大爷们在广场舞的音乐下打着扑克牌。西班牙语、粤语、福州话……这些语言虽不能彼此对话，却和谐地交织在一起。</p>
+<p style="text-align: justify;">“这才是纽约啊！”一位从外地来纽约、和我一起去探访日落公园的朋友这样感叹道。</p>
+<p><img alt="夕阳下的日落公园（图：罗雨翔）" border="0" height="2394" src="https://images.infzm.com/cms/medias/image/26/12/12/4f40b1434f.jpg" width="1915" /></p>
+<p style="color: #999999; text-align: center;">夕阳下的日落公园（图：罗雨翔）</p>
+<p style="text-align: justify;">美国社会学家伊莱贾·安德森（Elijah Anderson）曾将城市中这样的公共空间称为“世界主义的庇荫”（Cosmopolitan Canopy）。他认为，即便是在一个存在种族和阶级隔离的城市里，一些市场、公园和商业空间，也能够让来自不同背景的人暂时放下对彼此的戒备。人们不必共享同一种文化、说同一种语言，甚至不必成为朋友，却可以通过日复一日的相处，建立起某种微妙的默契。日落公园正是这样一个奇妙的地方。</p>
+<p style="text-align: justify;">正是因为见识过日落公园之美，梁杰财在不远处的地铁站惨死的事实，才更令人感到不解和愤怒。</p>
+<h4>深夜地铁</h4>
+<p style="text-align: justify;">每次在日落公园看完夕阳后，我乘地铁回家都会是一段很长的车程。在纽约，地铁是一种很特别的存在——它的脏乱老旧和事故频发令人难以忍受，但它是全球罕见的24小时运营的地铁。并且无论旅程长短，票价均为3美元。它确实为市民，尤其是深夜长途通勤的疲惫打工人，提供了极大的便利。</p>
+<p style="text-align: justify;">在地铁车厢里，你可以看到各种各样的人——自带音响卖艺的年轻人、跟孩子一起叫卖糖果的移民家庭、打扮得光鲜亮丽的少男少女，以及盯着西班牙语字幕、看中国短剧看得津津有味的拉丁裔大妈。纽约的街区没有做到的种族融合，地铁却做到了。</p>
+<p style="text-align: justify;">地铁和公园一样，是一种把陌生人聚在一起的公共系统。和许多在美华人相比，我算是回国比较勤快的。而每次在纽约和中国的城市之间穿梭时，我都会被两地公共系统的区别所震惊。</p>
+<p style="text-align: justify;">在中国，城市公共空间是精心服务市民的一个体系，并要求每个处于其中的人遵循社会运行的规则。</p>
+<p style="text-align: justify;">而在纽约，公共空间的本质更加简单粗暴，仅仅是让人们看见彼此并共享一块地、一段时间而已。纽约政府没有资源去为公共空间提供更加精致的服务——公园局的预算不足市预算的1%，地铁部门的预算也总是成为政客、市民和媒体互相喊话的靶子；并且，纽约高度自由甚至张扬的市民文化，也缩小了公共空间对人进行约束和管理的职能。在这座城市里，公园里的流浪汉不会被清走，地铁里也满是光怪陆离的景象。</p>
+<p style="text-align: justify;">在纽约生活，我已经习惯不指望公共系统会来服务我，更不用说保护我了——这里绝大多数地铁站没有屏蔽门，我总是贴着墙壁等地铁。</p>
+<p style="text-align: justify;">纽约地铁并非如一些媒体所描绘的那般总是危机四伏，但根据纽约警察局的统计，2026年的前11个月，全市公共交通系统内的主要犯罪同比增加了3.9%，地铁凶杀案则从2025年的4起增至2026年的10起。</p>
+<p style="text-align: justify;">更值得注意的是，危险在城市中并非均匀分布。纽约公共政策研究媒体Vital City的分析发现，深夜和凌晨乘坐地铁遭遇暴力犯罪的风险，是通勤高峰时期的20倍以上。那些在餐厅等服务场所劳作至深夜的人，恰恰也是最需要依赖地铁、被暴露在危险之下的人。</p>
+<p style="text-align: justify;">亚裔群体尤其感到不安。纽约公民预算委员会2025年的调查显示，63%的亚裔居民认为白天乘坐地铁是安全的，但到了夜间，这一比例只有17%。</p>
+<p style="text-align: justify;">作为在美华人，这种不安全的感觉在新冠疫情期间达到了顶峰，又在梁杰财惨死于布鲁克林地铁站后，爆发成一种席卷全社会的愤怒。我想起了自己曾在常去的超市后街角落被人吐口水的经历，也听一个又一个朋友讲述被路人无端训斥和挑衅的遭遇——他们有的仍在纽约，有的则已离开。</p>
+<p style="text-align: justify;">梁杰财被害后，纽约的华人以及许多其他为这种不公和不安感到愤怒的人们，于12月5日集体走上了布鲁克林大桥，从桥东端的广场，走到桥西端的市政厅，宣泄情感、寻求正义。从梁杰财被害的地铁站，到因为他的惨死而承载大规模游行的广场和桥梁，纽约的公共空间既是让好人遭遇不幸的危险之地，也是人们彼此团结、共同反抗和发声的场所。</p>
+<p><img alt="2026年12月5日，美国纽约，上万名民众参与悼念梁杰财以及反对针对亚裔的暴力行为的游行（图：视觉中国）" border="0" height="1280" src="https://images.infzm.com/cms/medias/image/26/12/12/b4af4b7092.jpg" width="1920" /></p>
+<p style="color: #999999; text-align: center;">2026年12月5日，美国纽约，上万名民众参与悼念梁杰财以及反对针对亚裔的暴力行为的游行（图：视觉中国）</p>
+<h4>黄色的脸</h4>
+<p style="text-align: justify;">在布鲁克林大桥上游行示威的场景终究还是罕见的。大城市是由陌生人组成的系统，日常状态下的人们更多是过着原子化的生活。</p>
+<p style="text-align: justify;">德国社会学家齐美尔在1903年的《大都市与精神生活》中描述了都市人的冷漠（blasé）：面对大都市里无穷无尽的人与事，个体不得不降低自己对外界的反应，并与陌生人保持一定的心理距离。</p>
+<p style="text-align: justify;">这是都市人的一种自我保护机制，但也会为众多离开了家庭、宗族和原生地社会背景束缚的人们提供一种独特的慰藉。尤其是对许多从事白领和艺术类工作的年轻华人新移民而言，纽约的自由生活是非常精彩和刺激的——没有太多人会在乎你的职业、地位以及有没有成家生孩子，你只要去探索并做好你自己就好。</p>
+<p style="text-align: justify;">在纽约，我们经营着自己的小圈子，靠着自身的努力去玩西方职场和社会的游戏，试图给自己一个代表个人而非族群的现代身份。至少对于我和身边的一些年轻华人移民而言，我们与传统华人社区的关系是微妙的。</p>
+<p style="text-align: justify;">我们会去中国城探寻地道的中国菜馆，享受早期移民在这座城市里建立起来的商业和文化空间，却很少参与维系这些社区的集体生活。我们习惯将自己理解为一个个独立的个体，而不是一个更广泛的族裔共同体的一员。</p>
+<p style="text-align: justify;">而这，也正是梁杰财一案最残酷的地方。梁杰财被恶人袭击，在已经倒地后，还承受了令人发指的致命暴力——那种暴力捅破了许多华人移民独善其身的人生信条。我们以为我们在纽约的身份是自己定义的，但在陌生的他者眼中，尤其是在恶人眼中，他们甚至都未必知道我是中国人、日本人、韩国人或者其他亚裔——我们只是一个可被攻击的对象。</p>
+<p><img alt="2026年12月10日，美国纽约，地铁D线汉密尔顿堡大道车站，市民在梁杰财的遗像前敬献鲜花寄托哀思（图：中新社记者 廖攀）" border="0" height="1280" src="https://images.infzm.com/cms/medias/image/26/12/12/abe6f5da42.jpg" width="1920" /></p>
+<p style="color: #999999; text-align: center;">2026年12月10日，美国纽约，地铁D线汉密尔顿堡大道（<span style="text-align: justify;">Fort Hamilton Parkway</span>）车站，市民在梁杰财的遗像前敬献鲜花寄托哀思（图：中新社记者 廖攀）</p>
+<p style="text-align: justify;">梁杰财遇害后，我去纽约的肯尼迪机场赶回国的飞机。有一条比较省时的路线需要在机场外比较偏远的社区步行十分钟，但那天，我第一次因为担心人身安全而改用了其他交通方式。</p>
+<p style="text-align: justify;">这种不安并不是我一个人的经历。在美国，亚裔虽然并不是仇恨犯罪（hate crime）最主要的攻击对象，但针对亚裔的种族暴力，呈现出一些不同于其他族裔的特征。</p>
+<p style="text-align: justify;">一项基于1992年至2014年美国犯罪数据的研究发现，相较于针对非裔和拉丁裔的仇恨犯罪，针对亚裔的仇恨犯罪更常发生在陌生人之间，施暴者也更可能来自其他少数族裔，并且施暴者也更常袭击并非住在当地、仅仅是路过的亚裔受害者。</p>
+<p style="text-align: justify;">在新冠疫情期间的纽约，这一跨族裔暴力现象尤为突出。美国联邦民权委员会的报告显示，2020年和2021年纽约警方记录的79名反亚裔仇恨犯罪嫌疑人中，超过八成为非裔或拉丁裔。</p>
+<p style="text-align: justify;">这种暴力的不可预测性，改变了亚裔居民的生活和精神状态。哥伦比亚大学的一项研究发现，从2020年至2022年，尽管新冠疫情逐渐消退，纽约华人受访者报告遭遇日常种族歧视的比例却从58%上升至70%。</p>
+<p style="text-align: justify;">暴力所改变的，远不只是暴力所直接伤害到的人的生活。尽管纽约检方尚未认定梁杰财案具有种族仇恨的动机，但对于曾经历过疫情期间反亚裔歧视的华人来说，那种被针对的感受和这起事件唤起的不安，早已不言而喻。</p>
+<p style="text-align: justify;">这种不安继而会塑造出一种新的身份认同。美国社会学家延·黎·埃斯皮里图（Yen Le Espiritu）曾研究来自不同亚洲国家、拥有不同语言和文化的移民，如何在美国形成一种更广泛的“泛族裔认同”（panethnicity）。</p>
+<p style="text-align: justify;">对于许多亚洲移民来说，“亚裔”并不是他们在来到美国之前就拥有的一种强烈的集体身份，而是在美国的社会生活中逐渐形成的。在自我认同之外，个体还要面对他人赋予自己的身份，并可能在共同的社会处境中，重新认识自己与其他人的联系。</p>
+<p style="text-align: justify;">当一个华人遭遇暴力时，我会感到深深的不安，广大华人会感到集体的痛苦，并且许多彼此并不认识、甚至拥有不同国籍和文化背景的亚裔人士，也会产生一种共同的愤怒。</p>
+<p style="text-align: justify;">从职业身份和社交圈来说，梁杰财和我非常不同，但我俩之间的交集和共同点是显而易见的——不只是因为我会在他生前所工作和生活的社区过周末，也更是因为，在纽约这个纷繁错杂的多民族社会，我俩对陌生人来说最先映入眼帘的，都是同一张“黄色的脸”。</p>
+<p style="text-align: justify;">12月12日，全美各大城市举行多场游行和纪念活动，这天被称为“梁杰财日”（National Jacky Liang Day）。在梁杰财遇害后，纽约的华人终于在集体的不安和愤怒下，努力地发出了自己的呐喊，也依靠着全球华人的力量，以及更广泛的美国亚裔群体的支持，形成了一个他人无法再忽略的振聋发聩的声音。</p>
+<p>纽约是我安放梦想的地方。它之所以吸引我，是因为它允许不同的人按照自己的方式去努力地生活。但我们终究无法独自生活。自由女神凝视着来到这座城市的每一个人，她的眼神仿佛是在质问：一座鼓励人们追求个人梦想的城市，需要怎样的社会系统？在个人自由与公共制度之间，你究竟愿意付出怎样的牺牲、承担怎样的后果？</p><br /><hr /><div>获取更多RSS：<br /><a href="https://feedx.net" style="color: orange;" target="_blank">https://feedx.net</a> <br /><a href="https://feedx.site" style="color: orange;" target="_blank">https://feedx.site</a><br /></div>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.2分] 哈尔滨濒死病猪屠宰后流入市场，监管防线为何失守？</title>
+        <link>http://www.infzm.com/contents/347207</link>
+        <guid isPermaLink="false">b401c5a223b96895911bd1ba71f49fd23b648f53423ffc9afdaa808ac3b34479</guid>
+        <pubDate>Mon, 14 Dec 2026 00:55:54 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.2 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：澎湃新闻数月暗访揭露濒死病猪换假耳标、屠宰场出具合格证流入市场的完整链条，直指监管防线失守，事实密度高，具长期调查参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <div><i>2026-12-13 15:58:36</i></div><p>2026年12月12日上午，黑龙江省哈尔滨市政府发布情况通报称，媒体报道有关企业宰销濒死猪肉问题后，哈尔滨市高度重视，立即召开专题会议，成立联合调查组，连夜开展调查取证，现已控制了相关责任人，查封了有关现场，案件正在深入调查中，将根据调查结果依法依规严肃处理。</p>
+<p>此前一天，12月11日，澎湃新闻发布记者追踪暗访数月的调查报道，揭露了哈尔滨一条疑似濒死病猪宰销产业链。报道显示，有猪贩子从周边村庄的生猪养殖户中低价收购病猪，换“假耳标”后送到屠宰场，而屠宰场对这些濒死甚至已死的生猪进行屠宰，猪肉除了销往当地市场外，还大量销售到外省市。</p>
+<p>病死猪可能含有病原体等有害物质，随意处置可能造成动物疫病流行，甚至可能对人的生命健康带来威胁。因此，国家规定病死猪必须按规定进行无害化处理，严禁流入市场。《中华人民共和国动物防疫法》明确规定，禁止屠宰、经营、运输染疫或者疑似染疫的、病死或者死因不明的动物，禁止生产、经营、加工、贮藏、运输相应动物产品。</p>
+<p>在澎湃新闻的报道中，这些生猪最后都被出具肉品品质检验合格证，出厂销售。</p>
+<p>为了保障生猪产品质量安全，保障人民身体健康，中国实行生猪定点屠宰、集中检疫制度。定点屠宰场必须经过审批，进场屠宰的生猪，必须经过动物卫生监督机构检疫合格，并附有检疫证明。生猪进场时，屠宰场应当查验检疫证明等文件，没有检疫合格证明的，不能收入，发现伪造、变造检疫证明的，应当及时报告主管部门。屠宰之后，屠宰场还应该对肉品品质进行检验。国务院制定的《生猪屠宰管理规定》明确，农业农村主管部门任命的兽医，对生猪定点屠宰场查验检疫证明进行监督，对屠宰的生猪实施检疫，对检疫结论负责。未经检疫或者经检疫不合格的生猪产品，不得出厂。</p>
+<p>而在澎湃新闻的暗访中，养殖户承认病猪卖给了猪贩子，记者的跟踪调查也显示这些病猪最终流入了屠宰场。这样明显染病的生猪，应该不可能通过检疫，却能畅通无阻地进入屠宰场。而在屠宰之后，这些来自疑似病死猪的肉品也堂而皇之地获得了品质检验合格证，出厂销售，流向餐桌。</p>
+<p>除了澎湃新闻报道的濒死病猪屠宰产业链，还有一些地方的屠宰企业给待宰生猪注射肾上腺素、注水。中国裁判文书网公布的判决书，有多起类似的案例，犯罪分子被认定犯生产、销售伪劣产品罪。他们的违法行为往往持续数年，违法产品销售数千万元。为何这些行为没有被及时发现？</p>
+<p>在这个链条上，除了猪贩子、屠宰场利欲熏心，视国家法律法规如无物之外，官方任命的兽医是否发挥了监督作用，如何对屠宰场进行有效监管，是更值得追问的问题。</p>
+<p>宰杀前注射肾上腺素、注水的猪，宰杀之后很难靠检测发现违法行为，因为肾上腺素注射量往往仅2至5毫升，在生猪体内代谢极快，而且主要留存在血液中，屠宰后从肌肉中难以检出。而且动物本身天然就会分泌肾上腺素，尤其是在被刺时，生猪感受到生命危险，会瞬间分泌大量肾上腺素，所以即便猪肉中检出肾上腺素，要论证其来自外源注射而非生理分泌，也非常困难。而发生在哈尔滨的濒死病猪屠宰，如果不是传染性疫病，屠宰后恐怕也很难检出不合格。2025年和2026年，北京市场监管部门两次抽检流入北京市场的涉事屠宰场生产的猪肉，结果都是合格。可见，对这些问题，只靠事后在产品端的检验，难以发现问题，监管重点应该放在全流程监管。</p>
+<p>无论是肾上腺素猪肉，还是病猪肉死猪肉，监管失效都值得追问。基层监管力量薄弱、检测送检比例有限、有资质的鉴定机构不足，甚至不排除有监管人员被被监管者俘获“放水”的可能，都让本应齐全严密的监管链条“漏风”：大同郭某在同一屠宰场内持续作案六年；亳州案中驻厂检疫人员“未能完全对屠宰的生猪进行检验检疫”；哈尔滨屠宰场的入场检疫合格证明查验、耳标齐全合规性查验、生猪生命状态检查、宰杀过程监督、肉品检疫，每一步监管的藩篱竟然都失效了。官方兽医明显未尽到监督职责。事实上屠宰场有视频监控，但是结果看来都未能真正发挥作用。</p>
+<p>设立公职的官方兽医，本意是避免与屠宰场发生利益关联，以更公正超然的地位对屠宰企业进行监管。然而，在这些被发现的案例中，官方兽医的监管全都失效了。是否有监管者被被监管者俘获而渎职的问题，是需要彻查的。</p>
+<p>加强肉类食品安全监管，需技术堵漏与内部治理并重。监管体系应当根据风险环节前移布防，重在全链条布防，让监控数据触发预警而非仅作事后证据，更不能等到肉品已经“技术合格”进入市场之后，才面对一个难以查证的局面。但制度终需人执行，再先进的监控若遇玩忽职守也形同虚设。因此更要强化内部治理，切断官方监管人员与企业的利益关联，落实官方兽医轮岗与责任倒查，对“合格证”造假、放任病猪入场等行为严肃追责。</p>
         </div>
         ]]></description>
     </item>
@@ -1224,1047 +1714,6 @@
         <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
         <div>
             <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=Mzk0NzcxNjgxNA==&amp;mid=2247487831&amp;idx=1&amp;sn=02d6689dfc1eb243140e195271809da7&amp;chksm=c249a3991f583d72a7e83c26b763a3e00c9a60d21fd1adf3fee956f181f23694b2de37366a81#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 橡树实验室 </span></a><span class="text-remarks">，作者：橡树作者</span></p><p><br /></p><p>民办高教，走到分岔路口。</p><p><br /></p><p>近期，国内头部民办教育集团之一的新高教集团（新高教）宣布，出售郑州城市职业学院相关资产，交易总价5.94亿元。随着交易落地，郑州城市职业学院的财务业绩将不再并入新高教集团的综合财务报表。</p><p><br /></p><p>这并不是新高教首次卖校。今年7月，该集团已出售广西英华国际职业学院及附属中学等教育相关资产，交易总价约3.595亿元，同样不再并表。</p><p><br /></p><p>不到半年，新高教靠出售教育相关资产回笼现金超过9亿元。</p><p><br /></p><p>作者杜一兰|编辑木木|头图·视觉中国|橡树实验室</p><p><br /></p><p>一直以来，民办教育是推动我国教育事业发展的重要力量。高峰时期，我国民办学校总数达到19.15万所（2019年）。</p><p><br /></p><p>然而，近年来受人口出生率降低、教育普及化程度提高等因素影响，生源大盘正从增量转向存量，政策也从“鼓励规模”转向“规范提质”，民办教育的发展空间正在经历结构性调整。</p><p><br /></p><p>卖校的不止新高教，希教国际在还债，21世纪教育已被摘牌，博骏教育陷入逾期。</p><p><br /></p><p>规模扩张的旧叙事正在退场，当生源红利退潮，民办高教集团靠卖校还能撑多久？</p><p><br /></p><p class="text-big-title" label="大标题">01半年出售两所高校</p><p><br /></p><p class="text-big-title" label="大标题">回笼现金超9亿</p><p><br /></p><p>根据新高教集团公告，此次出售的目标公司为北京信启云创教育科技有限公司，成立于2019年6月3日，主要从事民办高等学历教育业务，是郑州城市职业学院举办者的唯一股东。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/80651651-b0b7-47b4-a32c-dff50130c6ab.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">图据郑州城市职业学院</p><p><br /></p><p>买方为北京博喻见行教育科技有限公司，主要从事教育科技、教育物联网、智慧校园。值得一提的是，该公司成立于2026年10月12日，注册资本60200万元，成立不到一个月，就完成了数亿元的大手笔收购。</p><p><br /></p><p>公告显示，买卖双方已于2026年10月29日签署买卖协议，交易总价5.94亿元。随着交易完成，北京信启云创教育科技有限公司将不再是新高教集团的附属公司，其和郑州城市职业学院的财务业绩将不再并入新高教集团的综合财务报表。</p><p><br /></p><p>对于此次交易，新高教集团认为，出售标的公司能马上带来约5.94亿元现金流入，所得的款项净额约5.929亿元拟投放于集团剩余6所院校，其中约4亿元将用于建设教学楼、学生公寓、图书馆，以及采购教学设备、图书馆文献和软件系统等等。</p><p><br /></p><p>郑州城市职业学院是经河南省人民政府批准、教育部备案的普通高等职业院校，位于郑州，是全国唯一开设耐火材料专业高职院校。学校官网显示，其在校生人数超过1.8万人。</p><p><br /></p><p>为什么卖？</p><p><br /></p><p>新高教在公告里算过一笔账：郑州城市职业学院如保持当下招生规模，未来5年持续提升办学条件至符合本科层次标准，预计需投入超过10亿元；即使乐观假设该校之后成功升格，投资回收期也超过10年。加上院校升格受当地高等学校设置规划及相关评估审批政策所限，并非单凭资金投入就能确保实现，存在投入资金后仍未获批准的可能。</p><p><br /></p><p>权衡“继续持有并持续投入”与“出售并重新配置资源”两个方案后，新高教选了后者。</p><p><br /></p><p>这不是新高教第一次卖校。今年7月，该集团已出售广西英华国际职业学院及附属中学等教育相关资产，交易总价约3.595亿元，同样不再并表。</p><p><br /></p><p>升本投入是明面上的理由。但翻开学费、利润和就业率，新高教还有另一本账。</p><p><br /></p><p class="text-big-title" label="大标题">02净利润下滑近半</p><p><br /></p><p class="text-big-title" label="大标题">就业率同样承压</p><p><br /></p><p>新高教创立于1999年，2017年4月在香港联交所主板上市。截至2026年，集团在全国举办6所全日制高校——云南工商学院、湖北恩施学院、哈尔滨华德学院、洛阳科技职业学院、贵州工商职业大学、兰州信息科技学院，在校生总数约11.7万人。除洛阳科技职业学院外，其余均为本科层次院校。</p><p><br /></p><p>但规模没有换来利润。截至2026年8月31日止的年度业绩，新高教实现总收入31.758亿元，同比增长3.4%；净利润4.336亿元，较上年同期的8.292亿元下降47.7%。</p><p><br /></p><p>集团在财报中解释，收入增长归因于集团化办学促进学费收入稳步增长，净利润下降主要受教学及人力成本增加等因素影响。</p><p><br /></p><p>收入在涨，利润在跌，学费却一直不低。红星教育传媒·橡树实验室注意到，和公办高校比起来，新高教集团旗下高校的学费并不低。其中云南工商学院本科专业的学费在每学年1.8万元～2.9万元，专科专业学费为每学年1.6万元～1.7万元。</p><p><br /></p><p>湖北恩施学院本科专业的学费为每学年1.98万元～2.58万元，专科专业学费为每学年9800元～1.48万元。兰州信息科技学院普通本科的学费为每学年2.03万元～2.58万元。</p><p><br /></p><p>高学费的合理性，建立在毕业生能顺利就业、能拿到像样薪水的基础上。而这个基础正在松动。</p><p><br /></p><p>根据公告，新高教2026届毕业生初次去向落实率为85.03%，高质量就业率32.55%；作为对比，2025届初次毕业去向落实率为98.22%，2024届最终毕业去向落实率为98.03%。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/6f2baddd-1c6a-4a35-a59f-abb22e817859.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>学费维持高位、成本持续上升、就业率出现回落，三者叠加，意味着民办高校过去依靠“高学费+规模扩张”的发展模式，正面临越来越清晰的边界。</p><p><br /></p><p>这也解释了新高教为什么宁愿卖掉现金流稳定的郑州城市职业学院：升本要再投10亿、回收期超10年，而利润和就业两头都在承压，继续持有不如出售回血、把资源集中到剩余院校。</p><p><br /></p><p class="text-big-title" label="大标题">03卖校潮蔓延</p><p><br /></p><p class="text-big-title" label="大标题">有人化债，有人摘牌</p><p><br /></p><p>我国民办教育历史悠久，尤其是自改革开放以后，在政策的支持下，民办教育迎来快速发展。</p><p><br /></p><p>教育部数据显示，2006年全国共有各级各类民办学校（教育机构）9.32万所，其中民办高校278所。到了2019年，全国共有各级各类民办学校数量达到19.15万所，十多年过去增加了将近10万所。</p><p><br /></p><p>然而自2019年之后，民办学校数量逐年下滑。2020年，全国共有各级各类民办学校18.67万所，同比减少4820所；2021年，全国民办学校18.57万所，同比减少989所；2022年，民办学校减少至17.83万所，同比减少7451所……到了2025年，全国民办学校数量减少至13.79万所。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/d3f300ef-5e74-4e7e-a722-824b6f461900.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>新高教的收缩，不是孤例。近年来，希教国际控股、21世纪教育等民办教育集团的发展也受到了影响。</p><p><br /></p><p>今年10月，21世纪教育被取消港股上市地位，成为港股首家被强制摘牌的民办高教公司。该公司主要从事提供新职业教育、高中教育、新高考及学前教育。截至2024年6月30日，拥有11所学校，包括职业教育板块的1所民办高校石家庄理工职业学院；合计学生数量超过2.4万人。</p><p><br /></p><p>而21世纪教育之所以被取消上市地位，与其停牌超过一年半，无法按时刊发定期报告有关。</p><p><br /></p><p>据《证券时报》此前报道，2024年9月，为协助调查，公司旗下泽瑞教育、石家庄理工职业学院的印章和银行U盾被有关部门扣押。此后，公司部分贷款出现逾期，公司也被相关机构起诉。出于上述原因，公司未能如期披露2024年年度财报。</p><p><br /></p><p>随后，21世纪教育2025年相关定期报告也未能刊发。公司旗下重要资产泽瑞教育、石家庄理工职业学院则因资不抵债进入破产重整程序。</p><p><br /></p><p>根据河北省企业破产管理人协会发布的公告，截至2025年4月30日的账面财务数据及相关资料，石家庄理工职业学院总资产为13.59亿元，总负债为5.61亿元，表外负债为7.99亿元，净资产为-0.01亿元。</p><p><br /></p><p>经过多方努力，2026年3月，石药控股集团有限公司全盘接手石家庄理工职业学院，对学校进行优化运营。虽然学校稳住了，但21世纪教育仍未摆脱困境。</p><p><br /></p><p>另一家港股上市公司希教国际控股（曾用名“希望教育集团有限公司”），走的是卖资产还债的路子，通过出售资产回笼资金。</p><p><br /></p><p>希教国际控股的主要业务为投资控股，其附属公司主要从事民办高等教育。今年7月，希教国际控股公告显示，向国有企业启智国信（四川）教育科技有限公司出售四川永和教育投资有限公司及其附属公司实体的100%股权，交易总价为3.9572亿元。其中，四川文化传媒职业学院就在此次出售的资产包中。</p><p><br /></p><p>希教国际控股表示，出售所得的资金大部分将用于偿还借款，约3.4亿元；余下部分资金将用于收购土地扩建学校。</p><p><br /></p><p>2025年11月，希教国际控股还出售了邢台应用技术职业学院等资产，交易总价约5.4亿元。同期还出售了苏州托普信息职业技术学院及昆山工贸技工学校举办者公司全部股权，交易总价为6.5亿元。</p><p><br /></p><p>近期，希教国际控股发布业绩公告，截至2026年8月31日止年度，公司收入为35.567亿元，同比减少约4亿元。对此公司表示：“主要是本期处置4所院校导致收入减少。”同期，其净利约为9580万元，同比减少约2.9亿元。</p><p><br /></p><p>博骏教育则是被债务推着走。今年10月，四川省民办教育服务集团博骏教育（01758.HK）发布公告，由于流动资金短缺，集团已就贷款协议拖欠还款，贷款协议之本金总额约为7.47亿元，于公告日期，贷款协议项下逾期及未付总额约为3.83亿元。</p><p><br /></p><p>公告显示，2026年10月初，博骏教育联属实体四川文轩职业学院、四川高教投资有限公司及四川正卓教育投资有限公司接获天银金融租赁股份有限公司提起的民事起诉状，指称四川文轩职业学院因未支付贷款约6560万元而违反贷款协议。</p><p><br /></p><p>2026年10月中旬，四川高教投资有限公司、四川文轩职业学院及成都市大邑县正卓教育职业学校接获大连银行股份有限公司成都分行提交的执行证书申请书，要求加快支付贷款协议项下剩余本金2.85亿元及相关利息及罚款。</p><p><br /></p><p>博骏教育称，公司拟与相关金融机构接洽以期达成债务重组安排，并考虑出售集团若干资产用于清偿未付款项。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/d7238018-8f90-4157-a7f9-c9fd5e77f027.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>三家路径不同：21世纪教育是被摘牌、资产破产重整后由药企接手；希教国际是主动卖校、卖资产还债；博骏教育是贷款逾期、被起诉，被迫考虑卖资产化债。</p><p><br /></p><p>但指向同一个事实：从主动卖校到被动化债，出售资产已不再是个别公司的战术选择，而是行业层面的共同动作。</p><p><br /></p><p>据《证券时报》今年7月统计，自2025年以来，多家上市民办高教公司已陆续披露近10起民办高校资产出售事项。</p><p><br /></p><p class="text-big-title" label="大标题">04生源大盘改变</p><p><br /></p><p class="text-big-title" label="大标题">路该怎么走</p><p><br /></p><p>多家民办教育集团卖资产的背后，其实都指向同一个底层逻辑：生源的“大盘”正在改变。</p><p><br /></p><p>当前，我国人口发展出现了新特征：小学在校生规模已在2023年达峰，初中阶段在2026年达峰，高中阶段将在2029年达峰，高等教育学龄人口将在2032年达峰。</p><p><br /></p><p>这意味着，民办高等教育赖以扩张的人口红利，正逐渐从“增量”逐步转向“存量”。</p><p><br /></p><p>政策层面同样在调整。今年年初，全国人大发布的调研报告明确提出“完善民办高校分类管理和有序退出机制”。</p><p><br /></p><p>在2026年1月18日举办的大湾区民办教育新质发展高峰论坛上，广东省教育厅原副厅长彭赟表示：“从量上，中国的民办大学已经差不多了。”</p><p><br /></p><p>到了10月，湖南省印发《湖南省教育事业发展“十五五”规划》，明确提出“引导规范民办教育高质量发展”，鼓励引导民办学校从规模发展向规范发展、内涵发展转型，并提出“严控民办学校数量和规模”。</p><p><br /></p><p>中国教育科学研究院教育体制机制改革研究所所长、研究员王烽曾发文指出，民办本科高校进入优胜劣汰的发展通道，转型升级成为必然选择。</p><p><br /></p><p>那么，路该怎么走？王烽的观点是，民办本科高校必须在拓展办学资源、挖掘自身潜力、提升人才培养质量和毕业生就业能力、锻造核心竞争力上探索新路径。在高等学校分类管理背景下，民办本科学校应在教育科技人才良性循环的链条中找准定位，立足应用型本科、职业教育本科，培养应用型、复合型、技术技能型人才。</p><p><br /></p><p>而发展应用型和职业本科，绕不开产教融合。把准产业脉搏、精准定位企业需求、所有专业都争取与企业合作，是提升教育质量和毕业生就业能力的前提，也是办出特色的必由之路。</p><p><br /></p><p>王烽认为，民办学校在发展规划、管理决策、专业建设、课程设置、质量评价等方面应全方位引进企业参与，与企业共建产业学院，在贡献企业发展中获得更多办学资源和办学收益。</p><p><br /></p><p>从高歌猛进到密集“瘦身”，民办高等教育正在完成一次压力测试。</p><p><br /></p><p>当生源红利退潮、政策导向从“鼓励规模”转向“规范提质”，民办高校真正的考验才刚刚开始：</p><p><br /></p><p>能否在收缩的盘子里找准生态位，能否把“应用型”三个字从口号变成实实在在的就业竞争力，能否在产教融合中长出别人替代不了的本事。</p><p><br /></p><p>分岔路口之后，留下的不会是最多的，而是最不可替代的。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] HappyWan，还是来迟了</title>
-        <link>https://www.huxiu.com/article/4912825.html?f=rss</link>
-        <guid isPermaLink="false">f854bd6f3239bf185a14639497c7544b3de709c71771301b69d63942753c7385</guid>
-        <pubDate>Fri, 11 Dec 2026 18:16:07 +0800</pubDate>
-        <author>壹娱观察</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以阿里视频大模型双线合并为切口，复盘赛马机制的组织整合与产品割裂，指出合并虽方向正确但时机过晚，对理解大厂AI资源内耗有参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzI0MjM2NTY4Mw==&amp;mid=2247594360&amp;idx=1&amp;sn=f4683e030cff0022d874517989f56bc6&amp;chksm=e88b27a8c4b8821a2a9cd7d922c54bf72b21bea6de513d9d19d8f1e508227fbaf7ef5182fdbd#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 壹娱观察 </span></a><span class="text-remarks">，作者：壹叔团队</span></p><p><br /></p><p>阿里终于放弃了视频大模型的赛马。</p><p><br /></p><p>12月8日，阿里发布新一代视频生成模型HappyWan。</p><p><br /></p><p>光看这个名字其实就已经相当直白：HappyHorse加上了Wan，两条并行了大半年的视频模型路线，总算在模型层面合到了一起。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/efc93a75-d343-4225-ab92-481bceb34a90.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">HappyWan官网截图</p><p><br /></p><p>按照官方说法，这款模型由ATH多模态生成实验室在两条路线的基础上，集中人才和算力打造。与此同时，HappyHorse也宣布迁移到新平台，这匹4月匿名登顶、风光一时的“欢乐马”，算是正式退场了。</p><p><br /></p><p>今年8月Wan 3.0发布时，壹娱观察（ID：yiyuguancha）就在《赛马过时了，Wan 3.0还是越早和Happy Horse合并越好》一文里怀疑这种“赛马机制”，认为阿里同时维护两套功能高度重合的视频模型，等于在最烧钱的模型类别上重复造轮子，Wan和HappyHorse越早合并越好。</p><p><br /></p><p>现在看来，合并的方向没有问题，问题在于太晚了。</p><p><br /></p><p>其实组织上的整合早就完成了。</p><p><br /></p><p>6月阿里成立Token Foundry事业部，7月万相团队整体并入未来生活实验室。但即便组织合并了，产品也还在各行其是，HappyHorse 1.1和Wan 3.0照样各自发布，在百炼平台上用不同价格争夺同一批客户。</p><p><br /></p><p>从组织合并到模型并线，中间空转了将近五个月。</p><p><br /></p><p>这五个月，恰恰是字节把Seedance做成一门生意的五个月。</p><p><br /></p><p>Seedance 2.5在7月底发布时，反响虽然没有2.0那般石破天惊，但是，字节跳动没有停下来且在持续加码，之后陆续补上原生1080P、低成本试拍的Draft模式、原生4K和托管Agent服务，11月又推出价格更低的flash版本。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/a98ff0e9-6834-413d-aee4-cb8431abf3bb.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">Seedance 2.5官网截图</p><p><br /></p><p>当前的模型小版本迭代本身未必每次都惊艳，围绕它的产品生态倒是越来越完整。</p><p><br /></p><p>结果也立竿见影，9月威尼斯电影节期间的一个AI短片节，10部入围作品有9部用了Seedance。</p><p><br /></p><p>根据最新的统计口径，今年国内AI视频大模型市场规模超过200亿元，Seedance系列按收入计算占了69%，可灵占17%，阿里的视频大模型只能被列在其他里。</p><p><br /></p><p>也有业内人士认为，视频本来就不是阿里的战略主力，抢跑并非当务之急。这话或许没错，可一家公司如果真不着急，大可不必让两支团队在同一条赛道上各自烧了大半年算力。</p><p><br /></p><p>说到底，阿里在视频上的投入并不算少，但显然被无效内耗拖了后腿。</p><p><br /></p><p>格局已经基本定型，这时候HappyWan才上场。</p><p><br /></p><p>单看数据，HappyWan还是有一些亮眼的参数。</p><p><br /></p><p>单段45秒直出，比Seedance 2.5和可灵4.0的30秒多出一半；最多70个参考素材，也是目前业内最多；价格沿用Wan 3.0，720P每秒0.6元，大约只有Seedance 2.5的三到四成。</p><p><br /></p><p>Higgsfield盲测榜上有个匿名模型压过了Seedance 2.5，外界普遍认为就是HappyWan，但目前还没人出来认领。</p><p><br /></p><p>只是这些牌，阿里之前已经打过了。</p><p><br /></p><p>更长的时长、更多的参考、更低的价格，Wan 3.0打的就是这套组合。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/63f7c1f0-48b6-4ff5-b77f-386e2c64bae8.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">HappyWan订阅价格</p><p><br /></p><p>8月的评论就提到它“把产品清单拉得更长”，换成HappyWan依然成立。阿里自己也承认，模型在空间一致性、镜头切换时的人物站位上还有进步空间，而这些恰恰决定了它能否直接进入专业影视生产流程。</p><p><br /></p><p>因为相比于半年前，当下视频大模型的战场早就已经开始转移到了剧集、电影等专业影视领域，一致性、镜头调度甚至光影效果，反而成为了关键。</p><p><br /></p><p>45秒当然比30秒长，可如果人物站位在第20秒就乱了，多出来的15秒并没有太大意义。</p><p><br /></p><p>低价同样很难成为决定性的理由。</p><p><br /></p><p>对已经把工作流、素材库和团队习惯都建在Seedance上的创作者来说，换模型的成本远不止每秒几毛钱的差价。何况字节手里还有flash版本，以及红果作为发行渠道的规模效应，价格战也不是阿里一家能打的。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-11/0493664f-15e3-404d-a2be-7ad2950fc662.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">即梦官网截图</p><p><br /></p><p>更现实的问题是，参数上的领先往往只能维持不了多长时间。</p><p><br /></p><p>Seedance 2.0到2.5用了半年，下一代大概率也会把时长和参考数量追上来。到那时，HappyWan还剩下什么不可替代的东西？</p><p><br /></p><p>8月的时候，Wan和HappyHorse各自都还算有机会。</p><p><br /></p><p>一个有开源生态和开发者认知，一个4月刚刚压过Seedance 2.0登顶榜单、声量正高，如果那时就集中资源做出一项真正的长板，阿里或许还能在Seedance 2.5站稳之前抢到一块位置。</p><p><br /></p><p>现在合并完成了，内耗也停了，但市场几乎已经被瓜分殆尽。</p><p><br /></p><p>HappyWan或许是一款不错的模型，只是它来得太晚，带来的也仍然是一份更长的参数清单而非绝对长板。</p><p><br /></p><p>阿里在大模型领域起个大早却赶了晚集的状态，不知道还会重复几次。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 当学生把问题交给AI，学校还能教什么？</title>
-        <link>http://www.infzm.com/contents/346851</link>
-        <guid isPermaLink="false">42cd41d46cf60e27bbc274fc1bfd8f42f4cbca42c0c9d4df24dbe142531716f1</guid>
-        <pubDate>Thu, 10 Dec 2026 19:25:45 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以学生真实案例切入AI时代教育本质追问，呈现一线学生与五千校长共议的现场细节，触及学习意义与评价体系的结构性矛盾，具长期讨论价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-09 19:00:00</i></div><p>“这种只为完成一篇作文、赢得一个分数的学习，能抵达真正的理解吗？我们究竟是在表达，还是在表演？”</p>
-<p>重庆市铜梁中学高一学生叶语沛在演讲中，把上述问题抛给了现场观众。</p>
-<p>2026年12月1日至4日，第十三届中国教育创新年会在广州空港博览中心举行，有五千多名来自全国各地的校长和老师来到现场参会。此次年会的主题是“无限游戏—下一代学校”。</p>
-<p>翻看最近半学期的作文时，叶语沛发现自己已熟练掌握一种“套路”，先确立观点，再寻找论据。樊锦诗坚守敦煌、袁隆平扎根田间，这些人物和故事被反复调用，几乎写得“包浆”了。</p>
-<p>可为了弄明白怎么养一只金毛犬，叶语沛却愿意主动买书、做笔记：怎样辨别狗的情绪和行为，多久遛一次、多久洗一次澡……没有教材，也没人催促，她却越研究越投入。“因为这是我想真正弄明白的事情。”叶语沛说。</p>
-<p>她期待，未来的学校能让学生从真实兴趣出发，在书本和生活之间来回走动。但她也清楚，自己和同学仍要面临升学和考试压力。当人工智能让获取答案变得更容易，学校怎样才能让学习重新有意义？真实的探索，又该如何在现有的课程和评价体系中获得空间？</p>
-<p><img alt="2026年12月1日至4日，第十三届中国教育创新年会在广州空港博览中心举行。图为在现场展览的学生作品。（南方周末记者魏翠翠｜摄）" border="0" height="1044" src="https://images.infzm.com/cms/medias/image/26/12/09/8c8e664bf3.png" width="1920" /></p>
-<p style="color: #999999; text-align: center;">2026年12月1日至4日，第十三届中国教育创新年会在广州空港博览中心举行。图为在现场展览的学生作品。（南方周末记者魏翠翠｜摄）</p>
-<h4>为什么孩子越来越不想学？</h4>
-<p>“过去，老师要给学生一碗水，自己先要有一桶水；但现在，学生身边有自来水、矿泉水，各种饮料，甚至还有一些可疑液体。”中国教育科学研究院院长李永智在演讲中指出，随着人工智能发展，学校的任务不再只是提供知识，还要教会学生辨别，哪些可信，哪些适合使用，哪些仍需验证。</p>
-<p>知识获取方式变了，许多学校的教学模式却没有跟上。</p>
-<p>“现在有人开玩笑说在学校耽误学生学习。”李永智说，玩笑背后值得追问的是，学校和老师如此努力，孩子们为何却越来越不想学？</p>
-<p>李永智认为，提前学习打乱了正常的教学秩序。对没有提前学过的孩子来说，课堂像从第五集开始追剧，人物不认识，剧情跟不上，还可能以为是自己能力不够。本应循序渐进的课堂，变成了对谁提前学得更好的检验。</p>
-<p>“更难改变的是学校间的竞争。”李永智以看演出作比，前排观众站起来，后排的只好跟着站，更后排的甚至站到椅子上。演出并未因此更精彩，所有人却越来越辛苦。学校也如此，这所学校增加一道题，另一所学校就多加两道，学生的时间和精力不断被卷入排名竞争。当分数和排名成为最重要的目标，评价的筛选功能便可能遮蔽育人功能。</p>
-<p>这些问题背后，还有更深层的错位。</p>
-<p>李永智分析，传统学校教育建立在知识相对稀缺的基础上，教学、考试和选拔都围绕知识掌握展开。如今，AI能够迅速完成大量标准化认知任务，原有的考查方式便面临挑战。</p>
-<p>“学生花几年时间练习记忆、套路和标准化表达，AI却可能在很短时间内给出答案。”李永智说，如果学习仍然主要考查这些能力，学生自然会追问：自己苦练多年的东西，为什么AI一秒钟就能完成？厌学很多时候并非懒惰，而是学习意义缺失的反应。</p>
-<h4>让知识回到真实生活</h4>
-<p>北京十一学校中堂实验学校校长刘艳萍讲述的一个校园项目，提供了具体尝试。</p>
-<p>2025年春天，刘艳萍在食堂遇到一名二年级学生。学生告诉她，自己养的雌蚕快要变成蛾子了，但没有雄蛾，就没有受精卵，可能无法再孵出小蚕了。这些知识是学生问大模型得来的。</p>
-<p>紧接着，学生又问：“受精卵一定会孵化出蚕宝宝吗？”刘艳萍当时图省事，让学生继续问豆包。事后，她无数次后悔。孩子已经提出了新的困惑，老师本可以顺着问题引导她继续探索。</p>
-<p>这件事促使刘艳萍和同事重新思考，当孩子能够从AI那里轻易获得答案，学校还能给他们什么？</p>
-<p>他们逐渐形成共识。“答案容易获得，但学习恰恰才刚刚开始。”刘艳萍说，孩子的问题往往暴露了他们理解事物时遇到的障碍。老师要做的，是识别这些问题，设计真实任务，让学生在解决问题的过程中形成能力。</p>
-<p>他们学校的“龙仔创生园”就是从真实需求中生长出来的项目。</p>
-<p>此前，学校一年级六个班都在孵化小鸡。小鸡一窝窝地孵出来，在走廊里跑来跑去，可它们会长大，怎样才能在校园里好好生活？学校里还有兔窝、鹿苑、收留流浪猫的猫屋和种植园，这些生命都需要照顾。</p>
-<p>围绕这些问题，学校面向六、七年级学生设计跨学科项目，也吸纳其他年级感兴趣的学生加入。老师们预设了学习蓝图，让学生像经营公司那样运营创生园，自主经营、自负盈亏。老师则退到身后，提供支持。</p>
-<p>项目开始后，学生因经营理念不同产生分歧，管理层三次换人，组织架构两次调整，原先的蓝图也一改再改。变化超出了老师最初的课程设计，但他们没有急着把项目拉回预设轨道。“无论成功还是失败，都是孩子们非常珍贵的成长证据。”刘艳萍说。</p>
-<p>以鸡舍为例，学生先要筹集运营资金，再考虑选址、设计和日常管理。资金不足，他们便研究校园植物能否替代部分饲料；出现软壳蛋，他们借助AI查询原因，发现可能与缺钙有关，再设计实验、监测和评估补钙方案。</p>
-<p>为解决假期照料问题，学生要招募志愿者，编写指南，并为新成员安排岗位培训和工作交接。鸡蛋产量增加后，他们又核算成本、设计包装。学生发现，鸡蛋至少要卖到每个2.5元才能覆盖成本。随后他们将老师作为第一批客户，摆摊销售，鸡蛋很快售罄。</p>
-<p>项目运营中也出现了意外。</p>
-<p>鸡舍里唯一的大公鸡每天凌晨打鸣，影响周边居民休息。学校接到投诉后，将它送到农村寄养。学生却盼着公鸡回来，以便能后续繁殖。摆在他们面前的，已不只是养鸡问题，还有动物繁殖、校园管理和利益协调。</p>
-<p>刘艳萍认为，这恰恰是项目的价值所在。</p>
-<p>老师负责筛选值得研究的问题，适时提供工具、策略和学习支架，但不替学生作决定。一个答案只能解决眼前的问题。环境和条件一变，新的问题又会出现。“打开可能性的不是一个答案，而是又一个问题。”</p>
-<p>但真实任务和自主探索，并不会自然成为所有学校的日常。叶语沛提到的升学率焦虑，正是这类探索绕不开的现实约束。</p>
-<p>李永智建议，学校应为学生保留自主探索的空间，让兴趣、场景化学习和完整的知识联系得以建立。他提醒，教育变革的机会不能只留给成绩靠前的少数学生，普通学生同样需要真实的学习场景和成长支持。否则，AI带来的效率提升，可能只会让拥有更多资源的学生走得更快，其他学生仍然被困在重复训练和排名竞争中。</p><br /><hr /><div>获取更多RSS：<br /><a href="https://feedx.net" style="color: orange;" target="_blank">https://feedx.net</a> <br /><a href="https://feedx.site" style="color: orange;" target="_blank">https://feedx.site</a><br /></div>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 清远试水，中考不再分流</title>
-        <link>http://www.infzm.com/contents/347072</link>
-        <guid isPermaLink="false">84cf46d58ec9bf82086da4a47b49e18d760e5735592b4c78081caf6852c4c9cf</guid>
-        <pubDate>Fri, 11 Dec 2026 06:25:42 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：聚焦清远&#x27;十二年贯通试点&#x27;，厘清&#x27;取消中考&#x27;误读，呈现政策设计、地方学位压力与一线教师反应，是理解中考分流改革的地方样本。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-11 12:00:00</i></div><p><img alt="2026年5月30日，清远市高中阶段学校招生现场咨询会在清远体育馆举行。“清远教育”微信公众号 图" border="0" height="690" src="https://images.infzm.com/cms/medias/image/26/12/11/27615288b0.png" width="1122" /></p>
-<p style="color: #999999; text-align: center;">2026年5月30日，清远市高中阶段学校招生现场咨询会在清远体育馆举行。“清远教育”微信公众号 图</p>
-<p style="text-align: justify;">当“取消中考分流”的消息传来时，清远市区一名初一历史老师正在准备第二天的课。看到新闻，她的第一反应是松了一口气，“原本分流的话，肯定会有不小的压力。如果十二年贯通培养能够顺利落地，应该会减少他们的一些焦虑和紧张”。</p>
-<p style="text-align: justify;">2026年9月28日，广东省清远市教育局发布《清远市学生健康成长计划》（以下简称《成长计划》）。文中提到，清远教育评价改革以“健康第一”为教育理念，重点方向之一是“十二年贯通试点”，即从2027年秋季起，试点地区从小学一年级开始，小初高一路读上去，不用经过中考分流，减少重复应试。</p>
-<p style="text-align: justify;">《成长计划》发布当天，“清远取消中考”的词条一度冲上社交媒体热搜。“贯通培养不等同于取消中考。”华南理工大学高等教育研究所学术团队负责人谢笑珍指出。在她看来，贯通培养是在不改变学制与中考制度的前提下，以另外一套评价标准开展局部试点，淡化中考的“分流”功能，考核功能依然存在。</p>
-<h4>“公办普高学位十分紧张”</h4>
-<p style="text-align: justify;">数学老师王蓉（化名）在清远一所乡镇初中教书，她留意到，这座城市正试图用一场贯通培养试点改革，回应学位紧与转型急的双重压力。</p>
-<p style="text-align: justify;">清远，这座拥有近四百万人口的粤北地级市，普通高中学位长期偏紧。据清远市教育局公布的数据，2025年清远中考报名约6.3万人，普高招生约3.68万人，按此计算普高升学率58%左右。</p>
-<p style="text-align: justify;">王蓉所在的乡镇初中从一开始的一个年级4个班，扩招到现在的18个班。清远的初中在过去几年内持续扩招，清远市教育局在2026年招生通知中就提到，当年“全市初中毕业生总数同比有较大增长”。</p>
-<p style="text-align: justify;">与此相应的，是清远高中学位的不足。清远市政协委员、该市田家炳实验学校校长张伟忠在2026年当地两会期间就指出，清城区作为清远市中心城区，已连续13年无区属公办高中，学生仅能报考市属高中或民办学校，“升学压力日益凸显”。他的这番话，刊登于2026年2月7日的《清远日报》。</p>
-<p style="text-align: justify;">当地教育部门为此规划改扩建更多高中。清远市教育局两年前发布的《清远市普通高中扩容提质项目可行性研究报告编制服务需求书》中提到，清远市教育局主导启动了公办高中学位扩充工程，计划新建公办中学1所、改扩建中学5所。</p>
-<p style="text-align: justify;">广州大学教育学院讲师窦亚飞留意到，清远在《清远市基础教育学位建设攻坚计划（2023—2025）》（征求意见稿）中提出目标：新增公办中小学学位不少于7.5万个。2026年，清远市新增公办普通高中学位超过9000个。</p>
-<p style="text-align: justify;">2026年清远市政府工作报告提出，着力扩大高中学位供给，推动县域高中发展提升。“增加普通高中学位供给”也被列为2026年清远市十件民生实事项目，明确“新建、改扩建一批公办普通高中；重点推进城乡人口多、流入多、学位紧缺地区的普通高中学位建设；增加公办学位不少于6000个”。</p>
-<p style="text-align: justify;">一座普高学位本身就不够的城市，为什么选择在2027年试点十二年贯通培养？</p>
-<p style="text-align: justify;">答案藏在清远此前若干举动之中。2026年4月，清远召开全市教育大会，提出通过“三年改革攻坚、五年提质增效、十年不懈奋斗”，跻身全省教育强市之列。</p>
-<p style="text-align: justify;">同月，清远一中恢复初中招生。初中部2026年秋季学期招生方案发布后，清远一中党委书记朱活强曾向《清远日报》表示，复办初中的考虑里就包括“回应民生关切，补充优质公办初中学位，及打通初高中贯通培养”。</p>
-<p style="text-align: justify;">2026年7月，清远市普通高中十校新质教育联盟成立，主张向下延伸至学前和义务教育、向上衔接高中，构建覆盖幼、小、初、高的新质教育集团体系，探索小初高十二年课程衔接与学校贯通直升。</p>
-<h4>多地试点的差异</h4>
-<p style="text-align: justify;">清远并非贯通培养试点的首个地区，在它之前，浙江省嵊泗县、四川省成都市、上海市、湖南省娄底市都已经或正在推进类似的试点。窦亚飞将多地试点的共同驱动力归纳为四个方面：人口变化、学位供给、教育扩优提质的体制建设，以及招生体制改革。</p>
-<p style="text-align: justify;">多地试点是对国家政策的响应。《教育强国建设规划纲要（2024—2035年）》提出要“适应人口变化调配教育资源”。2026年9月，教育部基础教育司司长田祖荫在国新办发布会上进一步说明“十五五”时期的具体方向：学位供给随人口流动调整，加大完全中学和十二年一贯制学校的建设力度，既应对当前学龄人口高峰，也避免峰值过后资源闲置。</p>
-<p style="text-align: justify;">依据人口规模与资源条件差异，央视新闻曾在2026年4月的报道中，将各地的中考改革路径归纳为三类：资源绝对充足地区探索逐步取消选拔功能，实现全员直升；资源相对充足地区稳步扩大学位供给、强化指标到校、推进多元录取；人口集中流入、学位紧张地区则新建改扩建普通高中，中职存量挖潜，大力扩容高中学位并推动高中多样化发展。</p>
-<p style="text-align: justify;">不同城市的改革逻辑存在差异。谢笑珍解释，嵊泗县属于“人口小县、学位宽裕”。这座人口仅六万余人的海岛县城，每年初中毕业生仅三百人左右，全县唯一一所普高的承载量约一千二百人，学位供给远超本地生源，选拔线已失去资源配置功能。窦亚飞觉得，嵊泗县教育资源充裕，改革可能受人口变化的驱动，“再去搞这种硬性的分流已经没有意义了”。</p>
-<p style="text-align: justify;">清远则与嵊泗形成鲜明对照，谢笑珍指出，清远的学位本身不够，2026年仍在新增学位以缓解供给紧张。此次试点并未增加普高的学位供给，普职比的结构性总量没有变，改变的只是评价方式和升学赛道。</p>
-<p style="text-align: justify;">这座粤北城市的尝试，在窦亚飞看来，更像是“教育质量导向型”或“育人模式探索性”的改革。他觉得，学位供给不足和贯通培养看似冲突，但两者“并不存在直接的矛盾”。受优质教育资源供给不足的影响，在以分学段考试选拔为主要升学通道的模式下，部分基础教育实践在一定程度上出现偏重分数评价、强化选拔功能的倾向。但贯通培养的本质是育人模式的改变，是对长周期人才培养进行更科学的设计，旨在服务国家基础教育“扩优提质”，推动实现“从有学上到上好学”的转变。</p>
-<p style="text-align: justify;">窦亚飞分析，中考本身是“考不考、怎么考”的问题，中考的分流功能则是“考后成绩在招生录取和普职分流中怎么用”的问题。在他看来，清远试点采取的是后者，中考仍然存在，仍然衡量学业水平，只是成绩不再作为普职分流的刚性依据。</p>
-<p style="text-align: justify;">他指出，清远这次的“贯通培养”表述，是嵌在《成长计划》中的，“看贯通式培养也好，取消中考的选拔功能也好，都应该站在‘健康学校建设’或者‘健康第一教育理念’的总体视角去看待”。</p>
-<p style="text-align: justify;">谢笑珍从《成长计划》判断，针对学生们的评价方式正在发生变化。她留意到，《成长计划》将体质、近视率、心理健康、兴趣特长一并纳入评价，建立“健康成长档案”，从小初高一路记录；义务教育阶段实行阳光分班，师资均衡、随机分班，方案过程、结果全公开；非遗、生态、产业进课堂，每周半天校外实践从低学段逐步延伸。</p>
-<p style="text-align: justify;">此外，清远当前普高学位虽然紧张，但贯通试点面向的是2027年入学新生，这就意味着，真正的改革措施要到2036年才落地，中间还有9年缓冲期，学位扩容与培养模式改革可以并行推进。</p>
-<h4>在改革与现实之间</h4>
-<p style="text-align: justify;">对于王蓉来说，考虑这些改革措施有些遥远，眼下最烦恼的还是学生早读状态。她说，学生们睡眠不足，课堂学习状态不佳。她的学生们大多数都是留守儿童，父母在外打工。在她的描述中，由于缺少家长的有效引导与管教，有些孩子玩手机到凌晨三四点，早上六点多起床挤公交车到校，“回校了一整天都困得要死”。</p>
-<p style="text-align: justify;">在清远初中老师们的视角中，县域、乡镇和市区家庭对于升学的需求度存在差异。王蓉提到，当城市里的家长在操心子女能否考上清远一中这样的好学校时，乡镇学校的部分家长更希望孩子学一门手艺，“出校门就包分配工作那种”。如果不包分配工作，就想让孩子直接出门打工。</p>
-<p style="text-align: justify;">一名在清远县中教初三的物理老师觉得，如果初中三年学业表现不佳也能直升高中，会有更多学生不努力学习，这对坚持奋斗的学生不太公平。尤其是优等生，他们为了分流竞争好高中，自律性和学习强度都远超普通生，“如果大家都一起上高中，还是同样的环境，他们会觉得好像自己的努力没有意义”。</p>
-<p style="text-align: justify;">分数如今仍是初中学校师生的奋斗目标。上述物理老师所在的县中初三，课堂重心偏向应试，实验和讲解练习占用了较多时间，真正能留给激发学生兴趣的空间很有限。中考体育分数提高后，体育老师也将体育课拿了回去，做考试对应的训练项目。学生觉得体育变成应试，连体育课都不愿上。她想，若不用应试也有好处，起码自己的物理课可以多做些实验，用实验提高学生们的兴趣。</p>
-<p style="text-align: justify;">但是眼下，她分身乏术，无暇准备更精彩的课堂内容吸引学生注意力。推文打卡、公开课、教研活动几乎每周都有，年轻老师还要兼任干事、科组长、备课组长。“每个星期都有干不完的活，老师备课的时间就很少。”</p>
-<p style="text-align: justify;">教师时间被挤占，这是全国许多县中的现实情况。据新华网2023年9月报道，武汉大学中国乡村治理研究中心课题组在湖北、湖南、河南、甘肃和贵州等地农村开展专题调研发现：中小学教师承担着大量非教学任务，不仅包括教育系统内部的各种检查、评比，还包括消防安全、防溺水、反诈、普法等任务，其他政府部门的大量创建类工作也借助学校来完成。</p>
-<p style="text-align: justify;">若十二年贯通培养落地，计划中提到的过程性评价、跨学段课程设计、阳光分班分层教学，都需要教师投入更多时间，该物理老师感到其中将充满挑战。</p>
-<h4>“主动分流”的趋势</h4>
-<p style="text-align: justify;">谢笑珍认为，十二年贯通培养将是未来教育改革的必然趋势。</p>
-<p style="text-align: justify;">她分析，过去的升学标准过于强调选拔功能，随着出生人口下降、高等教育走向普及化，倘若基础教育仍以选拔为导向，各学段之间将严重不适配，学生人生的容错率也很小。部分学生的抽象思维、逻辑思维发育略晚，可能在中小学阶段不突出，到高中阶段才追上来。中考强制分流恰恰发生在那些学生抽象思维刚刚开始形成的阶段，等于提前对其作了定义和强制分流。</p>
-<p style="text-align: justify;">推迟分流时间，增加选择余地，也是嵊泗县的改革考量之一。“将职普分流推迟了一年，可以让部分学生先在普通高中读一读、试一试，对自身能力有更清晰的认识后，再作选择。”嵊泗县教育局教育科科长邱晓炯曾在接受媒体采访时提及。</p>
-<p style="text-align: justify;">在这座更早实行中考改革的“人口小县”，部分学生在尝试和体验之后，主动选择了职高这条路。据《解放日报》2026年6月报道，2025年嵊泗县有初中毕业生332人，在“愿读尽读”的政策下，266人选择普高，66人主动选择职高。266名普高新生中，多人在高一学期末自主分流至中职。</p>
-<p style="text-align: justify;">窦亚飞觉得，清远同样是在实现从“被迫分流”到“主动分流”的转变。他认为主动分流是好事，有的学生适合走学术发展路径，有的适合走技能发展路径，应当“让花成花，让树成树”。</p>
-<p style="text-align: justify;">在受访者们的描述中，贯通培养在理论上提供了推迟分流、缓解焦虑、改善育人链条的空间，但这些优点的实现，需要各项制度条件同步跟进，过程中存在一定程度的阵痛与风险。广东交通职业技术学院教师谭镇灏预计，十二年贯通培养实行后，短期内会出现单纯以获取普高文凭为目的而进入贯通班的学生，这将给教育管理带来挑战。不擅长基础学科学习的学生升不到好大学，即便拿到高中文凭，未来的就业面也会很窄。</p>
-<p style="text-align: justify;">根据官方公开信息，清远的“十二年贯通试点”计划将于2027年秋季启动，仅在清远市部分试点地区推行，并非全市范围覆盖。窦亚飞提醒，如果优质教育资源不充足，学位总量不变，纳入试点的学生不用基于考试选拔升入高中，那么未被覆盖的学生面临的中考竞争可能反而更激烈。</p>
-<p style="text-align: justify;">谢笑珍指出，改革需要对课程、评价、师资一体化进行设计，和各级教育部门的统筹协同推进。“能不能制定科学合理的评价标准、谁来评价”都是直接影响改革能否顺利推进的关键因素。</p>
-<p style="text-align: justify;">南方周末记者于11月下旬致电清远市教育局办公室，工作人员回应十二年贯通培养目前仍没有明确的相关细则。</p>
-<p style="text-align: justify;">前述物理老师常常想，初中生其实并不知道为什么要学习，一些孩子是被逼着学的，他们要到初三才醒悟过来，也就是说，“在他们还不懂事的时候就直接分流了”。</p>
-<p style="text-align: justify;">新的模式或许能推迟这种局面的到来。她不知道试点的具体方案，但她期望，初三之后可以先选高中，高中读不下去再转职校，或先选职校，读不下去再回高中，“看看我们能不能多一些选择的自由”。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] ESG重塑全球航运，中国船舶海事业在风口上｜ESG助力中企出海</title>
-        <link>http://www.infzm.com/contents/347050</link>
-        <guid isPermaLink="false">a7a8b7d803ffdf766518e2b7751afd19bc7354105c58312542d22f1807470a80</guid>
-        <pubDate>Thu, 10 Dec 2026 21:25:37 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：系统梳理IMO净零目标、EU ETS与FuelEU Maritime规则如何经采购规格与供应商审核向中国造船及配套链传导，结合中国占全球56%完工量、69%新订单的份额数据，揭示绿色合规重塑竞争逻辑的产业级议题。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-10 22:00:00</i></div><p style="text-align: justify;">全球航运业正在经历一轮绿色规则调整。</p>
-<p style="text-align: justify;">国际海事组织（IMO）提出2050年前后实现国际航运温室气体净零排放的目标，并要求2030年国际航运碳强度较2008年降低至少40%。欧盟将符合条件的船舶纳入碳排放交易体系（EU ETS），并通过《海运燃料条例》（FuelEU Maritime）对船舶使用能源的温室气体强度提出要求。</p>
-<p style="text-align: justify;">新的规则的影响不止于航运运营环节。海外船东和大型货主对船舶能效、替代燃料适配、材料碳足迹和供应链尽职调查的要求，正通过新船采购规格、合同附件和供应商审核，向船舶制造及配套产业传导。</p>
-<p style="text-align: justify;">由于体量大、链条深，当全球航运业发生变化时，中国船舶制造与运输行业的影响首当其冲。</p>
-<p style="text-align: justify;">中国与240多个国家和地区有贸易往来，连续多年位居全球货物贸易第一大国，同时也是全球船舶制造的核心基地。工信部数据显示，2025年中国造船完工量5369万载重吨、占全球总量的56.1%；新接订单量占全球69%，手持订单量占全球67%，连续16年保持全球第一。</p>
-<p style="text-align: justify;">手握全球过半市场份额的中国船舶产业，也最先直面绿色规则重塑带来的行业竞争逻辑转变。“船舶建造与运输的竞争标准正从运力、航速、成本和交付周期，扩展至能效与碳排放表现，并进一步纳入低碳材料、供应链人权与劳工权益等更广的ESG范围。”中国船级社质量认证有限公司（CCSC）ESG业务中心总经理朱莹指出，这些要求正在改变船舶制造与运输行业的竞争条件。</p>
-<h4>海事行业ESG管理为何复杂</h4>
-<p style="text-align: justify;">一艘船从设计建造到投入运营，再到承运货物、靠港和维修，背后连接着船厂、船东、船舶管理公司、租船方、货主以及燃料和设备供应商。船舶运营横跨不同国家和地区，规则来源复杂，提升了船舶行业的ESG管理难度。朱莹认为，行业特殊性给ESG管理带来三重挑战。</p>
-<p style="text-align: justify;"><strong>一是产业链条长，ESG责任分散在不同主体。</strong>绿色要求正沿着合同链条向上游传递。海外货主关注运输服务的碳排放表现，船东在回应客户需求和运营规则时，会将能效、替代燃料适配能力等要求写入新船采购规格，再传递给船厂。船厂据此开展生产设计和配套件选型，并进一步向发动机、船用设备和材料供应商提出要求。</p>
-<p style="text-align: justify;">这些要求已经具体进入船舶采购和建造环节。朱莹介绍，海外船东提出的新增绿色约束，主要涉及四个方面：</p>
-<p style="text-align: justify;">一、船舶能效和替代燃料适配，例如船舶能效设计指数（EEDI）要求，以及甲醇、氨、液化天然气等替代燃料的兼容能力；</p>
-<p style="text-align: justify;">二、排放管控与环保装置，包括压载水处理系统、石棉材料禁用和水下辐射噪声管控；</p>
-<p style="text-align: justify;">三、材料溯源，要求钢材等核心原材料提供低碳属性和相关证明文件；</p>
-<p style="text-align: justify;">四、供应链ESG管理，涉及碳排放数据、减排方案、劳工权益、职业健康、反商业贿赂、供应商行为准则及现场审核。</p>
-<p style="text-align: justify;">上述要求通常不会以单独的ESG指令直接下达给船厂，而是嵌入船舶技术规格书和合同附件，再落实到配套件选型、供应商审核和材料采购之中。对于船厂而言，绿色合规逐渐成为订单履约的一部分；对于配套企业而言，能否按要求提供产品碳足迹、材料溯源和环境社会责任资料，也开始影响其供应商准入。</p>
-<p style="text-align: justify;"><strong>二是国际规则多，企业面对多套合规要求。</strong>航运业高度国际化，船舶既要面对IMO的全球性规则，也要满足欧盟等区域市场的监管要求，还要回应船东、货主和国际客户提出的供应链管理标准。</p>
-<p style="text-align: justify;">以温室气体管理为例，IMO通过现有船舶能效指数（EEXI）和碳强度指标（CII），分别从船舶技术能效和实际运营碳强度等方面提出要求；欧盟则通过EU ETS和FuelEU Maritime，进一步形成碳排放成本与船用能源温室气体强度要求。</p>
-<p style="text-align: justify;">这些规则的适用范围、核算方法、报告周期和履约主体并不完全相同。朱莹指出，EU ETS和FuelEU Maritime的直接合规责任主要由航运公司承担，并非船舶建造企业；但船东为了满足未来运营要求，会将能效、替代燃料适配能力和排放数据管理要求提前写入新船采购规格，由此传导至船厂。对于同时服务不同市场和客户的企业而言，同一组基础数据可能需要按照不同规则重新整理、核算和报送，增加了合规管理的复杂度。</p>
-<p style="text-align: justify;"><strong>三是数据分散在船端、岸基和不同主体之间。</strong>ESG管理最终要靠数据支撑，但航运业的数据采集远不像单一工厂那样集中。不少航运公司的能耗数据分散留存在轮机日志、加油凭证、航次报告和油耗监测系统中，部分资料仍为纸质载体；船舶端与岸基管理端、技术部门与财务部门、船东与租船方之间数据口径不统一、信息不同步，原始凭证留存与数据追溯能力难以满足核查要求。</p>
-<p style="text-align: justify;">随着规则从记录燃油消耗延伸至温室气体核算、燃料来源证明和第三方核查，企业需要建立从活动数据、核算方法到原始凭证的完整证据链。即使已经开展碳核算，如果数据来源不清晰、核算口径不一致，也可能无法形成满足核查要求的报告。</p>
-<h4>绿色合规成为门槛，企业承压能力分化</h4>
-<p style="text-align: justify;">不同规模企业面对的绿色转型压力，也呈现出明显分化。</p>
-<p style="text-align: justify;">根据朱莹的观察，对于造船企业，部分具备综合实力的船厂已经不再只是被动按照船东的技术规格建造船舶，而是会在承接订单前主动评估绿色技术要求，提前安排设备采购、原材料适配和第三方检验认证，并准备供应链尽职调查所需的文件资料。绿色制造能力正逐渐成为争取高附加值海外订单的竞争条件。</p>
-<p style="text-align: justify;">这种变化也意味着船厂的工作边界正在发生变化。过去，船厂主要按照船东提供的技术规格组织生产建造；现在，企业需要在订单谈判阶段就评估设备、材料和供应商能否满足相关要求。主机、发电机组、锅炉、涂料、钢材、电缆、泵阀等产品，以及上游船板、型材和铸锻件，都可能被纳入绿色采购和供应链审核范围。</p>
-<p style="text-align: justify;">相比之下，中小型和民营船舶企业面临更现实的资源约束。企业需要在订单获取、现金流和合规投入之间权衡，部分中小型造船企业由于难以满足海外订单附加的严格ESG要求，会选择回避这类订单，优先承接合规要求相对简单的业务。</p>
-<p style="text-align: justify;">合规投入也并非一次性成本。朱莹介绍，对于航运企业而言，新增成本主要来自绿色燃料溢价、船舶动力系统和节能设备改造，以及碳排放数据平台、能耗监测系统、第三方核查服务和专职合规人员等持续性投入。对于造船企业，新增成本则主要体现在配套设备选型采购、钢材等原材料的采购，以及各类验证和认证服务费用。</p>
-<p style="text-align: justify;">在CCSC接触的项目中，企业会结合自身业务和订单要求安排合规投入。朱莹建议，企业可以先完善碳排放数据能力，在采购合同中明确供应链数据提供要求，再有序推进硬件改造，最后结合燃料供应条件和运营需求考虑绿色燃料长期采购协议。“数据管理和合同责任先行，有助于企业在投入较大的设备改造和燃料替代之前，先摸清自身的合规基础与实际需求。”</p>
-<p style="text-align: justify;">对于航运企业，CCSC也在协助其搭建碳排放数据基础台账：统一加油凭证、轮机日志、流量计和岸基计量等活动数据来源；建立标准化核算因子库，明确不同监管规则下核算因子的适用口径；完善从核算数据到原始业务凭证的追溯链条。依托统一的底层台账，企业可以分别生成适配欧盟监测报告、FuelEU Maritime报告、IMO船舶燃油消耗数据收集系统（IMO DCS）以及国内监管报送要求的文件。</p>
-<p style="text-align: justify;">这类数据治理工作，解决的是企业面对多套规则时反复整理数据、重复核算的问题。朱莹认为，可以通过“一次采集、一数多报”的数据基础平台，以统一的底层数据和核算口径适配不同司法辖区的报送规范，减少重复合规投入。</p>
-<h4>从产业规模转向规则影响力</h4>
-<p style="text-align: justify;">面对不断变化的国际航运规则，企业转型并不意味着一开始就要完成所有设备改造、燃料替代和管理体系升级。</p>
-<p style="text-align: justify;">朱莹建议，准备进入欧盟等海外市场的企业，首先应开展合规全景评估，梳理碳排放交易、船用能源温室气体强度、可持续信息披露与尽职调查等适用规则，明确法规门槛、时间节点和自身在供应链中的责任边界。</p>
-<p style="text-align: justify;">在此基础上，可以选择一艘船舶或一条产品线开展试点，跑通数据采集、碳排放核算、内部复核和第三方核查流程，再将成熟做法推广至其他船舶、产品线和供应商。</p>
-<p style="text-align: justify;">与此同时，企业需要把合规要求前置到商务合同中。对于船厂而言，应在订单谈判阶段明确船东对船舶能效、燃料适配、设备配置和碳数据交付的要求；对于配套企业而言，则需要明确产品碳足迹、材料溯源、环境和社会责任问卷等资料的提供范围。对于可能产生的设备升级、第三方核查和数据管理成本，也应提前明确责任分担，避免在交付阶段出现争议。</p>
-<p style="text-align: justify;">全球领先的造船产能和完整的船舶配套产业链，使中国积累了覆盖船舶设计、建造、设备制造及运行等环节的数据。但这些数据分散在不同企业和产业链环节，统计口径、采集方式和管理标准也不尽相同。</p>
-<p style="text-align: justify;">如何将其整合为具有代表性的行业数据集，并推动数据采集、核算和验证方法的标准化，使企业实践能够转化为具有可比性和公信力的行业证据，从而进一步影响国际规则制定，还有很长的路要走。</p>
-<p style="text-align: justify;">国内行业标准建设是其中的基础工作之一。朱莹介绍，CCSC参与推动船舶工业ESG信息披露、ESG评价和管理体系等团体标准建设。其中，《船舶工业企业环境、社会和公司治理（ESG）信息披露指南》着眼于船舶工业的行业特点，回应通用ESG披露框架难以充分覆盖船舶能效、建造阶段产品碳足迹、供应链人权保障、船舶报废拆解回收等行业议题的问题，致力于帮助企业实现“一次梳理、多方应用”。</p>
-<p style="text-align: justify;">除了行业标准建设，专业检验认证机构也在为企业提供从数据记录、碳排放核算到产品认证的技术支撑。随着国际市场对船舶运营数据、替代燃料可持续属性和产品碳足迹的要求不断提高，企业需要的不仅是建立内部管理制度，还需要有能力证明相关数据和环境表现的真实性。</p>
-<p style="text-align: justify;">全球船舶和航运业绿色转型正在重塑竞争规则，中国船舶产业已经拥有全球领先的产能和完整的配套产业链，将规模优势转化为长期竞争优势，还需要企业持续提升绿色设计、低碳建造、能效管理和供应链治理能力，推动船舶产业向全生命周期的绿色低碳发展转型。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 近半数人都携带的幽门螺杆菌，仍是不容忽视的健康隐患</title>
-        <link>http://www.infzm.com/contents/347078</link>
-        <guid isPermaLink="false">72bb89eb004a4501b62a298033958ac9e497354243c41a463ac1e86a1a805679</guid>
-        <pubDate>Fri, 11 Dec 2026 06:25:42 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：引用《柳叶刀·肿瘤学》2024年全球归因数据及中国感染率长期趋势研究，揭示年轻代感染风险下降但成年负担仍重，信息密度高，具公共卫生参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-11 14:00:00</i></div><p style="text-align: justify;">幽门螺杆菌的感染极为普遍，甚至可以算得上是人类最常见的慢性感染之一。体检时，一些没有任何症状的人可能会意外发现，自己的幽门螺杆菌检测结果呈阳性。这种看似常见且沉默的细菌，却是胃癌最重要的危险因素，也是全球癌症负担的重要来源。</p>
-<p style="text-align: justify;">2026年10月，《柳叶刀·肿瘤学》发表的一项研究估计，2024年全球约有230万例新发癌症可归因于感染，占全部新发癌症的12%。在12种致癌感染因素中，幽门螺杆菌造成的癌症病例最多，约76万例，甚至略高于公众更为熟悉的人乳头瘤病毒（HPV）。</p>
-<p style="text-align: justify;">就中国而言，有数以亿计的人感染幽门螺杆菌，不过，几十年来，感染状况在发生变化。一项新的研究估计，1980年之后出生的人，童年感染该菌的风险已显著下降，但成年人的感染率下降较慢，近年来仍维持在40%左右，造成沉重的疾病负担。</p>
-<h4>特殊细菌带来长期风险</h4>
-<p style="text-align: justify;">具体来说，该研究整合了中国人群感染率数据，发现总体幽门螺杆菌感染率从1990年的43.1%下降至2023年的36.3%。其中，年轻一代的变化尤为明显。以10岁儿童为例，与1920年出生的一代相比，2000年出生的一代在这一年龄感染幽门螺杆菌的风险降低了近一半。不过，儿童感染风险的下降尚未带来疾病负担的明显减轻。</p>
-<p style="text-align: justify;">研究估计，仅2023年，就有30多万例胃癌和近20万例消化性溃疡可归因于幽门螺杆菌感染。过去三十多年间，由这种细菌造成的病例数并未明显减少。这一研究2026年9月发表在《柳叶刀·区域健康（西太平洋）》，由于人群整体的感染率和疾病负担仍然较高，相关结论支持对幽门螺杆菌感染实施更积极的防控策略，以应对这一极为特殊的细菌。</p>
-<p style="text-align: justify;">胃是一个强酸性环境，大多数细菌难以生存，但幽门螺杆菌是个例外。它能够产生尿素酶，帮助自己抵御胃酸，并长期生活在胃黏液层中。幽门螺杆菌主要通过人与人之间的接触传播，包括可能的口—口、粪—口传播。因此，家庭是重要的传播场所，儿童尤其容易在成长过程中获得感染。家庭成员之间的密切接触方式、饮水和食品卫生、居住条件等，都可能影响感染风险。</p>
-<p style="text-align: justify;">与许多急性感染不同，人们在儿童时期感染幽门螺杆菌后，如果没有接受有效的清除治疗，细菌可能在胃内存在几十年，甚至伴随终生。其间，部分人可能短暂出现胃痛、腹胀、恶心，但大多数感染者并没有明显症状。尽管如此，幽门螺杆菌带来的长期健康风险不容忽视。</p>
-<p style="text-align: justify;">因为它一旦发病，可以引起胃黏膜持续性炎症。这是十二指肠溃疡等消化性溃疡的重要病因，也是胃癌发生的重要危险因素。长期感染还可能使部分人的胃黏膜逐渐发生萎缩等癌前病变，少数人最终还会发展为胃癌。早在1994年，世界卫生组织下属的国际癌症研究机构就将幽门螺杆菌列为“明确的人类致癌因素”。当然，由于癌症的发生还受到年龄、遗传、饮食和吸烟等多种因素影响，绝大多数感染者终生不会发展为胃癌。但考虑到这类感染十分普遍，又可能持续隐匿数十年，因此，按照最新研究的估算，即使只有少数感染者发展为胃癌，其造成的公共卫生负担仍然很大。</p>
-<h4>主动清除有助于预防胃癌</h4>
-<p style="text-align: justify;">幽门螺杆菌直到1982年才被成功分离培养，其与胃癌之间的关系更是在此后才逐渐得到确认。然而早在人们充分认识这种细菌之前，全球许多国家的胃癌发病率就已经开始下降。流行病学家将这一现象称为“一场没有规划过的胜利”。当时全球既没有广泛开展过针对胃癌的专门预防项目，人们对胃癌危险因素的认识也十分有限，但胃癌发病率却已经开始显著下降。</p>
-<p style="text-align: justify;">随着科学研究不断深入，人们逐渐认识到，社会经济发展和生活环境改善可能在其中发挥了重要作用。一方面，清洁饮水普及、卫生设施改善、家庭居住条件变化等，减少了幽门螺杆菌在人群中的传播。另一方面，冰箱的普及以及新鲜蔬菜水果摄入增加、高盐和腌制食品摄入减少，也可能降低胃癌风险。</p>
-<p><img alt="" border="0" height="1280" src="https://images.infzm.com/cms/medias/image/26/12/11/bad51c93b6.jpg" width="1920" /></p>
-<p style="text-align: justify;"></p>
-<p style="color: #999999; text-align: center;">一名女性在进行幽门螺杆菌呼气检测。视觉中国|图</p>
-<p style="text-align: justify;">但现在的问题在于，幽门螺杆菌感染往往可以持续几十年，而且不易被察觉。对于今天五六十岁的人来说，很多人可能早在儿童时期就已经感染。即使后来生活环境和卫生条件不断改善，已有感染也不会因此自动消失。由于缺乏明显或特有的症状，大多数感染者并不知道自己已经感染，但部分人的胃黏膜可能在不知不觉中受到损伤，甚至逐渐发展为癌前病变，少数人最终会患上胃癌。</p>
-<p style="text-align: justify;">因此，尽管目前观察到儿童感染风险降低，其带来的收益也需要经过几十年的人口代际更替，才会逐渐在整体的疾病负担统计中体现出来。而随着中国人口老龄化，许多早年感染者逐渐进入胃癌高发年龄段，这些过去积累的感染可能在未来相当长一段时间内造成较大的疾病负担。</p>
-<p style="text-align: justify;">从目前的科学证据来看，主动清除幽门螺杆菌感染，有助于预防胃癌。2024年，北京大学肿瘤医院等机构的研究人员曾在《自然·医学》发表一项大型随机试验。该研究从2011年开始，在山东临朐县招募了约18万名居民，对其中的幽门螺杆菌感染者开展清除干预，并进行了近12年的随访。试验结果发现，与对照组相比，成功接受清除干预的人群胃癌发病风险显著降低。</p>
-<p style="text-align: justify;">不过，证明根除幽门螺杆菌能够降低胃癌发病风险，并不意味着在人群中大规模推广筛查和治疗就是一件简单的事。如何确定筛查对象、能够预防多少疾病、需要投入多少资源、医疗系统能否承担，以及大规模使用抗生素可能带来什么样的耐药问题，都是制定公共卫生政策时需要考虑的。2025年，国际癌症研究机构发布的人群幽门螺杆菌筛查与治疗的实施指南，也强调要根据当地情况评估项目的可行性、成本、质量和公平性。</p>
-<h4>要检测，更要预防</h4>
-<p style="text-align: justify;">对个人而言，既不能完全忽视幽门螺杆菌感染，也无需过度恐慌。首先，应当重视日常卫生。可能有助于减少传染风险的习惯包括：饭前便后洗手、使用公筷和公勺、避免口对口喂食或嚼碎食物喂孩子等。如果家庭成员中有人感染，可根据其他成员的年龄、健康状况，与医生讨论是否需要检测，不必因为一人感染就认定全家都会被传染。</p>
-<p style="text-align: justify;">如果需要检测，临床常用的尿素呼气试验和粪便抗原检测，都可以帮助判断是否感染了幽门螺杆菌。一旦确认感染，不管有无症状，根据中华医学会关于成年人幽门螺杆菌治疗的临床实践指南，如无明显不适宜治疗因素，都应积极进行清除治疗。</p>
-<p style="text-align: justify;">清除治疗通常需要联合使用抗生素和抑酸药物等。考虑到抗生素耐药问题，患者应在医生指导下选择合适的方案，避免自行用药。治疗结束至少四周后，还需要按要求复查，确认感染是否成功清除。对于儿童，则不宜简单照搬成年人的检测和治疗策略，应由儿科医生根据具体情况判断。</p>
-<p style="text-align: justify;">当然，即使成功清除感染，也不意味着完全消除了胃癌风险。对于有胃癌家族史、慢性萎缩性胃炎或肠上皮化生（即胃黏膜出现类似肠道黏膜的细胞）等情况的人群，仍应重视胃癌风险评估，必要时还要接受胃镜检查和定期随访。</p>
-<p style="text-align: justify;">过去几十年，中国在减少幽门螺杆菌感染方面取得的进展，很大程度上不是医学干预的直接成果，而是社会经济发展和公共卫生基础设施改善带来的“规划之外的胜利”。但感染的长期持续性、人口老龄化的推进，以及从感染到胃癌发生之间的漫长的时间差，意味着疾病负担不会随着新感染减少而立即消失。</p>
-<p style="text-align: justify;">根据最新研究估算的趋势，当前有必要综合施策，积极控制幽门螺杆菌感染及相关疾病。比如，预防层面，可以通过改善卫生环境减少新感染，通过减少吸烟、高盐饮食和腌制食品摄入，降低胃癌风险；筛查层面，除了更积极主动地帮助感染者检测自身感染状态，还可同时针对高风险人群开展胃镜筛查。这些措施的最终目的，就是根据不同地区实际情况，在有限的医疗资源支持下清除更多感染，预防更多胃癌。</p>
-<p style="text-align: justify;"></p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] “出海三样”三连换，中国能源三级跳</title>
-        <link>http://www.infzm.com/contents/346959</link>
-        <guid isPermaLink="false">7a591c2928d9f170ebcfa203ce319f30a4f4a35f81b0354c33e942e9ecdfb56a</guid>
-        <pubDate>Thu, 10 Dec 2026 21:25:37 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以集成电路出口反超服装的硬数据切入，揭示中国能源底座四十年&#x27;三级跳&#x27;如何支撑AI、机器人、创新药新出海三样，提供贸易统计背后的结构性洞察，信息密度高且具长期参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-10 10:47:16</i></div><p style="text-align: justify;"><span><span>谁能想到呢？2026年中国出口金额最高的商品，居然是集成电路。</span></span></p>
-<p style="text-align: justify;"><span><span>海关总署的数据显示，2026年前三季度，中国集成电路累计出口金额超过了2万亿元人民币，同比翻了近一倍。就在两年前，它和服装的出口金额还大致相当——约为1.13万亿元人民币（<span>2024年</span>），到了2026年前三季，服装的出口金额回落至8300亿元。短短两年，两条曲线一升一降，擦肩而过。</span></span></p>
-<p style="text-align: justify;"><span><span>集成电路可归入算力的范畴，是人工智能（AI）基础设施的重要组成部分。中国出口的集成电路里，一部分是成熟制程芯片，流向汽车电子、消费电子与工业控制等；一部分是存储芯片，流向全球AI算力基础设施；还有一部分以中间品形态嵌入光模块、印制电路板、电源管理等AI硬件供应链。</span></span></p>
-<p style="text-align: justify;"><span><span></span></span></p>
-<p><img alt="" border="0" height="1042" src="https://images.infzm.com/cms/medias/image/26/12/10/16a1b7b93f.png" width="1808" /></p>
-<p style="text-align: justify;">AI、机器人和创新药，如今是中国出口贸易的新名片。</p>
-<p style="text-align: justify;"><span><span>故事如果只讲到这里，还只是贸易统计表上的数字更替。真正耐人寻味的，是数字背后那条藏了四十多年的暗线——中国能源底座的“三级跳”。</span></span></p>
-<p style="text-align: justify;"><span><span>如果把社会经济结构拆开来看，能源和交通铺在最底层，其上是制造业，再往上是通信，然后是知识型、技术型服务业。</span></span></p>
-<p style="text-align: justify;"><span><span>能源，就是贯穿“出海三样”始终的隐形支柱。它在不同阶段以不同形态，托住每一代“中国制造”的全球竞争力。</span></span></p>
-<p style="text-align: justify;"><span><span>说到底，全球产业竞争的背后，是成本与效率的竞争，而能源又是成本和效率的底层变量。从“老三样”（<span>服装、家具、家电</span>）、到“新三样”（<span>新能源汽车、锂电池、光伏</span>）、</span></span><span>再到以AI、机器人、创新药等为代表的知识密集型创新和解决方案，</span><span><span>能源塑造了区域产业集群和区域竞争力，也正在重塑全球产业竞争格局。</span></span></p>
-<section style="text-align: justify;"><h4>第一跳：石油换外汇，低成本电力撑起“老三样”</h4></section><p style="text-align: justify;"><span><span>罗马不是一天建成的，中国能源系统也不是。</span></span></p>
-<p style="text-align: justify;"><span><span>改革开放初期，中国从全球产业链的最末端切入，靠“三来一补”（<span>来料加工、来样加工、来件装配和补偿贸易</span>）敲开了世界的大门。劳动力充裕、成本低廉，这是明面上的优势。</span></span></p>
-<p style="text-align: justify;"><span><span>在那些刚刚起步的玩具、服装、家电工厂背后，托底的是石油和煤炭。</span></span></p>
-<p style="text-align: justify;"><span><span>1978年，中国的外汇储备不到2亿美元。想购买国外先进设备，口袋里却没有外汇。邓小平提出“石油换外汇”思路——出口石油和煤炭，换回外汇和技术设备，“喂养”那些将要撑起中国出口的产业幼苗。</span></span></p>
-<p style="text-align: justify;"><span><span>比如，1978年签订的《中日长期贸易协议》，约定了中国向日本出口原油和煤炭，日本向中国出口技术、设备和器材。后来，很多中国家电、制造企业引入国外生产线，多受惠于此。</span></span></p>
-<p style="text-align: justify;"><span><span>那时候的能源和电力系统，还十分孱弱。1978年，中国能源生产总量仅为6.3亿吨标准煤，发电装机容量5712万千瓦、年发电量仅为2565亿千瓦时。煤炭综采设备需要从国外引进，煤电大多是单机30万千瓦以下煤耗高、污染重的小机组，大型水电机组长期依靠进口。</span></span></p>
-<p style="text-align: justify;"><span><span>缺电，成了“三来一补”企业最头疼的事情。长三角、珠三角的出口型企业，经常“开三停四”，拉闸限电是常态，广东一度要从香港进口电力。也正是在这种窘迫里，中国在1980年代开工建设秦山核电站和大亚湾核电站，“西电东送”的设想开始萌芽。</span></span></p>
-<p style="text-align: justify;"><span><span>转机从体制松动开始。1981年，山东龙口电厂开建，成为第一家中央和地方共同出资的电厂；1984年，云南鲁布革水电站开建，主要资金来自世界银行贷款，成为第一家利用外资建设的水电站。1988年10月，国务院印发《电力工业管理体制改革方案》，“政企分开、省为实体、联合电网、统一调度、集资办电”的方针落地。到1997年1月16日国家电力公司成立，中国电力工业实现了政企分开。</span></span></p>
-<p style="text-align: justify;"><span><span>改革成效写在了装机数字上：1987年全国装机容量达到1亿千瓦，1995年突破2亿千瓦。到了1997年，持续近20年的全国性用电短缺基本解决。1998年启动农村电网改造，配电网延伸并稳定覆盖到乡县，大规模代工条件具备。2000年中国启动西部大开发，西电东送铺开，珠三角、长三角的工厂，用上了西部的水电和煤电，产能扩张不再受制于本地电源。</span></span></p>
-<p style="text-align: justify;"><span><span>能源，从发展的瓶颈，成为了托举制造业的底座。</span></span></p>
-<p style="text-align: justify;"><span><span>这期间，能源还扮演了“成本洼地”角色。中国平均用电价格多年稳定在每度0.6元左右，处于全球较低水平。较低且相对稳定的电力成本，让服装纺织、家具制造、家电生产这些劳动密集型产业，在价格上具备全球竞争力。这一价格优势及形成的成本效应，甚至延续至今。</span></span></p>
-<section style="text-align: justify;"><h4>第二跳：与“新三样”互为底座，也互为引擎</h4></section><p style="text-align: justify;"><span><span>2019年后，“新三样”（<span>新能源汽车、锂电池、光伏</span>）的出口占比逐年上升。</span></span></p>
-<p style="text-align: justify;"><span><span>2023年是一个关键节点，“新三样”合计出口1.06万亿元，同比增长29.9%，历史上首次迈过万亿门槛。也是在这一年，中国汽车出口491万辆，首次超越日本成为全球最大汽车出口国。其中，新能源汽车出口177.3万辆，同比增长67.1%——每出口3辆汽车，就有1辆是新能源汽车。</span></span></p>
-<p style="text-align: justify;"><span><span>到了2025年，“新三样”出口规模接近1.3万亿元，比2020年增长3.5倍。</span></span></p>
-<p style="text-align: justify;"><span><span></span></span></p>
-<p><img alt="广东深圳盐田梅沙尖俯瞰盐田港。（图/视觉中国）" border="0" height="1133" src="https://images.infzm.com/cms/medias/image/26/12/10/6b8ea89919.jpg" width="1700" /></p>
-<p style="color: #999999; text-align: center;">广东深圳盐田梅沙尖俯瞰盐田港。（图/视觉中国）</p>
-<p style="text-align: justify;"><span><span>与“老三样”不同，“新三样”的发展壮大，首先是在中国能源转型的内部循环中完成的。</span></span></p>
-<p style="text-align: justify;"><span><span>能源体系通过创造应用场景（<span>发电、充电、储能、消纳</span>），把“出海三样”从过去出口导向的制造业，变成了支撑国内能源结构转型的基础设施产业，让它们比其他出口商品多了一层更稳定的根基。</span></span></p>
-<p style="text-align: justify;"><span><span>中国能源体系不只是“供电”，更是让“新三样”从产品制造走向规模化应用，再反过来重塑能源系统本身。</span></span></p>
-<p style="text-align: justify;"><span><span>以光伏为例，2026年7月，光伏装机超越煤电，成为中国装机规模最大的电源品类。从当年“三头在外”的受制于人，到硅料、硅片、电池片、组件各环节产能在全球占主导地位，光伏产业的崛起本就是中国能源战略转型需求带动的。2025年，中国光伏组件产量占全球80%以上，风电光伏装机规模均连续十余年稳居全球第一，占全球风光总装机的近一半。</span></span></p>
-<p style="text-align: justify;"><span><span>风光占比的提升又拉动了对储能的需求。风光发电的波动性需要靠储能来平抑，锂电池正是连接“不稳定的新能源”和“稳定的用电需求”之间的技术接口。新型储能的突破，既为锂电池产业开辟了交通之外的第二赛道，也支撑了可再生能源的消纳。</span></span></p>
-<section style="text-align: justify;"><span><span>市场研究机构SNE Research的数据显示，2026年前三季度，全球储能电池出货量779.9GWh，同比增长73%，宁德时代、海辰储能、亿纬锂能、比亚迪、中创新航等16家中国企业，拿下了92.9%的市场份额。</span></span></section><p style="text-align: justify;"><span><span>再看新能源汽车。2026年6月底，中国新能源汽车保有量已达4897万辆。国际能源署的数据称，2026年第二季度，电动汽车使中国的石油消费量减少了150万桶/天——约占全球需求的1.5%，大致相当于整个法国的石油消耗量。</span></span></p>
-<p style="text-align: justify;"><span><span>电动汽车不仅是交通领域的减碳工具，同时也通过“反向放电”成为电力系统调节能力的组成部分。按照中国的《新型电力系统建设“十五五”规划》，到2030年，车网互动聚合可调充电规模要达到5000万千瓦左右，充电基础设施超过4000万个，支撑超过1.1亿辆电动汽车。</span></span></p>
-<p style="text-align: justify;"><span><span>光伏让清洁电力大规模进入电网，储能让这些不稳定的电力变得可用，电动车则让海量的用电终端从被动消耗者变成主动调节者。三者叠加，构成了一套从生产到消纳再到调节的完整链条。</span></span></p>
-<p style="text-align: justify;"><span><span>全球最大的新能源市场，培育出了全球最大的新能源产业链，更使“新三样”实现了核心材料、部件到整机的自主可控。能源，从“成本洼地”升级为“产业孵化器”。</span></span></p>
-<h4>第三跳：AI时代，能源定义规模与速度</h4>
-<p style="text-align: justify;"><span><span>眼下，AI正席卷全世界。在被“算力不足”卡住之前，AI大概率会要先被“电力不足”卡住。</span></span></p>
-<p style="text-align: justify;"><span><span>2026年11月4日，马斯克在与巴伦资本创始人Ron Baron的对话中说，目前中国总发电量大约是美国的三倍，且有达到四倍的趋势。因此，马斯克正在筹划将AI基础设施转移到太空。在他看来，这是弥合电力鸿沟、保持AI竞争力的“唯一解”。</span></span></p>
-<p style="text-align: justify;"><span><span>这场对话的背景，是美国中期选举后产业界对AI数据中心建设、中美产业竞争格局最直观的描述和判断。在美国，围绕AI数据中心选址的电力和空气污染争议不断；而在中国，数据中心就是默认的基础设施，甚至不需要太多的讨论。</span></span></p>
-<p style="text-align: justify;"><span><span>2025年以来，</span></span><span>AI、<span style="text-align: justify;">机器人、</span>创新药频繁</span><span><span>进入公众视野。2025年中国首次成为工业机器人净出口国，出口额达16.7亿美元；医药魔方的统计显示，2026年上半年中国创新药BD（商务拓展）出海交易金额达997亿美元，约为2024年的两倍。</span></span></p>
-<p style="text-align: justify;"><span><span>AI对能源的依赖最直接，也最刚性。机器人也仰赖算力来训练，创新药则凝聚了尖端生命科学和生物技术，并通过AI提升创新药的靶点发现和临床前研究的效率。</span></span></p>
-<p style="text-align: justify;"><span><span><span style="text-align: justify;">在这类知识密集型产业的落地中，能源再次成为中国竞争力的重要来源。</span></span></span></p>
-<p style="text-align: justify;"><span><span>在国家能源局举行的2026年第三季度新闻发布会上，电力司副司长谭洪江预计，“十五五”时期，全国算力用电量年均新增1000亿千瓦时以上，到2030年将达到8000亿千瓦时，占全社会用电量的6%左右。</span></span></p>
-<p style="text-align: justify;"><span><span>中国拥有全球最大、最稳定的电力系统，风电光伏装机历史性超过火电，为算力产业的低碳扩张提供了绿色底座，让<span style="text-align: justify;">AI、<span style="text-align: justify;">机器人、</span>创新药等</span>的出海不只拼算法，还能拼“碳足迹”。</span></span></p>
-<p style="text-align: justify;"><span><span>“算电协同”在2026年首次写入中国政府工作报告并纳入“十五五”规划纲要，其核心手段是绿电直连：通过专用线路就近向算力设施供电，既满足AI产业的绿色用能需求，又为西部新能源就地消纳开辟空间。截至2026年9月，全国已有24个省份发布配套文件，批复算力设施绿电直连项目12个。</span></span></p>
-<p style="text-align: justify;"><span><span>2026年7月28日，国网浙江电力发布绿色低碳品牌“绿电TO”。其品牌形象“绿电兔”是一只右耳带有闪电符号的绿色兔子，专门为算力数据中心低碳转型提供数字化一站式服务，致力于打通绿电溯源、碳足迹核算、碳资产运营的全链条服务，并在算电协同等场景中落地，依托“节能超市”模块以及基于源网荷储协同的定制化降碳方案，为中国出海企业提供了一套应对全球碳规则重塑的系统性解决方案。</span></span></p>
-<p><img alt="国网杭州供电公司“绿电TO”零碳工程师来涵彬为企业提供系统性降碳出海方案。（图片由受访者提供）" border="0" height="1280" src="https://images.infzm.com/cms/medias/image/26/12/10/423d60e2c4.jpg" width="1920" /></p>
-<p style="color: #999999; text-align: center;">国网杭州供电公司“绿电TO”零碳工程师来涵彬为企业提供系统性降碳出海方案。（图片由受访者提供）</p>
-<p style="text-align: justify;"><span><span>中国甚至出现了专为生物医药设计的智算中心。在中国西北，新疆塔城正在建设的生物医药智算中心是一个标志性项目，其2025年规划算力规模达每秒4000千万亿次浮点运算，绿电占比超过80%，目标明确指向“加速创新药物的研发进程”。能源体系通过支撑算力基础设施，间接参与塑造了创新药的研发效率竞争力。</span></span></p>
-<p style="text-align: justify;"><span><span>塔城智算产业托里集聚区，依托年平均气温6至7摄氏度的天然散热条件，老风口—玛依塔斯等两大风区年平均风速达每秒6.5至9.35米，太阳能理论蕴藏量1450至1720千瓦时/平方米·年，“千万千瓦级”绿电供给让园区形成“绿电+智算”的核心发展模式，既契合“双碳”目标，又降低了算力运行成本。</span></span></p>
-<p style="text-align: justify;"><span><span>2026年以来，<span style="text-align: justify;">AI、<span style="text-align: justify;">机器人、</span>创新药等的</span>出口持续走高，它们已经开始褪去货物贸易属性，更多体现为技术、能力与系统解决方案的输出。中国也构建起了全球最大、发展最快的可再生能源体系，“全产业链的规模效应+系统集成的先发优势+持续迭代的技术创新”，三者循环增强。</span></span></p>
-<p style="text-align: justify;"><span><span>回看中国从“农业大国”走向“世界工厂”、中国“出海三样”的变化，是中国社会经济跃迁的缩影，也是能源体系蜕变的轨迹。那张从石油换外汇、到低成本电力、再到绿电养算力的能源底座，一直在换形态，却始终没有缺席。</span></span></p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱</title>
-        <link>https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&amp;at_campaign=rss</link>
-        <guid isPermaLink="false">8634c4e8765d5c405aea12b952eb5f8886e04e5ee8768192cb76dccaebf9fd4d</guid>
-        <pubDate>Thu, 10 Dec 2026 01:50:58 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：BBC调查揭露中国毕业生招聘骗局涉案上亿元，以23万元买“铁饭碗”为切口，呈现系统性就业欺诈链条，事实密度高，具社会与商业参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 零元面馆争议：慈善、市场与公共治理的边界</title>
-        <link>https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd</link>
-        <guid isPermaLink="false">047faa12494f105a3a7064718f9eac904114edcf5a9778853d331109aa87a75d</guid>
-        <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以零元面馆个案切入慈善与市场边界、公共治理介入的深层张力，提出慈善服务对象界定这一制度性问题，具公共政策讨论价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            周健：当一项公益活动可能影响周边商户的商业利益时，公共部门应当如何介入？慈善服务的对象又应当由谁来界定？
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 机关与企业养老金差距为何扩大？</title>
-        <link>https://www.ftchinese.com/story/1f370a87-551c-4f89-9aee-f7912f85e559</link>
-        <guid isPermaLink="false">6e9b696efefed219e8453713b92f18905de0eb977cdb1250a045a9cdec15a29e</guid>
-        <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：聚焦养老金双轨制差距扩大的制度性成因，指出财政负担与阶层分割，具政策分析深度与长期参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            常红晓：目前公职人员的养老金标准远高于企业职工，更远高于包括农民在内的缺乏稳定就业的城乡居民。这不仅造成了巨大的财政负担，而且加剧了社保体系的阶层分割。
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 中企出海美国2026：进入冰封，扎根分化</title>
-        <link>https://www.ftchinese.com/story/f82a9b83-f3f5-4128-9fc4-fe37f919c623</link>
-        <guid isPermaLink="false">b13434f704550a44eacf1e59ec26ea968b53945eae13e1870870574c7bd235e7</guid>
-        <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：聚焦中企在美非控股运营的本地化极限，提出2027年核心命题，超越流量波动表象，触及地缘政治下企业控制权与合规深水区，具长期战略参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            2027年真正待解的问题不是流量能否反弹，而是一家不被允许控股的企业，在美国可以本地化到什么程度
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」</title>
-        <link>https://www.ifanr.com/1699718?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-        <guid isPermaLink="false">36e3fc613048748c16db21830185d22afce20ef1b0aa41b9f2bcef3419ec2ade</guid>
-        <pubDate>Wed, 09 Dec 2026 02:05:18 +0000</pubDate>
-        <author>山宗</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：基于实测而非通稿，拆解Nano Banana 3的图层分割、对象级编辑与透明背景等原生能力，指出其质感不及ChatGPT但把AI生图推向可编辑工作流，具备技术演进参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><img alt="" class="alignnone size-full wp-image-1699749" height="1148" src="https://s3.ifanr.com/wp-content/uploads/2026/12/12345-scaled.jpg" width="2560" /></p>
-<p>尽管现在的 ChatGPT 时不时降智，但对于不少仍然保留订阅的用户来说，ChatGPT Images 2.6 依旧是一个很难割舍的理由。</p>
-<p>而现在，它迎来了一位重量级挑战者。</p>
-<p>就在刚刚，谷歌正式发布了新一代图像生成模型 Nano Banana 3，同时对 Gemini 的图像创作体验进行了全面改版。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770892308-1.jpg" /></p>
-<p>根据 Google DeepMind 公布的模型卡，新模型基于 Gemini 3.6 Flash 改造，部分扩展能力则由 Gemini 4 Hydrogen 等模型提供支持。</p>
-<p>根据谷歌开发者文档，新模型的 API ID 为 `gemini-nano-banana-3`，支持可配置的视觉思考、Google 搜索，能够原生生成 1K、2K 图片，并支持 4K 和 8K 的超分辨率放大。</p>
-<p>Nano Banana 3 带来了五大核心升级。</p>
-<ul>
-<li>基础生图能力升级，提升文字排版、色彩准确性、角色一致性以及对真实世界的理解。</li>
-</ul>
-<ul>
-<li>精准对象级编辑，自动识别图片中的独立对象，支持单独选中、修改、替换、缩放和删除。</li>
-</ul>
-<ul>
-<li>原生透明背景与图层支持，直接生成透明背景 PNG 图片，支持硬蒙版、3 至 6 层图像分割，以及可编辑的分层 SVG 文件。</li>
-</ul>
-<ul>
-<li>自定义风格，通过参考图片、配色和字体建立专属视觉风格，使用 @ 标签直接调用，还可以分享给其他用户。</li>
-</ul>
-<ul>
-<li>全新灵感画廊与批量生图，内置大量视觉风格和创意模板，普通用户单次最多生成 4 张图片，Google AI Pro 和 Ultra 用户最多生成 10 张。</li>
-</ul>
-<p>就个人体感而言，Nano Banana 3 的综合生图效果仍然逊于 ChatGPT Images 2.6，但在图像编辑的交互方式和工作流上，谷歌交出了一份颇有新意的答卷。</p>
-<p>有些功能，甚至让人产生了一种在 Gemini 里面使用 Photoshop 的错觉。</p>
-<h3>Nano Banana 3 的生图能力，进化到了什么程度</h3>
-<p>为了看看新模型的实际成色，我们准备了一系列涵盖商业摄影、游戏概念设计、传统艺术和复杂中文排版的测试案例。</p>
-<p>首先是一口正在剧烈沸腾的重庆九宫格老火锅，重点考验模型对牛油光泽、毛肚颗粒、肥牛纹理和半透明水汽的表现能力。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770895314-2.jpg" /></p>
-<p>暴风雪中潜行的雪豹，则考验模型对动物毛发、冰霜颗粒和自然环境的还原能力。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770902208-3.jpg" /></p>
-<p>在人像摄影方面，我们要求模型保留真实的皮肤毛孔、雀斑和眼角细纹，摆脱 AI 人像常见的过度磨皮和塑料感。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770904501-4.jpg" /></p>
-<p>接下来，我们进一步提高难度，将测试场景换成了游戏截图。</p>
-<p>一座高达百米的地下机甲整备库，考验的是模型对巨物感、复杂机械结构和工业材质的表现。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770910811-5.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770914080-6.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容，Nano Banana 3（第一张），ChatGPT Images 2.6（第二张）</p>
-<p>东方暗黑动作游戏和科幻废土开放世界的模拟实机截图，则是对角色造型、环境光影、动作张力、中文渲染和游戏 UI 布局的综合考验。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770917968-7.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770921381-8.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容</p>
-<p>我们还测试了盛唐时期的敦煌壁画，要求模型模拟天然矿物颜料、沥粉贴金工艺，以及历经千年风化后的龟裂和剥落质感。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770924441-9.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770928352-10.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容，Nano Banana 3（第一张），ChatGPT Images 2.6（第二张）</p>
-<p>几组案例对比下来，ChatGPT Images 2.6 在画面质感、构图审美、光影表现和细节完成度上的综合表现更胜一筹。</p>
-<p>单论生图，Nano Banana 3 还没摆脱浓浓的「AI 味」，画面容易显脏，部分材质带着明显的塑料感，构图和镜头语言也不如 ChatGPT Images 2.6 成熟。</p>
-<p>此外，这款模型似乎太执着于表现细节，纹理、色彩、光影都想尽可能丰富，但堆叠在一起，反倒容易让画面失去应有的层次感。</p>
-<p>文字渲染方面，我们分别测试了香港老街的繁体中文霓虹灯牌、《荷塘月色》仿教材内页，以及包含中文对话气泡的四格黑白漫画。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770930707-11.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770937673-12.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770944433-13.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容</p>
-<p>从文字与材质的融合，到密集的长文本排版，再到漫画中的连贯叙事，考验的都是模型对视觉信息的组织能力。</p>
-<p>不过，谷歌这次还引入了可通过提示词控制的密集视觉感知能力，让模型能够识别图片中的对象及其空间关系，为后续的精准编辑提供基础。</p>
-<p>因此，真正让我感受到 Nano Banana 3 独特之处的，还得从生成图片之后说起。</p>
-<h3>指哪改那，Nano Banana 3 学会了 Photoshop 的看家本领</h3>
-<p>过去使用 AI 生图工具，最让人头疼的就是好不容易生成了一张满意的图片，明明只想换件衣服，结果人物的脸、背景和光影也跟着变了。</p>
-<p>伴随 Nano Banana 3 上线，谷歌重新设计了 Gemini 的图片编辑界面，模型可以识别画布中的独立对象，用户能够直接选中某个元素进行修改、替换、缩放或者删除。</p>
-<p>我们生成了一张北欧风格客厅的图片，随后选中墙上的抽象画，要求将其替换成梵高《星月夜》风格的油画，再单独移除右侧的黄铜落地灯。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770949819-14.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770952540-15.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770954368-16.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容</p>
-<p>类似 Photoshop 的选区操作，让用户能够明确指定修改范围，保留已经满意的画面内容。Nano Banana 3 还支持通过十六进制色值指定对象颜色，通过输入字体名称修改文字样式。</p>
-<p>更有意思的是，X 用户 @alexmichael 展示了移动落地灯的案例，拖动图片中的灯具，房间墙面和地板上的光照也会随之改变。换句话说，Nano Banana 3 在编辑物体的同时，还能处理物体与周围环境之间的光影关系。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770956366-17.gif" /></p>
-<p>更让我印象深刻的，是它对图片拍摄视角的修改。</p>
-<p>我们此前生成了一张中国老小区里下象棋的照片，画面中有正在对弈的两个人、一只突然捣乱的狸花猫，以及旁边看热闹的小朋友。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770962347-18.jpg" /></p>
-<p>随后，我将图片重新上传至 Gemini，调用系统内置的 @birdseyeview 俯拍视角风格，Nano Banana 3 就直接生成了一张从上方俯视整个场景的照片。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770964604-19.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770968651-20.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容，虽然成功修改为俯视图，但我们可以发现部分文字是乱码的，以及帅也「将错就错」，直接「离家出走」了。</p>
-<p>对于摄影师而言，改变拍摄机位意味着重新拍摄，而 Nano Banana 3 需要理解原图中人物与物体的空间关系，重新构建原本没有展示出来的视觉信息，整个操作只需要调用一个风格标签。</p>
-<p>谷歌还引入了两项对于设计工作尤为重要的能力，原生透明背景和图层。</p>
-<p>Nano Banana 3 可以直接生成带有 Alpha 通道的透明背景 PNG 图片，省去贴纸、图标等设计素材的后期抠图环节。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770971025-21.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770974146-22.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容</p>
-<p>尤其是磨砂玻璃、半透明水珠和发光边缘等复杂素材，原生透明背景能够减少二次处理对细节的破坏。</p>
-<p>图层功能则支持将平面图片分解为 3 至 6 个图层，让用户单独移动和修改其中的元素，同时支持硬蒙版和对象分割。通过 API 或 Google Flow 使用新模型，还可以生成 SVG 矢量图片，直接修改文件中的文字及其他可编辑元素。</p>
-<p>比如，Ben Cobley 展示了一张雨夜街头的霓虹招牌图片，招牌上的文字、发光效果以及地面积水中的倒影，都可以作为可编辑元素保存在分层 SVG 文件中。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770976779-23.gif" /></p>
-<p>另一个案例是一罐布满冷凝水珠的汽水，用户可以直接修改贴合罐体曲面的文字，并更新相关的阴影和反射，整个过程无需再次调用模型。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770980382-24.jpg" /></p>
-<p>这种可编辑文件的价值在商业设计中尤其明显，比如客户临时要求更换产品名称，设计师可以直接修改文字，同时保留原有的材质、光影和构图，省去了重新生成图片的时间和成本。</p>
-<p>从对象识别、局部修改到图层和矢量文件，谷歌正在将传统设计软件的核心操作融入 AI 图像创作。</p>
-<h3>把审美存进 AI，以后做图只需一个 @</h3>
-<p>对于经常使用 AI 制作公众号封面、社交媒体海报和商业宣传素材的人来说，Nano Banana 3 还有一个实用功能，自定义风格。</p>
-<p>过去想让 AI 持续输出固定的视觉风格，需要反复上传参考图，或者重复描述配色、字体和材质。</p>
-<p>现在，Gemini 支持通过参考图片、颜色和字体建立专属视觉风格，后续使用 @ 风格名称 就能直接调用。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770982268-25.jpg" /></p>
-<p>我们为此设计了一个虚构品牌「星辰咖啡」，以克莱因蓝、燕麦白和焦糖橙作为品牌配色，搭配瑞士极简几何图形与粗颗粒孔版印刷肌理，分别制作活动邀请函和商业 PPT 封面。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770986760-26.jpg" /></p>
-<p>对于自媒体、小型商家和品牌设计团队而言，相当于可以在 Gemini 里建立一套反复调用、跨载体复用的品牌视觉系统。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770989528-27.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770996861-28.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796770999004-29.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容</p>
-<p>价格方面，Nano Banana 3 的 API 定价维持不变，每百万输入 Token 为 1.5 美元，每百万图像输出 Token 为 30 美元。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796771001392-30.jpg" /></p>
-<p>目前，新模型已经开始面向年满 18 岁的 Gemini 用户推出，使用额度取决于订阅等级，并将覆盖 Google Search、Google AI Studio、Antigravity、Google Flow 以及谷歌的办公产品。</p>
-<p>所有通过 Gemini 生成或编辑的图片，依旧会携带不可见的 SynthID 水印和 C2PA 内容凭证。</p>
-<p>体验完 Nano Banana 3，我反倒觉得，过去几年我们高估了 AI 一次生成完美图片的重要性，却低估了可编辑性的价值。</p>
-<p>Photoshop 之所以成为设计行业的生产力工具，正是因为它赋予了创作者对图像细节的控制权。</p>
-<p>而从对象级编辑、图层到自定义风格，Nano Banana 3 正在通过自然语言降低这种专业创作的门槛，堪称「AI 版 Photoshop」。</p>
-<p>当生成一张漂亮的图片不再稀奇，能够按照自己的意愿反复修改它，才是 AI 生图真正迈向专业创作的关键。</p>
-<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」</title>
-        <link>https://www.ifanr.com/1699637?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-        <guid isPermaLink="false">07005140fa998a94df6bbc652edb8a5a3cfc44330e53f389bd064b98924e307d</guid>
-        <pubDate>Wed, 09 Dec 2026 07:00:38 +0000</pubDate>
-        <author>郑廷旭</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：OpenAI、英伟达等联合发起上下文互通倡议，直击AI Agent数据锁定与迁移痛点，类比携号转网，具备产业标准演进参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><img alt="" class="alignnone size-full wp-image-1699655" height="992" src="https://s3.ifanr.com/wp-content/uploads/2026/12/GPT.jpg" width="1586" /></p>
-<p>以后，换一个 AI，或许不用再把过去教会它的东西重新教一遍了。</p>
-<p>12 月 7 日，OpenAI、Notion、微软和英伟达联合发起了一项名为「Interoperable Context（上下文互通）」的倡议，希望推动不同 AI Agent 之间的知识库、Skills、插件、指令和工作产物互通。</p>
-<p>简单来说，就是让你在一个 AI 里积累的东西，有机会被另一个 AI 直接使用。过去在 ChatGPT 里整理的资料、反复打磨的工作流程，甚至教给 AI 的专业技能，都有机会跟着你一起换到下一个平台。</p>
-<div><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723067317-1-scaled.jpg" /></div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">上下滑动查看更多内容</p>
-<h2>用 AI 越久，攒下的东西就越多</h2>
-<p>今天，许多人离不开 iPhone，未必是因为它有多好用、硬件有多出色，而是 iCloud 里已经存了太多照片、文件和备份。</p>
-<p>就拿我自己来说，光是这些年在 iCloud 攒下来的海量数据，就足以让迁移到任何一个新平台成为一项大工程。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723073032-2.jpg" /></p>
-<p>AI 也正在出现类似的情况。</p>
-<p>还记得 2022 年底 ChatGPT 刚刚横空出世那会，AI 还主要停留在聊天、写文案、回答简单问题的阶段。</p>
-<p>那时候的模型记性也有限，聊着聊着就容易「读了下句，忘了上句」，更别说独立完成一项复杂工作了。</p>
-<p>短短几年过去，AI 已经能够处理长篇文档、分析复杂资料、编写代码，甚至调用工具、拆解任务并自主执行。Agent 让 AI 开始具备持续完成复杂任务的能力，Skills 则进一步把专业知识和工作流程封装起来，供不同 Agent 反复调用。</p>
-<div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 10px; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723076588-3.jpg" /></div>
-<div style="display: inline-block; width: 85%; vertical-align: top; margin-right: 0; white-space: normal;"><img alt="" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723079746-4.jpg" /></div>
-</div>
-<p style="margin: 0 0 22px; text-align: center; color: #a7a7a7; font-size: 12px; line-height: 1.6;">向左滑动查看更多内容</p>
-<p>AI 能做的事情多了，用户愿意交给它的东西自然也越来越多。工作资料、项目进度、生活琐事，甚至还没成形的想法和天马行空的脑洞，都可以成为一次对话的起点。与此同时，AI 产出的内容也从简单的文字，扩展到了文档、代码、研究报告和完整的工作成果。</p>
-<p>这些长期积累下来的信息，就是上下文（Context）。</p>
-<p>它既包括个人习惯和偏好、知识库和工作资料，也包括 AI 在长期交互中逐渐形成的记忆，以及用户教给它的专业技能。</p>
-<p>2025 年 9 月，时任 OpenAI 研究员、长期研究 Agent 的姚顺雨在接受张小珺访谈时，也谈到了记忆对于 AI 产品竞争的意义。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723084481-5.jpg" /></p>
-<blockquote><p>如果没有 Memory，大家拼谁的模型更强。但有了 Memory，拼的不仅是谁的模型更强，而是用户用哪个更多、哪个粘性更强。</p></blockquote>
-<p>在他的判断中，用户长期积累的记忆和上下文，可能成为 AI 产品形成竞争壁垒的重要因素。一个 AI 越了解用户的习惯、工作环境和过往经历，就越容易提供符合预期的服务，用户也越愿意继续使用它。</p>
-<p>而模型能力的竞争，最近几年也相当精彩。</p>
-<p>前段时间，网上还经常有人调侃 Gemini，觉得 Google 这次恐怕真的起不来了。反倒是 Claude 和 GPT 轮番抢走风头，时不时就有用户宣布自己换了主力模型。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723086549-6.jpg" /></p>
-<p>没想到，最近 Gemini 4 Neon 发布后，风向又变了。</p>
-<p>这款模型很快在开发者社区里收获了不少好评，甚至有人开始拿它和 Claude 的旗舰模型 Opus 比较，还有用户表示准备从 Claude 转向 Gemini。此前一度被调侃「起不来了」的 Google，重新回到了模型竞争的牌桌上。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723089163-7.jpg" /></p>
-<p>对用户来说，模型选择越来越多，换一个主力模型也可能只是一次新版本发布之后的决定。</p>
-<p>但模型可以随时换，过去积累的上下文却没那么容易带走。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723091855-8.jpg" /></p>
-<p>假设两款 AI 的综合能力已经相当接近，其中一款却已经熟悉你的工作习惯，知道你正在推进哪些项目，了解你喜欢什么样的表达方式，甚至记得过去讨论过的方案和踩过的坑。即使另一款 AI 在某些测试中表现更好，也需要重新花时间了解你。</p>
-<p>长期使用下来，前者自然更容易成为首选。</p>
-<p>这也让用户上下文形成了一种新的马太效应——</p>
-<p>积累的信息越多，AI 就越有机会提供个性化的服务；体验越好，用户又越愿意把更多工作和生活交给它。更多的使用带来更多积累，更多积累又进一步提高用户黏性。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723094656-9.jpg" /></p>
-<p>对 AI 厂商来说，这些长期积累的上下文，可能逐渐成为模型能力之外的另一道竞争壁垒。谁能更好地理解用户、利用用户积累的信息，谁就有机会获得更高的使用频率和更稳定的订阅收入。</p>
-<p>而对用户来说，问题也随之而来：当一个 AI 越来越懂自己，换掉它的成本也可能越来越高。</p>
-<p>Claude 就已经注意到了用户在这方面的需求，并提供了一套专门的记忆导入功能，可以帮你把 ChatGPT 记得的一切，一步步「搬家」到 Claude。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723096447-10.jpg" /></p>
-<div class="editor-image-source">
-<p>图｜Claude 的记忆导入界面 / Anthropic</p>
-</div>
-<p>具体来说，Claude 会先给你一段专门准备的提示词。把它复制到 ChatGPT，ChatGPT 就会开始整理它所知道的关于你的一切：平时喜欢什么样的回答、正在做哪些项目、习惯使用什么工具，以及你曾经反复强调过哪些要求。</p>
-<p>等 ChatGPT 整理好，再把这份清单复制回 Claude。Claude 会从中提取关键信息，逐条保存到自己的记忆里。</p>
-<p>整个过程有点像同事离职前，专门整理了一份工作交接文档，把自己知道的项目情况、工作习惯和各种注意事项都交代清楚。</p>
-<p>今年 3 月，Google 也为 Gemini 推出了类似的搬家功能，支持将其他 AI 平台的聊天记录打包成 ZIP 文件导入。过去在 ChatGPT 里聊过的话题、积累的讨论，也可以带到 Gemini 里接着聊。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723100333-11.jpg" /></p>
-<div class="editor-image-source">
-<p>图｜Gemini 的聊天记录导入界面 / Google</p>
-</div>
-<p>从 Claude 的记忆导入，到 Gemini 的聊天记录迁移，各家厂商已经开始尝试降低用户更换 AI 的成本。</p>
-<p>而这次 OpenAI、Notion、微软和英伟达联合发起的倡议，则希望把这种迁移从单个产品提供的功能，进一步推进到不同 AI 之间的共同互通。</p>
-<h2>让你教会 AI 的东西，能够跟着你走</h2>
-<p>这次四家公司联合发起的倡议，具体想打通哪些东西？</p>
-<p>按照联合公开信的设想，不同 AI Agent 可以共享知识库，复用相同的 Skills、插件和指令，也可以继续使用其他 Agent 生成的文档和工作成果。用户不必把所有资料都分别维护在不同的 AI 产品里，也能让不同工具使用同一套工作资料和规范。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723102249-12.jpg" /></p>
-<p>要让不同产品真正做到这一点，还需要一些共同的技术规范。公开信提到了 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 等已有标准，希望推动它们在更多产品中得到支持，并为尚未覆盖的领域制定新的规范。</p>
-<p>其中，MCP 可以让 AI 访问外部数据和工具，Skills 则让不同 Agent 能够复用同一套专业知识和工作流程。这些技术此前已经在逐步发展，这次四家公司希望把它们进一步串联起来，让不同产品之间的协作变得更加顺畅。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723105363-13.jpg" /></p>
-<div class="editor-image-source">
-<p>图｜联合公开信列举的 MCP、AGENTS.md、Agent Skills 和 Agent Plugins / Interoperable Context</p>
-</div>
-<p>Notion 已经在自己的产品中尝试了这种思路。</p>
-<p>今年 10 月，Notion 发布 3.8 版本，直接把更新主题定为「Context for your agents」。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723106711-14.gif" /></p>
-<div class="editor-image-source">
-<p>图｜Notion</p>
-</div>
-<p>通过 MCP，用户可以让 ChatGPT、Claude 等兼容的 Agent 读取 Notion 工作空间里的资料，也可以让它们直接更新文档和任务看板。Notion 还推出了 Skills API，允许用户把同一套 Skills 提供给不同 Agent 使用。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723109596-15.jpg" /></p>
-<div class="editor-image-source">
-<p>图｜不同 Agent 通过 MCP 访问同一工作空间 / Notion</p>
-</div>
-<p>这样一来，用户长期积累的资料和工作流程可以留在 Notion，至于具体让哪个 AI 来处理任务，则可以根据需要更换。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723112257-16.jpg" /></p>
-<div class="editor-image-source">
-<p>图｜Notion Skills API 的产品示意 / Notion</p>
-</div>
-<p>对 Notion 来说，这也是一个机遇。模型和 Agent 更新换代很快，但用户长期积累的文档、知识库和工作流程具有更长的生命周期。即使用户换了 AI，原本积累在 Notion 里的东西仍然可以继续使用。</p>
-<p>今年 7 月，CleanMyMac 的开发商 MacPaw 也提出了一项名为 Portable Memory 的开放格式，希望把 AI 记忆保存成用户能够读取、检查和迁移的数据包。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796723115362-17.gif" /></p>
-<div class="editor-image-source">
-<p>图｜Portable Memory 的验证与导入演示 / MacPaw</p>
-</div>
-<p>MacPaw 将这项研究称为「Memory Belongs to the User」，即<strong>记忆应该属于用户</strong>。它还提供了开源参考实现，让不同应用有机会使用同一套记忆数据。</p>
-<p>尽管行业已经开始探索不同 AI 之间的上下文互通，但在真正实现 AI 之间的「携号转网」之前，还有不少问题亟待解决。</p>
-<p>在联合公开信中，我们可以看到，知识库、插件、Skills、指令和工作产物都被列入了互通范围。但 AI 具体记住了用户什么，又是如何理解和保存这些信息的，目前仍然是一个难以触及的黑箱。</p>
-<p>过去几年，大模型的能力几乎每隔几个月就会迎来一次显著变化。今天最适合你的 AI，未必还是一年之后最适合你的 AI。</p>
-<p>我们当然希望 AI 能够越来越了解自己，也希望当一个更好用的 AI 出现时，自己可以带着过去几年的积累，毫无负担地换过去。</p>
-<p><strong>选择哪一个 AI 的自由，也应该包括随时离开的自由。</strong></p>
-<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.7分] 人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家</title>
-        <link>https://www.ifanr.com/1699870?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-        <guid isPermaLink="false">c7589f6b1bb5b7a5498098e8165d784b2ce3dd581acf60b5b43426637378754d</guid>
-        <pubDate>Wed, 09 Dec 2026 05:53:55 +0000</pubDate>
-        <author>张子豪</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.7 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：基于OpenRouter 3130万亿Token真实调用数据，揭示Agent消耗79% Token、开放权重模型占八成用量但闭源拿走75%收入的结构性反差，并拆解价格下降84%的成因，信息密度高、长期参考价值强。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><img alt="" class="alignnone size-full wp-image-1699888" height="822" src="https://s3.ifanr.com/wp-content/uploads/2026/12/aihunluan.jpg" width="1914" /></p>
-<p>AI 最大的用户，已经变成了 AI 自己。</p>
-<p>2025 年底，在 AI 模型聚合平台 OpenRouter 上，人类还贡献着超过八成的 Token 用量。到了今年 11 月，情况已经完全反转，AI Agent 消耗了全平台 79% 的 Token。</p>
-<p>与此同时，中国的开放权重模型拿下了近八成的 Token 用量，闭源模型却依然拿走了近四分之三的用户支出。</p>
-<p>AI 的平均使用价格在过去一年里下降了 84%，但大模型厂商推出更便宜的新模型，仅贡献了其中 3 个百分点的跌幅。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789928878-1.jpg" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜https://openrouter.ai/state-of-ai/2026</div>
-<p>在刚刚发布的《State of AI 2026》年度报告中，OpenRouter 披露了过去一年平台上 3130 万亿 Token、2090 亿次请求的真实调用数据。</p>
-<p>2025 年 12 月第一周，OpenRouter 处理了 5.4 万亿 Token。不到一年后，这个数字变成了 250 万亿。从今年 9 月底开始，OpenRouter 每一周处理的 Token 总量，都已经超过了 2025 年一整年。</p>
-<p>比起大模型厂商每隔几周就更新一次的跑分榜，作为一个多模型路由平台，OpenRouter 并不代表 AI 市场的全部，但透过这份庞大的数据统计报告，我们依然能看到人们实际上在用哪些 AI、怎么用 AI，以及愿意为什么样的 AI 花钱。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789932199-2.jpg" /></p>
-<h2>AI 开始疯狂使用 AI</h2>
-<p>我们使用 AI 的方式，已经从打开一个对话框，输入问题，等待模型给出回答，逐渐转变到了直接给 Claude Code、Codex 这样的 Agent 布置一个任务，然后去干别的事情。</p>
-<p>等我们回到电脑前，Agent 可能已经调用了上百次大模型。</p>
-<p>OpenRouter 通过工具调用频率、请求时间间隔、对话轮数等七项指标，对平台上的 API Key 进行了分类。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789934105-3.jpg" /></p>
-<ul>
-<li>10 月份，单次 Agent 请求平均携带 <strong>86200 个 Token</strong>，是人类请求（约 3500 Token）的 <strong>24 倍</strong>。</li>
-</ul>
-<ul>
-<li>人类平均每段对话只有 6 轮，请求间隔 47 秒，几乎不调用工具（1%）；而 Agent 平均每段对话长达 <strong>112 轮</strong>，请求间隔仅 <strong>8.5 秒</strong>，80% 的请求都在调用外部工具。</li>
-</ul>
-<ul>
-<li>Agent 在执行任务时，需要把之前的指令、代码文件和工具返回结果一遍遍塞回给模型重读。这导致 Agent 流量的输入与输出 Token 之比，从年初的 61:1 飙升到了 11 月的 <strong>94:1</strong>（人类全年稳定在 8:1 左右）。</li>
-</ul>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789936095-4.jpg" /></p>
-<p>去年年底，Agent 只贡献了 OpenRouter 不到两成的 Token。<strong>今年 2 月 6 日，AI Agent 消耗的 Token 数量，首次超过了人类用户。</strong></p>
-<p>到 11 月，Agent 已经贡献了全平台 <strong>79% 的 Token</strong> 和 <strong>54% 的花费</strong>，而这部分新增需求的最大受益者之一，正是中国的开源大模型。</p>
-<h2>国产开源模型赢了 Token，Claude 赢了美元</h2>
-<p>Agent 的爆发，也彻底改写了 OpenRouter 的模型使用排行榜。去年年底，开放权重模型的 Token 份额只有 31%。今年 11 月最后一个完整统计周，这个数字已经达到了 78%。<strong>其中，绝大部分来自中国的大模型厂商。</strong></p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789938216-5.jpg" /></p>
-<p>在 OpenRouter 用量排名前十的开放权重模型厂商中，有七家来自中国。这七家厂商贡献了过去一年 83% 的开放权重模型 Token，最近八周更是达到了 87%。</p>
-<p>DeepSeek 是最大的赢家之一。<strong>今年 3 月，DeepSeek 在开放权重模型中的 Token 份额一度跌至 17%，被 MiniMax 超越</strong>。随着 4 月底 DeepSeek V4 Flash 的发布，以及之后一系列 Flash 模型的迭代，<strong>到了 11 月，DeepSeek 已经拿下开放权重模型 65% 的 Token 用量</strong>。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789941224-6.jpg" /></p>
-<p>相比之下，曾经占据开放权重模型三分之一用量的 Meta Llama，现在的份额已经不足 0.1%。</p>
-<p>不过，如果把统计指标从 Token 用量换成用户的实际支出，就会看到另一番景象。<strong>闭源模型依然拿走了 OpenRouter 接近四分之三的用户支出</strong>。</p>
-<p>以软件开发这个场景为例，今年 10 月至 11 月，DeepSeek V4.1 Flash 1017 占据了软件实现任务 33% 的 Token 用量。<strong>而 Claude Opus 5.5 只用了 3.5% 的 Token，就拿走了这个场景 27% 的用户支出</strong>。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789943112-7.jpg" /></p>
-<p>原因也很简单。在 OpenRouter 上，DeepSeek V4.1 Flash 1017 每百万 Token 的实际综合价格约为 0.02 美元，Claude Opus 5.5 则是 0.59 美元，两者相差近 30 倍。</p>
-<p>对于一个需要反复调用大模型上百次的 Agent 来说，并非每一个步骤都值得使用最贵、最聪明的模型。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789945297-8.jpg" /></p>
-<p>当然，中国开源模型也开始抢走一部分高价值市场。今年 1 月，Anthropic 一度占据 OpenRouter 编程任务支出的 76%。到了 11 月，月之暗面、智谱和 DeepSeek 三家厂商合计已经拿到了 34%，与 Anthropic 的 39% 只差五个百分点。</p>
-<p>而一年前，这三家厂商加起来只有 4%。</p>
-<p>此外，开源模型的推理，即各种中转商、推理云也也不会纯拼低价策略。开源推理市场高度向头部爆款集中，<strong>DeepSeek V4.1 Flash 1017 背后有 50 家推理服务商</strong>，但价格差高达 <strong>17 倍（$0.0064 到 $0.107）</strong>。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789947192-9.jpg" /></p>
-<p>OpenRouter 分析为什么还有人愿意选择更贵的推理服务商，提到推理并非纯粹的大宗商品，首字延迟（TTFT）、吞吐速度、缓存命中率、工具调用稳定性以及并发容量共同决定了真实成本。</p>
-<p>以及越来越多用户考虑的零数据留存（ZDR），开启 ZDR 的账户贡献了全平台 <strong>22% 的总花费</strong>（去年仅 9%）。</p>
-<h2>AI 便宜了 84%，钱都省在了哪里</h2>
-<p><strong>今年 1 月，在 OpenRouter 上，每百万付费 Token 的平均价格是 0.88 美元。到了 11 月底，这个价格已经跌到了 0.14 美元，降幅达到 84%。</strong></p>
-<p>从简单的常识来看就是大模型厂商疯狂的打价格战，追求性价比。过去一年无论是 DeepSeek、GLM、MiniMax、HY，甚至是 Gemini 都推出价格更低、性能更强的新模型，打破各种斩杀线。</p>
-<p>但 OpenRouter 这份报告对价格变化进行沙普利分解（Shapley decomposition）后显示，这 84% 的降幅中，<strong>新模型降价仅贡献了 3 个百分点的跌幅</strong>。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789950598-10.jpg" /></p>
-<p>真正把价格打下来的，是<strong>模型的缓存命中率</strong>、流量向开源转移，以及输入密集型的 Agent 流量结构三项变化。</p>
-<p>一个正在帮我们修改代码的 Agent，每次调用大模型，都可能需要重新读取之前的任务要求、代码文件，以及已经执行过的操作记录。如果每一次都要让大模型从头处理这些重复的内容，长时间运行 Agent 的成本将会非常高。</p>
-<p>缓存的意义，是可以让模型复用此前处理过的部分上下文，避免大量重复计算。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789952875-11.jpg" /></p>
-<p>根据 OpenRouter 的数据，目前普通输入 Token 的平均价格，是缓存输入 Token 的近 8 倍，输出 Token 则是 28 倍。</p>
-<p>去年年底，Agent 输入 Token 中有 55% 来自缓存。到了今年 11 月，这个比例已经提升到了 91%。在 OpenRouter 统计的开源模型推理服务商中，<strong>DeepSeek 的 Agent 缓存比例甚至达到了 99%</strong>。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789953949-12.jpg" /></p>
-<p>OpenRouter 估算，如果过去一年 Agent 的缓存比例没有提升，平台用户将额外支付数亿美元的费用。</p>
-<p>除了缓存，<strong>越来越多的流量流向便宜的开放权重模型，以及 Agent 的输入 Token 占比越来越高</strong>，也是推动价格下降的主要原因。</p>
-<p>今年初，Agent 的每百万 Token 综合价格比人类用户还要高。现在，Agent 使用的每百万 Token 的价格已经降到了 0.12 美元，还不到人类用户使用的三分之一。</p>
-<h2>模型「保质期」缩水至 3 个月</h2>
-<p>大模型发布的速度是前所未有的快，模型被淘汰的速度也越来越快。</p>
-<p>今年 11 月，OpenRouter 上 84% 的 Token，都流向了发布不到三个月的模型。有些模型甚至还没来得及享受自己登顶排行榜的高光时刻，就被自家的下一代模型取代了。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789957078-13.jpg" /></p>
-<p>拿闭源四强 Anthropic、OpenAI、Google、xAI 来说，今年在这几家模型厂商提供的模型上，就有明显的市场份额变化。Anthropic 6 月一度占 68%，OpenAI 靠 GPT-6 Astra 在 9 月追到了 39% vs 40%。</p>
-<p>之后 Anthropic 靠 Claude Opus 5.5 又夺回 52%，Google 11 月靠 Gemini 4 Neon 在两周内从 19% 飙升至 34%。OpenRouter 在报告里总结说「你只配拥有你上一个伟大模型的江湖地位。」</p>
-<p>模型的保质期变短之外，聪明的模型，在 Openrouter 统计的数据里，也未必拥有最大的市场。</p>
-<p>在 Artificial Analysis 综合智能榜前十的模型中，<strong>只有 Claude Opus 5.5 和 Sonnet 5.5 在 11 月拿到了超过 1% 的 Token 份额</strong>。排名第 19 位的 DeepSeek V4.1 Flash 1017 得分只有榜首（Claude Fable 5.2）的一半，但凭着约 <strong>1/30 的价格</strong>，和初代 V4.1 Flash 一起拿掉了全平台超三分之一的流量。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789960283-14.jpg" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜大模型前十榜单</div>
-<p>除了模型的能力与市场的关系，还有特定场景下的模型使用变化。在互动角色扮演（Roleplay）赛道，发布超过一年的 <strong>Claude Sonnet 4.5</strong> 依然以 17% 的花费稳居第一，击败了自家所有更新、更聪明的后代模型。</p>
-<p>或许在这些非理性、重体验的场景里，才能真正体现用户对模型的忠诚度，我们会对特定模型的文风、语感甚至「性格」产生更强的粘性。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789963120-15.jpg" /></p>
-<p>与此同时，<strong>OpenRouter 上每月消费至少 1 万美元的账户，6 月平均使用 23 款模型，到了 10 月，这个数字已经增长到了 44 款</strong>。这些愿意为 AI 花最多钱的客户，也在不断地更换、组合不同厂商的大模型。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789965773-16.jpg" /></p>
-<p>过去两年，我们看到大模型厂商争相发布越来越多的 Benchmark，证明自己拥有世界上最聪明的 AI。</p>
-<p>但随着 AI 从对话框走向 Agent，开发者需要考虑的问题已经发生了变化。一个模型能不能稳定地调用工具，能不能长时间自主工作，有没有足够便宜的推理服务，以及反复调用上百次之后，完成这项任务到底需要花多少钱。</p>
-<p>这些问题的答案，很难从一张智能水平排行榜上找到。今年 1 月至 11 月，OpenRouter 的付费 Token 用量增长了 52 倍，实际支出却只增长了 8.4 倍。甚至从 10 月初开始，平台的每周支出一度停滞了六周，而 Token 用量仍在快速增长。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796789967624-17.jpg" /></p>
-<p>这当然只是 OpenRouter 一个平台的数据，不能直接代表整个 AI 市场。但对那些已经将 AI 大规模用在实际工作中的用户来说，模型的智能水平显然只是他们需要考虑的指标之一。</p>
-<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 前 iOS 灵魂设计师，正在为 AI 重新发明手机</title>
-        <link>https://www.ifanr.com/1700177?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-        <guid isPermaLink="false">5632135669c25e06f5a534d0bba6d3f6328bab9296a01e952d185213b379149c</guid>
-        <pubDate>Thu, 10 Dec 2026 08:32:57 +0000</pubDate>
-        <author>方俊鸣</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以HTC First失败为引，串联扎克伯格13年硬件探索，聚焦前iOS设计师为AI重定义手机交互，提供历史纵深与产业战略视角，信息密度较高。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><img alt="" class="alignnone size-full wp-image-1700198" height="819" src="https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1796891513455-1.jpg" width="1456" /></p>
-<p>如果你是一位有些年头的智能手机玩家，应该还记得，HTC 如日中天的那些年，曾经推出过不少稀奇古怪的手机。</p>
-<p>其中比较有意思的一台，是 2013 年与 Facebook 联手打造的 HTC First。</p>
-<p>这台手机搭载了一款名为 Facebook Home 的启动器（Launcher）。每次点亮屏幕，映入眼帘的都是朋友的照片、动态和消息。</p>
-<p>放在今天看，这个启动器其实是「以人为中心」（user-centered）交互界面的古早案例，背后的理念在当时也相当超前：</p>
-<p><strong>让手机围绕「人」运转，而非围绕「应用」</strong>。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891038317-1.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜WIRED，HTC First 的 Cover Feed</div>
-<p>结果，HTC First 上市不到一个月，两年合约价就从 99.99 美元跳水到了 0.99 美元。</p>
-<p>或许是一颗执念的种子，在此后的十三年里， 扎克伯格一直在硬件赛道上寻找属于自己的入口——从收购 Oculus、推出 Portal 智能屏，到与雷朋合作做出爆款智能眼镜，再到今年只有钥匙扣大小的 AI 硬件 Muse Charm。</p>
-<p>兜兜转转，现在，他又把目光投回了手机。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891061055-2.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Facebook，初代 Oculus Rift</div>
-<p>12 月 3 日，彭博社记者 Mark Gurman 在《Power On》播客中，同时采访了 Meta 首席技术官 Andrew Bosworth 与首席设计官 Alan Dye。Bosworth 在节目中确认，Meta 已经重新审视此前搁置的智能手表项目，也愿意考虑推出一款类似手机的大屏触控设备。</p>
-<p>这一次，站在新硬件版图背后操盘的人，是 Alan Dye——那个曾在过去十多年里塑造了苹果 iOS 灵魂的设计师。</p>
-<p>整整一年前，这位在苹果效力近二十年的老将宣布转投 Meta。一年后的今天，在离开苹果后的首次播客专访中，他开始描绘一种全新的计算范式。</p>
-<p>如果这场围绕 Agent 与新硬件的探索能够跑通，他过去在苹果参与建立的智能手机交互秩序，或许也将就此被颠覆。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891065942-3.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜iClarified，Alan Dye</div>
-<h3>软件吞噬世界，AI 吞噬软件</h3>
-<p>如果要为过去二十年的移动计算时代寻找几位代表性人物，Alan Dye 是其中最容易被外界忽略的一个。</p>
-<p>2006 年，Dye 加入苹果，最初负责品牌、包装与视觉设计。</p>
-<p>2012 年，他转入人机界面设计部门，在 Jony Ive 麾下参与了 iOS 7 的彻底重构。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891072007-4.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜MacRumors，iOS 7 的控制中心、通知中心与多任务界面</div>
-<p>2015 年，他正式执掌苹果的人机界面设计团队，此后主导了从 Apple Watch 到 Vision Pro 的交互体系，以及去年 Liquid Glass 的设计变革。</p>
-<p>从拟物化到扁平化，再到液态玻璃，Alan Dye 几乎亲历并主导了智能手机时代最重要的几次视觉转向。</p>
-<p>理解这些转向，需要回到硅谷一个著名的判断。2011 年，风险投资人 Marc Andreessen 在《华尔街日报》写下了一句影响深远的话：「软件正在吞噬世界。」</p>
-<p>早期 iOS 的拟物化设计，恰好是这一论断最具象的表达。</p>
-<p>皮质封面的通讯录、黄色横线纸的备忘录、铺着绿色绒布的 Game Center、带着翻页动画的电子书——那些原本属于物理世界的物件，被逐一装进了玻璃屏幕里。</p>
-<p>拟物化，是软件吞噬物理世界时，为人类保留的一层认知过渡。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891089667-5.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Pocket Gamer，iOS 6（左）与 iOS 7（右）的 Game Center</div>
-<p>到了 2013 年的 iOS 7，人们已经习惯了在玻璃上滑动与点按。软件不再需要借用现实世界的材质来解释自己，于是苹果抹去了皮革、木纹和厚重的阴影，为数字世界建立起一套独立的扁平语言。</p>
-<p>去年的 Liquid Glass 则更进一步。苹果试图利用算力创造一种具有动态光学特性的数字材质，将这套界面语言延展到折叠屏、AR 乃至尚未面世的新硬件上。</p>
-<p>从借用物理世界的语言，到创造属于数字世界的语言，软件最终建立起了属于自己的独立王国。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891095954-6.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Apple Newsroom，不同设备上的 Liquid Glass</div>
-<p>但与此同时，另一种「吞噬」正在发生。</p>
-<p>2017 年，OpenAI 创始团队成员 Andrej Karpathy 在《Software 2.0》一文中，对 Andreessen 的论断进行了冷酷的续写：「软件正在吞噬世界，而 AI 正在吞噬软件。」</p>
-<p>当年 Karpathy 讨论的还是神经网络如何替代手写代码；而随着如今 Agent 和 Vibe Coding 的普及，这种吞噬已经真真切切地发生在应用软件层面。</p>
-<p>过去，分析数据要打开 Excel，做图表要找专门的制图工具，完成一项复杂工作往往要在十几个 App 之间来回切换。</p>
-<p>现在，以 Manus 为代表的 AI Agent，只需要一个模糊的目标，就能自行拆解任务、检索信息、调用工具，最后直接交出一份报告，甚至临时生成一个的微型软件。</p>
-<p>很多时候，用户甚至不需要知道 AI 在后台打开了什么应用。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891110578-7.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Manus，Wide Research 并行执行多项调研任务</div>
-<p>过去，每一种需求都对应一个软件品类，由此撑起了庞大的应用商店生态。 AI 时代，一部分软件可以在需求产生时被即时创造，在任务结束后被随手丢弃。</p>
-<p><strong>软件依然存在，但它正在从「人直接操作的对象」，</strong><strong>退化为「AI 后台调用的工具」。</strong></p>
-<p>这对传统交互设计提出了一个近乎残酷的问题：如果人不再需要亲自操作软件，那些被反复打磨的 App 图标和界面，还有多少存在的意义？</p>
-<p>过去十多年，Alan Dye 的工作是让人们更自然地使用软件。而现在，他面对的考题变成了：当人们不再需要一个个点开 App 时，我们该如何设计一台计算机？</p>
-<p>这或许是理解他为何决绝地离开苹果的一个重要切面。</p>
-<h3>把界面变成「意图」</h3>
-<p>去年秋天，扎克伯格给 Alan Dye 打了一通突如其来的电话，邀请他共进晚餐。</p>
-<p>参加这场晚餐的还有 Meta 首席技术官 Andrew Bosworth。三个人聊了很久，从下一代计算平台，聊到 Meta 正在筹建的超级智能实验室，也聊到了「设计」在一家 AI 公司里究竟应该扮演什么角色。</p>
-<p>按照 Dye 后来在接受《Fast Company》采访时的回忆，扎克伯格当时坦率地承认，Meta 缺少鲜明的设计观点，也没有形成自己的设计文化。</p>
-<p>对一位在苹果工作了近二十年的设计师来说，这种空白反而有着难以抗拒的吸引力。今年 4 月，Dye 将离开苹果称为职业生涯中「最艰难的决定」，但他更想在计算范式重塑的节点上，亲手参与下一场变革。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891155766-8.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜CULTURED，Alan Dye</div>
-<p>在播客中，他进一步解释了 Meta 对他的吸引力：在这里，他能够同时领导硬件与软件设计。尤其是在 Agentic Software 和 Agentic Design（代理式设计）的时代，这是他等待已久的机会。</p>
-<p>过去在苹果，他的职责始终被框定在软件交互的边界之内，很难真正越界去主导硬件形态或底层 AI 的走向。</p>
-<p>加入后，Dye 与同样来自苹果的设计高管 Billy Sorrentino 组建了 Future Design Studio。这支目前只有 11 人的小团队，横跨 Meta 的硬件部门、软件设计团队与超级智能实验室，专门负责从零定义新形态的产品。</p>
-<p>这一次，AI 本身成为了设计师手中的核心材料。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891163044-9.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Meta，Muse Charm 的侧面、正面与背面</div>
-<p>在传统软件的分工里，工程师实现功能，设计师让功能更易用；至于用户如何组合这些功能、最终拿到什么结果，并不在开发者的职责范围内。说到底，软件只提供能力，用户自己负责结果。</p>
-<p>而 Agent 打破了这种延续数十年的分工。当用户希望直接把任务交给 Agent，开发者就必须开始为整个任务链条，乃至最终的结果负责。这也是为什么在 Agent 时代，设计不再只是做界面（UI）或做交互（UX），而是要进一步介入任务如何被理解、拆解、执行和交付。</p>
-<p>这种 Agentic Design 的理念并非空中楼阁，已经在当下的不少 AI 产品中初现端倪。比如 Meta 的 Muse、ChatGPT 的 Dot，以及豆包的小豆，都带来了一种颇为陌生的交互体验——</p>
-<p>即便用户没有主动打开应用，AI 依然会在后台持续运转。通过连接器获取授权后的邮件、日历和文档，它们能够理解用户正在推进的议程，并在恰当的节点主动弹出、提供协助。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891171640-10.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜OpenAI，ChatGPT Dot 跟踪配送延误并调整日程</div>
-<p>回想传统的手机桌面，本质上是一面「工具墙」：几十个图标规整地排成方阵，等待用户逐一调用。</p>
-<p>而 Alan Dye 在 Meta 试图建立的，是一套以「意图」为中心的新秩序。</p>
-<p>他在采访中透露，团队很早就起草了一份名为「Intent OS（意图操作系统）」的设计纲要：用户只需表达自己想做什么，剩下的理解、拆解与调度，全部交给系统完成。</p>
-<p>但当系统开始替人接管调度，更棘手的问题也随之浮出水面：AI 应该在何时介入？如何不突兀地理解需求？哪些工作可以替人拍板…</p>
-<p>在这个问题上，苹果与 Meta 走向了截然不同的分岔路口。</p>
-<p>以苹果的 App Intents 框架为例，它依然在努力把应用功能拆解成 AI 能读懂的接口，再由 iOS 提供给 Siri 等系统功能调用。</p>
-<p>在这套秩序里，iOS 依然是那个绝对的管理者，App 是不可或缺的基石。即便 Siri 判断一个问题需要交给外部大模型，默认也会先弹窗征求用户的同意。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891180581-11.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Apple Developer，App Intents 如何让系统调用应用功能与内容</div>
-<p>对苹果来说，「人」依然是个人计算的最高主导者，AI 只是藏在终端里的一件趁手工具。</p>
-<p>Meta 的思路则激进得多。它希望 Muse 本身成为数字生活的组织者，持续吞噬个人上下文，主动识别潜在需求，在用户还没开口之前，就把结果端到面前。</p>
-<p><strong>一个坚守工具理性，一个试图系统级接管。</strong></p>
-<p>两家公司真正争夺的，是过去十几年里我们习以为常的一项权力：谁来发起下一次交互？</p>
-<p>在 Meta 描绘的未来里，答案可以是 AI。</p>
-<h3><strong>先造一颗恒星，再造一群行星</strong></h3>
-<p>Alan Dye 加入 Meta 后交出的第一件作品，多少有些出人意料——是个像钥匙扣的小玩意儿。</p>
-<p>这个叫 Muse Charm 的 AI 硬件，售价 299 美元，只有钥匙扣大小，配有一块 2 英寸 OLED 屏幕、摄像头和独立网络连接。屏幕里住着一个可以由用户自定义的 AI 角色——它可以是一只穿着运动鞋的小狗，也可以是一块戴着墨镜的吐司。</p>
-<p>它不需要你点按复杂的选项，更像是一个随时挂在手边、用来随口交代任务和采集环境信息的轻量终端。</p>
-<p>这正是 Alan Dye 团队眼下设计哲学的直接体现：没有为硬件强行塞入一套传统桌面和应用列表，让屏幕里这个动态的 AI 角色，直接成为整台设备的交互界面。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891182444-12.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Meta，Muse Charm</div>
-<p>当然，Muse Charm 算不上一款革命性的硬件。真正值得注意的是，在 Meta 的版图里，Charm 从来不是主角，Muse 才是。</p>
-<p>Bosworth 将围绕 Muse 搭建的硬件体系称为「星群（Constellation）」。在这个架构里，云端的 Muse 是唯一的恒星，而所有硬件都是围绕它运转的行星：</p>
-<p>智能眼镜负责看懂你眼前的世界，手表负责贴身感知与提醒，Charm 承接不掏手机时的轻量交互，手机则退化为一块专门用来处理复杂信息的「大屏幕」，再加上 Meta 深耕十年的 VR 硬件，这套 AI 甚至能自然延伸到虚拟空间里。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891194434-13.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Meta，Meta Ray-Ban Display 与 Meta Neural Band</div>
-<p>硬件的价值逻辑在这里被倒置了。</p>
-<p>过去，是硬件的算力与形态决定了软件能做什么；未来，是 AI 需要理解什么上下文、交付什么结果，反过来决定我们需要什么样的硬件。</p>
-<p>乔布斯生前极爱引用计算机科学家 Alan Kay 的那句名言：</p>
-<p><strong>真正重视软件的人，应该自己制造硬件。</strong></p>
-<p>从 Mac 到 iPhone 再到 Vision Pro，苹果的成功始终在践行这一理念。如今，Alan Dye 正把这套他最熟悉的哲学，原封不动地平移到 AI 时代。</p>
-<p>当年 Facebook 试图用 Facebook Home 接管手机桌面之所以惨败，是因为没人愿意为了刷好友动态，放弃整个繁荣的 App 生态。而今天，如果 Muse 真的能读懂意图、自行调用服务甚至即时生成工具，Meta 就不再需要去硬碰硬地复刻一个 App Store 了。</p>
-<p>更何况，扎克伯格手里握着的牌，已经比十多年前丰厚得多。</p>
-<p>Facebook 和 Instagram 掌握着全球最庞大的社交与内容网络，WhatsApp 占据着日常通信入口，雷朋智能眼镜和 Quest 头显把数据采集延伸到了物理三维世界，再加上不断扩展的 AI 连接器，Muse 得以顺理成章地接入你的工作文档与日程表。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891221766-14.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Meta，Quest 3 混合现实头显</div>
-<p>过去十多年，Meta 那些看似割裂的硬件尝试，终于等来了一个能串联一切的「大脑」，以及一位懂得重塑软硬件秩序的设计师。</p>
-<p>这也是 Meta 第一次，真正拥有了挑战现有个人计算格局的底气。</p>
-<p>此前，扎克伯格在关于「个人超级智能」的公开信里描绘过一幅图景：每个人都将拥有专属的超级智能，它理解你的目标，延伸你的能力，帮你过上理想中的生活。</p>
-<p>现在，Alan Dye 正在用 Muse 和一整套星群硬件，把这幅图景一点点变成现实。</p>
-<p>不过，AI 越是像一个主动而贴心的管家，就意味着它必须掌握越多的个人隐私，拿到越多替你点击、替你拍板的权力。</p>
-<p>2019 年，剑桥分析事件引爆 Facebook 的隐私危机，随后 Facebook 因违反此前的隐私保护令，被处以 50 亿美元罚款。</p>
-<p>彼时，争议还围绕社交平台上的个人资料与行为数据；而到了 AI 时代，Meta 想要触及的，是一个更完整、更私密，也更实时的个人世界。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796891232440-15.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜TechRadar，扎克伯格在 Meta Connect 2026 展示 Muse Charm</div>
-<p>十三年前，Alan Dye 参与设计 iOS 7，用扁平化让软件摆脱了物理世界的束缚；十三年后，他试图用代理式设计，让人类彻底摆脱软件的束缚。由他掌舵，我们确实有理由期待这样一个未来。</p>
-<p>只是，唯一让人感到一丝不安的，大概是那个即将接管你所有个人上下文、并决定「下一次交互」的人，名字叫做——</p>
-<p>马克·扎克伯格。</p>
-<p>&nbsp;</p>
-<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？</title>
-        <link>https://www.ifanr.com/1700155?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-        <guid isPermaLink="false">521e1f7edda488df399c68dcacc0728d7136f1f7ccb8ccecdbb765b0c7923ea9</guid>
-        <pubDate>Thu, 10 Dec 2026 08:18:28 +0000</pubDate>
-        <author>方俊鸣</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以Kindle逆势涨价却销量创新高为切口，用连续三年两位数增长、60%新用户、Z世代驱动等硬数据，拆解反智能手机潮流的消费心理与产品策略，具长期参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890115698-1.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<p>明年，Kindle 就要二十岁了。</p>
-<p>在这个所有消费电子产品都恨不得塞进大模型的年份，亚马逊今年给 Kindle 交出的升级清单显得格外「复古」：换上金属机身、收窄边框、调出几款新配色，再顺手卖一个 35 美元的无线翻页器。</p>
-<p>与此同时，价格却一路走高——入门款从两年前的 109.99 美元涨到了 149.99 美元，Paperwhite 签名版卖到了 249.99 美元，部分型号依然带着锁屏广告。</p>
-<p>一台核心功能早已被智能手机覆盖、硬件迭代日趋缓慢的设备，生意却好得出奇。</p>
-<p>亚马逊透露，过去三年，Kindle 在全球连续实现两位数增长，2025 年更是创下了十多年来的销量新高。仅这一年，用户就在 Kindle 上读了超过 7200 亿页书。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890126470-2.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜WIRED，2026 款 Kindle 系列</div>
-<p>更有意思的是，如今购买 Kindle 的消费者中，有 60% 至 65% 此前从未拥有过 Kindle，Z 世代、千禧一代乃至 Alpha 世代，成了这门生意的重要增长力量。</p>
-<p><strong>一群成长于智能手机时代的年轻人，正在重新发现 Kindle。他们的消费偏好，也影响着亚马逊设计这台设备的方式。</strong></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;"></div>
-<h2>Kindle 终于靠颜值火了一把</h2>
-<p>大多数人对 Kindle 的印象，都停留在一块朴素的塑料板砖上。</p>
-<p>The Verge 的 David Pierce 就在评测中提到，过去十多年里，Kindle 始终是一副功能单一、方方正正的模样。即使把历代 Paperwhite 摆在一起，除了边框宽窄，也很难一眼分清谁是谁。</p>
-<p>这种十年如一日的「不讲究」，背后其实是亚马逊一贯的商业逻辑。</p>
-<p>创始人杰夫·贝索斯曾多次公开表示，公司希望靠用户使用设备赚钱，而不是靠卖硬件本身赚钱——这一思路甚至被称为 Amazon Doctrine（亚马逊原则）。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890150646-3.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜亚马逊，带实体按键的早期 Kindle</div>
-<p>这意味着，作为亚马逊图书生意的消费终端，Kindle 的工业设计长期服从于成本控制。一个颇具代表性的细节，就是它的电源键。</p>
-<p>几乎参与过每一代 Kindle 设计的亚马逊设计副总裁 Chris Green 向 TechRadar 坦言，过去 Kindle 的电源键之所以一直别扭地塞在机身底部，很大程度上是为了省钱——主板和 USB 接口都在下方，按键放旁边最省成本。</p>
-<p>这也导致用户把 Kindle 立在桌面上或者抵在腿上阅读时，容易误触电源键。</p>
-<p>而今年，亚马逊终于改变了这套沿用多年的布局，把电源键挪到了机身右侧。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890183789-4.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜TechRadar，2026 款 Kindle 的侧边电源键</div>
-<p>类似的改动在这代新 Kindle 上还不少。</p>
-<p>通过重构显示模组、触控层与前光系统的堆叠结构，入门款终于用上了纯平正面，机身压到 6.8 毫米，塑料版仅重 140 克，刚好能揣进外套口袋。</p>
-<p>此外，基础款 Kindle 首次推出了磨砂铝合金背板版本，售价 189.99 美元，并提供高山蓝和海玻璃绿两款配色，让它彻底摆脱了过去那种塑料感，终于真的能用「精致」来形容。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890198140-5.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜WIRED，2026 款 Kindle 铝合金版（左）与 2024 款 Kindle（右）</div>
-<p>配色上也是如此。</p>
-<p>据亚马逊设备业务副总裁 Kevin Keith 透露，非经典配色通常只占 Kindle 销量的 15% 到 20%，而 2024 年推出的抹茶绿版本，销量占比一度达到了 55%。</p>
-<p>这款配色的灵感，来自流行的抹茶饮品，以及年轻人在社交媒体上晒出的「咖啡馆阅读」场景。</p>
-<p>尝到甜头的亚马逊，今年又为入门款 Kindle 调出了以 Ube 紫山药为灵感的香芋紫。甚至为了让色彩无缝延伸到纯平正面边框、同时不让前光泛出偏色，团队还专门改进了屏幕盖板下方的印刷工艺。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890230584-6.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜WIRED，香芋紫 Kindle</div>
-<p>翻看首批用户的真实反馈，许多的讨论都围绕在外观与质感上——有人冲着配色下单、被小巧外形圈粉，也有人直言金属版的做工扎实得像一台现代智能手机。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890256050-7.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Reddit，首批 Kindle 用户的社交媒体反馈</div>
-<p>而挑剔的海外科技媒体们给出的评价也相当微妙。</p>
-<p>WIRED 给 189.99 美元的高山蓝金属版只打了 7 分——没暖光、定价偏贵，金属机身甚至比上一代更坠手。即便如此，她依然坦言，就算没有评测机，自己大概率也会为了这抹蓝色买单。</p>
-<p>类似的评价同样发生在 The Verge 资深编辑 David Pierce 身上。</p>
-<p>在他看来，新旧两代 Paperwhite 签名版的核心阅读体验几乎没有差别，但侧面电源键、更严密的接缝和漂亮的新绿色，让他愿意把机器一直摆在桌面上。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890263727-8.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜The Verge，海玻璃绿 Kindle Paperwhite 签名版</div>
-<p>不过，我们也能看到，关于屏幕反光、底色发灰和定价过高的吐槽从未间断，但一个可见的变化是：在基础阅读体验早已拉不开太大差距的今天，过去只看残影、翻页速度和续航的 Kindle，头一次把「好不好看」变成了左右换机决策的重要原因。</p>
-<p>在 Chris Green 看来，Kindle 的终极目标依然是让硬件在阅读时「消失」。但在这之外，亚马逊也开始让这台设备在不阅读的时间里，拥有足够强的存在感。</p>
-<h2>BookTok，阅读器的新生意</h2>
-<p>早在抹茶绿 Kindle 走红之前，TikTok 上就已经流行起一种名为「Decorate My Kindle With Me（和我一起装饰 Kindle）」的短视频。</p>
-<p>套上透明壳，塞进贴纸，粘上磁吸指环，再配一只同色系收纳包——有人按正在读的小说换皮肤，有人按季节给阅读器换装。据 Fast Company 统计，截至 2024 年，TikTok 上关键词「Kindle accessories（Kindle 配件）」累计浏览量已经超过 79 亿次。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890289451-9.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Marie Claire，贴了贴纸、装上握把的 Kindle</div>
-<p>推高这股风潮的，是 TikTok 上庞大的读书社区 BookTok。</p>
-<p>不同于传统书评的理性拆解，BookTok 传播的是更直观的情绪：一本让人哭到失眠的小说，或一个念念不忘的角色。</p>
-<p>这种传播方式已经实实在在地影响了出版业。据 NielsenIQ BookData 与 Media Control 统计，2025 年，BookTok 社区推荐的图书在欧洲卖出了超过 5000 万册，销售额约 8 亿欧元。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890310429-10.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜TikTok，扩展至欧洲多国的 BookTok 畅销书榜</div>
-<p>阅读原本是极度私密的事。你读了什么、读到哪一页，外人无从知晓。</p>
-<p><strong>社交媒体打破了这层隐秘，顺带把阅读改造成了一场具有消费主义色彩的文化符号</strong>——</p>
-<p>一杯咖啡、一盏台灯、一台精心装扮的 Kindle，把原本只发生在脑海里的「阅读」，拆解成了一组可以被观看、模仿、甚至直接下单的生活细节。</p>
-<p>瑞典卡尔斯塔德大学的研究者曾对八名 17 至 18 岁的 BookTok 女性用户展开访谈，试图理解这个社群如何影响年轻人的自主阅读行为。</p>
-<p>其中一位受访者提到，每当看到 TikTok 上那些拥有大量藏书、熟悉每一本书的名字、放学后就沉浸在阅读中的同龄人，她也希望自己能成为那样的人。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890332125-11.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜New Jersey Bookstore Crawl，阅读博主按颜色布置的书架</div>
-<p>消费心理学中有一个概念叫「延伸自我」。1988 年，消费者行为学者 Russell W. Belk 提出，人们拥有的物品会参与构建和表达他们对自身的认知。</p>
-<p>一个人的藏书、唱片、相机，以及贴满贴纸的 Kindle，都可以成为个人身份的一部分。</p>
-<p>换句话说，当年轻人刷到坐拥整面书墙、捧着书读的同龄人时，他们向往的往往早已超出书本本身，而是投射在阅读者身上的「理想自我」——</p>
-<p>买下一台 Kindle，就像买下了一张通往那种理想生活的入场券。</p>
-<p>这种消费动机并不意味着阅读沦为了一种表演。布置一个阅读角、购买一本喜欢的书、拥有一台漂亮的阅读器，也是在为自己创造一个容易进入阅读状态的环境。社交媒体上的向往，完全有可能转化为真实的阅读动力。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890353379-12.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜亚马逊，在窗边用 Kindle 阅读</div>
-<p>亚马逊显然不能放过这门生意。</p>
-<p>今年，官方一口气推出了 34.99 美元的蓝牙翻页器、79.99 美元的实体翻页键保护壳、59.99 美元的充电支架，以及针织面料、皮革等不同材质的保护套。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890366090-13.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Ars Technica，装上实体翻页键保护壳的 Kindle Paperwhite 签名版</div>
-<p>Kevin Keith 在接受 TechRadar 采访时直言，官方翻页器的灵感正是来自 BookTok。团队看到无数年轻用户用支架把 Kindle 固定在床头，自己缩进被窝里远程翻页。</p>
-<p>他自己也发现，在椭圆机上运动时，一个无线翻页器能省去反复伸手触碰屏幕的麻烦。</p>
-<p>这些由用户自行摸索、第三方厂商培育起来的配件需求，被亚马逊顺势收编进了官方生态。</p>
-<p>这套经营逻辑已经非常接近 Apple Watch。即使消费者没有换机的打算，不同材质、配色与功能的表带，依然能为一块手表创造独立于硬件迭代之外的消费需求。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890385942-14.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Apple，Apple Watch 的多款运动表带</div>
-<p>Kindle 同样具备这样的潜力。一台阅读器可以用上好几年，保护壳却可以跟着季节、穿搭乃至正在阅读的小说一起换。</p>
-<p>卖了快二十年阅读器的亚马逊，终于懂得明码标价地售卖「阅读的氛围感」了。</p>
-<h2>当「品味」成为卖点</h2>
-<p>这种变化并不只发生在 Kindle 身上。</p>
-<p>今年早些时候，一款卖两三百元、带着点「小而废」气质的阅读器阅星瞳 X4 在国内外卖到断货。它只有 4.26 英寸屏幕、没有触控、装不了微信读书，最有辨识度的设计是可以磁吸在手机背面。</p>
-<p>单论硬件规格和功能，它甚至算不上是一台完善的电子阅读器。</p>
-<p>但一块墨水屏贴在 iPhone 背面，手机的正反两面便长出了两种截然不同的生活姿态：一面是刷不完的信息流，另一面是一页安静的文字。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890400873-15.jpg" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜阅星瞳</div>
-<p>智能手机的高度集成给人们带来了极大的便利，也让不同的功能开始争夺同一块屏幕上的注意力。</p>
-<p>在手机里看书、听歌，随时可能被消息和推送打断。即使关闭所有通知，从阅读 App 切换到短视频，也不过是划动几下屏幕的事。</p>
-<p>相比之下，一台独立的电子阅读器没有那么多功能，也不需要用户反复克制自己打开其他应用的冲动。它用一块独立的屏幕，把阅读从庞杂的数字生活中单独划分出来，让人更容易沉浸在眼前的文字里。</p>
-<p><strong>也恰恰是这种「反效率」，让 Kindle 的功能局限不再只是缺陷，反而构成了它作为独立设备的价值。</strong></p>
-<p>把视线放宽一些，Kindle、阅星瞳与近两年回潮的有线耳机、卡片机和 MP3，踩中的都是同一股浪潮。</p>
-<p>除了美国有线耳机市场在 2025 年结束五年连跌、2026 年前六周销售额同比增长 20%（Circana 数据）之外，CIPA 数据显示，2025 年全球固定镜头数码相机（卡片机）出货量同比大涨 29.6%，增速是无反相机的两倍多。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890405409-16.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜Vogue，有线耳机回潮</div>
-<p>这些产品当然各有实用价值：有线耳机无需充电，卡片机提供独立的拍摄体验，MP3 能在断网时安静听歌。但让它们重新流行起来的，远不止「好用」这么简单。</p>
-<p>垂在衣领前的耳机线、挂在手腕上的小相机、从口袋里掏出的墨水屏，都在替主人完成一种无声的自我介绍——消费心理学把这种现象称为「身份信号」。</p>
-<p>胶片相机的拥趸愿意等待一卷照片冲洗出来；Hi-Fi 发烧友不嫌耳机线和「小尾巴」麻烦，依然执着于本地无损音源；电子阅读器的用户则愿意牺牲一部分便携性，换取不受信息流干扰的阅读体验。</p>
-<p>这些消费选择包含了各自的审美偏好，也反映着人们对技术的取舍。</p>
-<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796890433433-17.png" style="display: block; height: auto; border-radius: 0;" /></p>
-<div class="editor-image-source" style="color: #a7a7a7; font-size: 12px; line-height: 1.6; text-align: center;">图｜TechRadar，装入胶卷的 PENTAX 17</div>
-<p><strong>说到底，如何选择和使用技术，本身就是一种品味。</strong></p>
-<p>对品牌而言，这也为消费电子产品打开了新的溢价空间——一台设备未必需要多么领先的技术，或者覆盖多么广泛的使用场景，只要能足够准确地切中某类人群的审美与生活习惯，就有机会做成一门不错的生意。</p>
-<p>而把目光拉回 Kindle 身上，这股回潮甚至造就了一个颇有意思的对照：年轻人在 TikTok 上被种草，最终买了一台刷不了 TikTok 的机器；他们用社交媒体展示离线生活，又花钱为自己买下一段不受社交媒体打扰的时间。</p>
-<p>展示欲与实用性从来不是非此即彼的。一台好看的 Kindle 或许能让人多拿起来几次、多翻几页书。</p>
-<p>很多时候，人正是先买下一种理想生活的象征，再慢慢靠近那个想成为的自己。</p>
-<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
         </div>
         ]]></description>
     </item>

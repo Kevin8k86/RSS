@@ -4,14 +4,14 @@
     <title>AI 深度精选专栏 (Daily Digest)</title>
     <link>https://github.com/Kevin8k86/RSS</link>
     <description>大模型严格把关：纯中文深度好文精读 + 置顶全景日报速览</description>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:14:20 +0000</lastBuildDate>
     <generator>RSS AI Curator</generator>
     
     <item>
-        <title>📰 【今日全景日报】一分钟看全天下事 (12-15 版)</title>
+        <title>📰 【今日全景日报】一分钟看全天下事 (12-16 版)</title>
         <link>https://github.com/Kevin8k86/RSS</link>
-        <guid isPermaLink="false">briefing_20261215_230019_ee5eb541</guid>
-        <pubDate>Tue, 15 Dec 2026 15:00:19 +0000</pubDate>
+        <guid isPermaLink="false">briefing_20261216_171420_319fe26c</guid>
+        <pubDate>Wed, 16 Dec 2026 09:14:20 +0000</pubDate>
         <author>AI 全能主编</author>
         <description><![CDATA[
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1e293b;">
@@ -22,40 +22,518 @@
             <div>
                 <div>
 <h3>🌐 【国际要闻与全球焦点】</h3>
-<p><b>澳大利亚海滩枪击案嫌疑人为父子</b>：两名嫌疑人曾宣誓效忠“伊斯兰国”，行凶枪支系合法持有。事发海滩最后六分钟响起103声枪响，有民众脚踢被制服的枪手发泄。案件暴露合法持枪监管漏洞，澳方已启动反恐与枪支管理双重审查，社会舆论聚焦极端思想本土化风险。</p>
-<p><b>旅日大熊猫“晓晓”“蕾蕾”明年1月回国</b>：两只大熊猫将结束在日租借期返回中国，日方动物园已启动告别活动。此前中日围绕大熊猫科研合作与租借安排持续沟通，此次回国被视为两国人文交流阶段性节点，后续是否续租新个体尚待双方协商，日本民众表达不舍。</p>
+<p><b>澳大利亚海滩枪击案嫌疑人为父子，曾宣誓效忠“伊斯兰国”</b>：澳警方披露，行凶枪支系合法持有，案发最后六分钟响起103声枪响，现场有人脚踢被制服的枪手发泄。事件引发对枪支管理与极端化渗透的激烈讨论，澳方承诺收紧持枪审查并强化反恐情报共享。</p>
+<p><b>旅日大熊猫“晓晓”“蕾蕾”将于明年1月回国</b>：两只大熊猫结束在日展出，按协议启程返华。此前日本多地掀起告别热潮，民众排队送别。此举被视为中日民间交流的重要节点，也为后续新一轮大熊猫合作安排留下观察空间。</p>
 </div>
 
 <div>
 <h3>📱 【数码与前沿科技】</h3>
-<p><b>LG Innotek宣布向半导体基板领域投资3万亿韩元</b>：重点提升FC-BGA基板产能，瞄准AI芯片与高性能计算封装需求。此举反映全球高端封装基板供应紧张，韩国厂商加速扩产以争夺英伟达等客户订单，预计将加剧与日台厂商的产能竞赛，影响未来芯片封装成本结构。</p>
-<p><b>Token单价暴跌47%</b>：大模型推理成本持续下探，行业进入价格战新阶段。厂商通过模型压缩、算力优化与规模化部署压低调用价格，中小开发者受益明显，但头部平台利润承压。业内讨论焦点转向“低价换生态”能否持续，以及算力基建投资回报周期是否被拉长。</p>
+<p><b>具身智能成产业焦点，“大模型强装身体、具身偷补大脑”引热议</b>：业界讨论指出，当前人形机器人多靠大模型“外挂”驱动，本体感知与运动控制仍显薄弱。资本与厂商加速押注，但商业化落地路径未明，业内提醒警惕概念泡沫与真实交付能力之间的落差。</p>
+<p><b>联想AI主机P7技术预览版开售，售价17999元</b>：该机搭载此芯P1芯片与后摩M50深度神经网络处理器，主打本地AI推理。同期瑞声科技超高功率液冷CDU实现全球化量产交付，显示AI算力基础设施正从云端向端侧与散热环节同步扩张。</p>
 </div>
 
 <div>
 <h3>💰 【商业与财经金融】</h3>
-<p><b>巴菲特最后一封信与一个时代的散场</b>：伯克希尔掌门人发布告别信，回顾投资哲学与接班安排。市场关注其卸任后公司治理与资本配置风格是否延续，价值投资阵营面临代际交接。信件引发全球投资者对长期主义、现金储备与回购策略的再讨论，被视为美股情绪重要风向标。</p>
-<p><b>海康机器人IPO为何还是黄了</b>：市占率约三成仍未能过会，监管关注关联交易、独立性及盈利可持续性。分拆上市路径受阻反映当前IPO审核趋严，硬科技企业需更清晰业务边界与现金流证明。业内认为机器人赛道估值回调，后续同类分拆将更谨慎。</p>
+<p><b>上海楼市年末翘尾：二手房价连涨10个月，成交2.41万套</b>：成交量反超“金九银十”，改善型需求集中释放。市场关注政策松绑后的持续性，分析认为核心区回暖明显但外围仍承压，明年走势取决于信贷投放与置换链条能否打通。</p>
+<p><b>长鑫存储一天赚近6亿，拟拿50亿稳股价</b>：存储芯片景气回升带动业绩爆发，公司同步推出大额回购或增持计划以稳定市场信心。此举折射国产存储扩产周期与资本开支压力并存，行业竞争格局仍在快速重塑。</p>
 </div>
 
 <div>
 <h3>🎭 【文娱生活与社会热点】</h3>
-<p><b>《怦然心动》导演莱纳与妻子家中遇害</b>：警方尚未证实是否为其子所为，案件细节仍在调查。莱纳以温情成长题材闻名，其突然离世引发影迷集体悼念，好莱坞同行呼吁关注家庭暴力与心理健康议题，舆论对名人家庭隐私与公共讨论边界展开争论。</p>
-<p><b>央视曝光新会陈皮市场乱象</b>：产地造假、年份速成、无视监管等问题被点名，部分商家以普通柑皮冒充核心产区老陈皮。事件冲击地理标志产品信誉，消费者担忧“越陈越贵”逻辑被滥用，监管部门面临追溯体系与抽检机制升级压力，行业洗牌或加速。</p>
+<p><b>《怦然心动》导演莱纳与妻子在家中遇害</b>：警方尚未证实凶手为其子，案件细节仍在调查。这位以温情青春片闻名的导演骤然离世，引发全球影迷悼念，也再度掀起对家庭暴力与心理健康干预的公共讨论。</p>
+<p><b>央视曝光新会陈皮市场乱象：产地造假、年份速成、无视监管</b>：调查显示部分商家以异地果皮冒充新会陈皮，并用工艺加速“陈化”年份。地理标志产品信誉受损，监管部门介入查处，消费者对高价陈皮的鉴别与溯源需求骤增。</p>
 </div>
 
 <div>
 <h3>🌍 【时政要闻与大国动向】</h3>
-<p><b>香港特区对黎智英依法定罪获多方支持</b>：港澳平与行政长官李家超均表态欢迎法庭判决，强调依法维护国家安全与社会秩序。案件审理历时较长，判决被视为香港法治与国安法执行的重要节点，国际舆论反应分化，特区政府重申司法独立与程序公正。</p>
-<p><b>云南体育局回应“运动员被索要奖金”事件</b>：已成立调查组全面开展调查，涉事教练与管理人员被核查。事件源于运动员公开反映奖金分配不公，引发对基层体育激励机制与权益保障的讨论。调查结果将影响地方体育系统问责与奖金发放透明度，舆论持续关注。</p>
+<p><b>香港特区对黎智英依法定罪，李家超表示欢迎判决</b>：法庭裁定相关罪名成立，港澳办发声坚决支持特区依法办案。案件被视为维护国家安全与法治秩序的标志性事件，外界关注后续量刑及对香港社会氛围的影响。</p>
+<p><b>云南体育局回应“运动员被索要奖金”事件，成立调查组</b>：举报称运动员奖金遭层层截留索要，体育局宣布全面调查。事件触及基层体育经费管理与运动员权益保障痛点，舆论呼吁公开调查结果并完善奖金发放监督机制。</p>
 </div>
 
 <div>
 <h3>⚽ 【体育竞技综合速递】</h3>
-<p><b>云南运动员奖金风波持续发酵</b>：体育局成立调查组后，多名运动员与教练被约谈，焦点集中在奖金截留与分配规则不透明。事件折射基层训练单位管理漏洞，可能推动省级体育系统建立奖金直达与公示制度，对备战周期中的运动员士气与信任修复构成考验。</p>
-<p><b>2026珠海航展航母编队成“六边形战士”</b>：南方周末解读航展亮点，航母编队体系化作战能力受关注，舰载机、预警与补给链条展示更完整。军事观察者讨论远海编队协同与反潜短板补强，航展也成为公众国防教育窗口，相关装备动态持续引发军迷热议。</p>
+<p><b>云南“运动员被索要奖金”事件持续发酵，体育系统启动全面核查</b>：调查组将追溯奖金发放全链条，涉事人员或被追责。此事与近期多起基层体育腐败举报形成呼应，业内期待借此推动运动员保障制度透明化。</p>
+<p><b>2026珠海航展解读：航母编队终成“六边形战士”</b>：展出的舰载机、预警与保障体系趋于完整，航母编队作战能力获系统性提升。观察人士认为，这标志着远海综合作战体系走向成熟，也带动相关军工产业链关注度上升。</p>
 </div>
             </div>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] COP31电气化承诺：并非听起来那么简单</title>
+        <link>https://www.ftchinese.com/story/106de7c0-c15f-449d-93be-746124f03a5c</link>
+        <guid isPermaLink="false">80fcf3a4f849dbc5076956ffaf2f542ec26b877f2c2b6fa0fa0ab93c215c9b37</guid>
+        <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：文章跳出COP31电气化承诺的表面共识，剖析全球南方国家面临的绿色技术依赖与工业化风险，并指出中国制造主导地位下的投资机遇，视角辩证且具长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            白睿：对于全球南方国家而言，中国在绿色技术制造领域的主导地位，其他国家可能有削弱自己工业化进程的风险，或重复攫取式经济关系。但同时，这也可能为这些国家吸引绿色技术投资创造机遇。
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 有关后量子加密，你值得了解的这些事</title>
+        <link>https://sspai.com/prime/story/post-quantum-migration-under-the-hood</link>
+        <guid isPermaLink="false">4c4bf9ebb39dac8be244f232d65d5c1febb9c1e103bd0dd76d0381b93d0ca3c0</guid>
+        <pubDate>Wed, 16 Dec 2026 15:23:01 +0800</pubDate>
+        <author>广陵止息</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：从AI数学进展冲击后量子密码迁移计划切入，以具体上网场景展开，属系列深度技术分析，对理解密码学长期演进有参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...<a href="https://sspai.com/prime/story/post-quantum-migration-under-the-hood" target="_blank">查看全文</a><p>本文为会员文章，出自<a href="https://sspai.com/prime/precog/single" target="_blank">《单篇文章》</a>，订阅后可阅读全文。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.6分] 刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上</title>
+        <link>https://www.ifanr.com/1701883?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+        <guid isPermaLink="false">f1e7b95066e160a8f99483b3e9a2723a00a46956ca45765944ddeb7863772574</guid>
+        <pubDate>Wed, 16 Dec 2026 06:16:54 +0000</pubDate>
+        <author>张子豪</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.6 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：披露字节AI视频推理仅占1.4% Token、用30美元旧芯片、ARR破500亿等硬数据，并拆解Seedance 2.6与3.0路线，信息密度高，具产业参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><img alt="" class="alignnone size-full wp-image-1701900" height="1082" src="https://s3.ifanr.com/wp-content/uploads/2026/12/PixPin_2026-12-16_13-45-24-scaled.jpg" width="2560" /></p>
+<p>前段时间，关于「一半算力用于短剧」的说法引发热议，而首次出席火山引擎 FORCE 原动力大会的梁汝波，给出了准确的数字。</p>
+<p>Seedance 所消耗的 Token，仅占字节跳动所有推理 Token 总量的 1.4%。</p>
+<p>此外，被字节跳动用来做 AI 视频生成的，是一颗成本只有 30 美元、五年前为搜索和推荐业务设计的芯片。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401235695-1.jpg" /></p>
+<p>今天，字节跳动联合创始人、CEO 梁汝波首次现场参加火山引擎 FORCE 原动力大会，透露了这两个颇有意思的数字。</p>
+<p>与此同时，火山引擎也正式发布了新一代视频生成模型 Seedance 2.6、豆包大模型 Seed 2.2 Turbo，以及豆包的世界模型 Seed-World 1.0 Preview。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401238326-2.jpg" /></p>
+<p>会上，火山引擎总裁谭待还公布了豆包大模型的最新数据，日均 Token 调用量已经达到 400 万亿，同比增加了 6 倍。截至今年 11 月底，字节跳动大模型业务的 ARR（年度经常性收入）已经突破 500 亿元人民币。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401240583-3.jpg" /></p>
+<h2>Seedance 2.6 来了，3.0 明年初见</h2>
+<p>两个小时的主论坛会议，Seedance 2.6 硬是拖到了最后一个环节才正式公布。</p>
+<p>在介绍 Seedance 2.6 时，火山引擎放出了一段由李连杰参与创意制作的武侠短片。短片的故事也很有意思，纵横宇宙、难逢敌手的李连杰，遇到了年轻时自己饰演的方世玉。两个不同时期的经典形象，在 AI 生成的世界里打了一场跨越时间的架。</p>
+<p>这种包含大量肢体接触、快速运动和复杂运镜的武打戏，一直都是 AI 视频生成中比较难处理的场景。</p>
+<p>除了需要保证人物的形象一致，还要处理好人物之间的动作关系、身体姿态，以及镜头运动过程中的空间变化。</p>
+<p>根据火山引擎公布的信息，Seedance 2.6 在高动态画面表现、画面美感以及长镜头一致性方面，都有了进一步提升。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401242729-4.jpg" /></p>
+<p>相比 Seedance 2.5，新模型对提示词的遵循能力也变得更强，能够更准确地理解创作者的导演意图，在创意发挥、参考素材理解、视频编辑和视频延长等任务上都有所进步。</p>
+<p>视频生成模型的竞争，已经延伸到了影视制作的更多环节。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401245597-5.jpg" /></p>
+<p>对专业创作者来说，生成一段好看的视频只是其中一步。如何对已有素材进行修改，如何让一个镜头自然地延续下去，以及如何将真人实拍和 AI 生成的画面结合起来，同样重要。</p>
+<p>谭待透露，Seedance 2.6 将提供旗舰版和 Flash 版两个版本，计划于本周上线。而下一代 Seedance 3.0，也已经在路上了。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401249080-6.jpg" /></p>
+<p>不过，关于 AI 视频，字节跳动 CEO 梁汝波分享的另一个信息可能更加值得关注。</p>
+<p>随着 AI 视频生成的需求快速增长，行业里也出现了一种担忧：<strong>大量的视频生成任务，会不会占用本来可以用来训练大模型的算力？</strong></p>
+<p>梁汝波在现场回应了这个问题。他表示，视频生成模型和语言模型在技术架构上有很大的不同。Seedance 在生成视频时，并不需要使用 HBM（高带宽内存）。</p>
+<p>通过技术优化，字节跳动将五年前为搜索和推荐业务设计、已经淘汰下来的芯片，重新进行集成和互联，用于视频生成。这些芯片的单颗成本只有 30 美元。</p>
+<p>而字节跳动的高性能计算资源，目前几乎全部集中在大语言模型的 Scaling 上。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401250928-7.jpg" /></p>
+<p>梁汝波还提到了视频生成一个很容易被忽略的特点：一次生成，多次消费。他用《持械入宋》举例，提到一部 AI 短剧可以被数百万、甚至数亿人观看，但每增加一次播放，并不意味着 AI 就要重新生成一次视频。</p>
+<p>相比之下，<strong>我们每向 AI 提出一个新问题，或者让 Agent 执行一项新任务，都可能产生新的推理计算需求。</strong></p>
+<p>这也是为什么，<strong>尽管 AI 视频在社交媒体上有着极高的曝光度，但根据这次大会披露的数据，视频生成仅占字节跳动所有推理 Token 总量的 1.4%</strong>。</p>
+<h2>豆包发布世界模型，一张图片就能走进去</h2>
+<p>除了 Seedance 2.6，这次大会上另一款值得关注的模型，是豆包的世界模型 Seed-World 1.0 Preview。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401252966-8.jpg" /></p>
+<p>火山引擎在现场用梵高的《夜晚的咖啡馆露台》进行了演示。给 AI 一张平面的画作，它能够理解画面中的前后、远近和遮挡关系，将其还原成一个可以探索的场景。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401254813-9.jpg" /></p>
+<p>我们可以用键盘控制角色移动、跳跃，也可以直接拖拽场景中的物体，或者输入一段自然语言，触发这个世界里新的事件。</p>
+<p>对于已经生成好的视频，我们甚至可以在保持场景和主体不变的情况下，重新调整摄影机的位置，换一个角度观察发生在这个世界里的事情。</p>
+<p>更有意思的是，这个世界还拥有一定的记忆能力。在现场演示的一个案例里，扫地机器人沿着街道清理落叶。当它再次回到刚刚经过的地方时，已经被清理掉的落叶并没有重新出现。</p>
+<p>AI 不仅需要生成用户眼前的画面，还需要记住视野之外的世界，以及用户此前对这个世界做出的改变。这种持续的空间和状态一致性，也是世界模型能够用于游戏、交互叙事等场景的基础。</p>
+<p>在通用大模型方面，火山引擎发布了新一代 Seed 2.2 Turbo。相比上一代模型，Seed 2.2 Turbo 新增了对音频输入的支持，并针对游戏开发、3D 建模等多模态 Agent 任务进行了能力升级。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401258660-10.jpg" /></p>
+<p>其他几款多模态模型的近期进展，也在大会上得到了集中展示。</p>
+<ul>
+<li>Seed3D 3.0：支持最高 8K 纹理分辨率、五档生成精度，以及按照物体结构自动拆分部件，生成的 3D 资产可以进一步编辑和加工。</li>
+</ul>
+<ul>
+<li>Seedream 5.5：支持百轮连续图像编辑、原生透明背景和分层生成，图像生成价格低至每张 0.13 元。</li>
+</ul>
+<ul>
+<li>SeedAudio 1.5：能够根据视频内容生成对白、音效和配乐，支持独立音轨拆分及超过 30 种语言的翻配，单次最长生成 6 分钟。</li>
+</ul>
+<ul>
+<li>SeedTTS 3.0：支持超过 80 种控制标签，用于精细控制语音的情绪和表达，覆盖超过 100 种语言和 17 种中文方言。</li>
+</ul>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401260443-11.jpg" /></p>
+<p>从文本、图像、视频，到声音、3D 资产和可交互的世界，豆包正在把 AI 的多模态能力扩展到数字内容创作的各个环节。</p>
+<h2>AI 会变得越来越主动</h2>
+<p>「字节跳动一直认为，AI 是比 PC、Web 和 Mobile 都要高得多的高峰。」在今天的演讲里，梁汝波再次提到了攀登 AI 高峰。</p>
+<p>在梁汝波看来，随着 Agent 能力的提升，AI 能够完成周期更长、环节更复杂的任务，并且会逐渐深入到我们的工作流程中。接下来，还有一个值得关注的变化，就是 AI 会变得越来越主动。</p>
+<p>字节跳动最近推出的豆包工作「AI 同事」，就是在这个方向上的一次尝试。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401264133-12.jpg" /></p>
+<p>今天，豆包工作又开放了 AI 同事实时参与会议的技术预览版本。借助豆包大模型的全双工实时 Agent 技术，AI 同事能够在多人会议中判断谁在说话、什么时候应该回应，也能一边参与讨论，一边调用工具修改文档。</p>
+<p>我们可以随时打断它、向它追问，或者让它共享屏幕，直接在会议中完成一些工作。</p>
+<blockquote><p>通过计算换智能，通过智能提升创造力和体验。</p></blockquote>
+<p>这是梁汝波在今天的演讲中反复提到的一句话。</p>
+<p>半年时间，豆包大模型的日均 Token 调用量翻了一倍多，视频模型还在突破专业创作的能力上限，世界模型开始让我们走进 AI 生成的画面，Agent 也有了更加主动的工作方式。</p>
+<p style="line-height: 0;"><img alt="Image" src="https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797401268337-13.jpg" /></p>
+<p>对于普通用户而言，这些能力最终指向的是创作门槛的进一步降低。</p>
+<p>拍一部电影、做一款游戏、探索一个科学问题，很多事情的起点，都可以只是一个想法。</p>
+<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 我托运行李呢？</title>
+        <link>https://www.huxiu.com/article/4913988.html?f=rss</link>
+        <guid isPermaLink="false">25dcc393a4dd618a89cf3e720a73ad09e24b1b07e4403f3546d998cc170c09a0</guid>
+        <pubDate>Wed, 16 Dec 2026 16:18:14 +0800</pubDate>
+        <author>停机坪大表哥</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以SITA年度数据（2400万件差错）为锚点，拆解行李延误的机场分拣与中转机制，兼具行业数据与一线视角，信息密度高于常规航空科普。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=Mzk0MzMyNTE5MA==&amp;mid=2247578242&amp;idx=1&amp;sn=2157c69a31ee2acc7115514e914675b4&amp;chksm=c2a93dbebd7b1960b338a8a5f32665fd996352ed34ed1b0ffd301d8e5e94dfc6ef263e25fbcc#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 停机坪 </span></a><span class="text-remarks">，作者：停机坪大表哥</span></p><p><br /></p><p>你托运过行李吗？</p><p><br /></p><p>07BAG TAG办理托运1216行李提取凭证BAGGAGE CLAIM TAG01件出发地中转地目的地0 016 001216行李已托运再试一次</p><p><br /></p><p>假设这个红箱子就是你的托运行李，假设你今天要转一次机。</p><p><br /></p><p>——不知道你们有没有这种感觉，在机场等托运行李的时候，人的心态会发生一种很微妙的变化。</p><p><br /></p><p>刚到转盘跟前，看见乌泱泱一群人围在那里，恨不得他们赶紧拿了行李走，给自己腾个地方。可等到身边只剩下两三个人的时候，你又特别希望他们能多陪你一会儿。</p><p><br /></p><p>尤其是最后那个人，突然弯下腰去拎箱子的时候，你心里咯噔一下。</p><p><br /></p><p>坏了，他的也到了，那我的呢？（与此同时，内心OS：不会那么倒霉吧...）</p><p><br /></p><p>今年6月29日，国际航空电讯集团（SITA）发布了一份报告。2025年，全球航空旅客运输量约50亿人次，行李运输差错率比上年下降了23%。</p><p><br /></p><p>即便如此，去年一年，全球托运行李出了差错的依然有：</p><p><br /></p><blockquote><p>2400万件。</p></blockquote><p><br /></p><p>不过，并不是说这2400万件行李都丢了——比人晚到的、摔坏的、掉轮子的，也算在里头。</p><p><br /></p><p>摔坏我们已经写过很多次，那为什么托运行李会比人晚到呢？比如你飞完了两段航班，终于在目的地准备取托运行李——请找一下你刚才托运的那只红箱子：</p><p><br /></p><p>2400万件行李轻点寻找箱子HNDCANCABINTAOCABINPEKCABINCANCABINCABINTNASZXCABINKIXPVGHKGCABINCABINCKGCABINSHALAXHND</p><p><br /></p><p>找到没？</p><p><br /></p><p>甭找了——那么多件行李，我可能压根儿就没把你的放进去。</p><p><br /></p><p>还记得文章开头我说什么来着？你今天要转一次机。</p><p><br /></p><p>假设你前后两段航班坐的都是同一家航空公司的飞机。出发的时候，值机员一次性给你打了两张登机牌，还特意嘱咐你一句：</p><p><br /></p><p>“行李给您直挂到目的地了，中间不用取。”</p><p><br /></p><p>可你想过没有，你拿着两张登机牌，中间得换一架飞机，你的箱子不也得换一架飞机吗？</p><p><br /></p><p>飞第一段的时候，红箱子就躺在你脚底下的货舱里，跟你一起到了中转机场。</p><p><br /></p><p>行李状态0 016 001216已托运首段装机抵达中转地等待转运</p><p><br /></p><p>假如你第一段航班延误了，原本宽裕的转机时间，落地一看，没剩几分钟了。</p><p><br /></p><p>你一下飞机就往下一个登机口跑，总算赶在登机口关闭之前上了飞机。往座位上一坐，长舒一口气，还好，赶上了。</p><p><br /></p><p>可你的箱子呢？</p><p><br /></p><p>旅客行李已乘第二段航班起飞还在中转机场1216?</p><p><br /></p><p>它没赶上。</p><p><br /></p><p>你有两条腿，着急了可以跑，箱子底下倒是有四个轮子，可它自己不会跑。</p><p><br /></p><p>那你可能要问了——我人都上飞机了，就不能等一等我的箱子吗？</p><p><br /></p><p>能等的时候，航空公司当然也愿意等。</p><p><br /></p><p>毕竟，把你的箱子给落下了，还得想办法给你送过去，谁愿意给自己找这个麻烦？</p><p><br /></p><p>可问题是，有时候还真等不起。</p><p><br /></p><p>比如，今天流量控制，好不容易给你排了个起飞时隙，再等几分钟，赶不上了，下一次什么时候能走，可就不好说了。</p><p><br /></p><p>再比如，机场附近一大片雷雨正在往这边移动，眼下还能正常起飞，再过十来分钟，可能就走不了了。</p><p><br /></p><p>这时候，地面保障人员通知机长，还有两件中转行李正在往这边送，估计还得五分钟。</p><p><br /></p><p>你说，这架飞机是等，还是不等？</p><p><br /></p><p>等，可能就为了这只箱子，耽误了一飞机人的行程。</p><p><br /></p><p>而且，这一飞机人里头，没准儿还有人落地之后还要继续转机。</p><p><br /></p><p>所以，站在航空公司和机场的角度，确实为难。</p><p><br /></p><p>但是，这个问题能不能破解——不是不能，只是非常麻烦，因为需要相当多的协调。</p><p><br /></p><p class="text-big-title" label="大标题">急转</p><p><br /></p><p>比如青岛机场前段时间升级了国内中转的流程。</p><p><br /></p><p>以前在青岛转机，如果行李没直挂，你在转盘跟前等了半天，好不容易把箱子领回来，干吗呢？</p><p><br /></p><p>拉着它上楼，再办理一次托运交出去。</p><p><br /></p><p>现在，符合条件的旅客下了飞机，顺着粉色标识去中转柜台办好手续，就可以直接去候机了。哪怕前后两段航班分属两家航空公司，箱子也有工作人员负责转运，旅客就少跑了这一趟。</p><p><br /></p><p>（注：春秋航空、九元航空暂不适用上述中转流程。）</p><p><br /></p><p>很多旅客可能觉得——难道你们全行业不本来就应该这样吗？这个事儿哪里就难了。</p><p><br /></p><p>emm，我觉得，各行各业里面，都有属于外行人所不理解的困难。包括我在其他行业场景里，也经常遇到无语和不理解。</p><p><br /></p><p>但我也觉得，咱们不能总指望旅客去理解民航的难处。</p><p><br /></p><p>毕竟，人家买张机票，托运一件行李，希望自己到了目的地，行李也能完好无损地跟着到，这个要求一点儿都不过分。</p><p><br /></p><p>至于这中间有多少个环节，涉及多少家单位，需要多少人协调配合，那是我们民航应该去琢磨的事儿。</p><p><br /></p><p>尤其是在今天这样的技术条件下，我相信，还是有不少事情可以做得更好一些的。</p><p><br /></p><p>去年，全球民航的行李运输差错率比上一年下降了23%。</p><p><br /></p><p>这是个了不起的进步——可即便下降了23%，依然有2400万件行李出了差错。</p><p><br /></p><p>2400万啊！咱们统计的是数字，可每一件行李背后，都是一个具体的人。</p><p><br /></p><p>人家原本好端端的一趟出行，可能就因为这件行李，变得不愉快了。</p><p><br /></p><p>12160 016 001216您的行李已送达红箱子搭后续航班赶来了。不好意思，让您久等了。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] “限韩令”松动，韩妆回潮：谁能拿到下一个十年的入场券？</title>
+        <link>https://www.huxiu.com/article/4913987.html?f=rss</link>
+        <guid isPermaLink="false">3c0a38e0b3cee560386372c13d8a1f62c03ef78bb7a1244dea8c3310274dda3e</guid>
+        <pubDate>Wed, 16 Dec 2026 16:15:14 +0800</pubDate>
+        <author>亿邦动力</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以中韩自贸协定二阶段落地为切口，梳理韩妆二次入华的品牌、平台与出口数据，并追问新竞争环境下的突围路径，具备产业趋势参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MjM5NjAxNDE2MA==&amp;mid=2651121846&amp;idx=1&amp;sn=7027dd92bf30a7b3aaf44566bac8a5b1&amp;chksm=bcc158847ecc5a10fdff1163d58fd142a843ac3d35fcc4cfd17fdb2625bd80c884480ce9e1c4#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 亿邦动力 </span></a><span class="text-remarks">，编辑：黄俊峰，作者：张从容</span></p><p><br /></p><p>韩妆“二次入华”，新对手，新环境，如何突围？</p><p><br /></p><p>韩妆在中国，可能真要迎来第二春了。</p><p><br /></p><p>11月18日，中韩自贸协定第二阶段实质性结束，中方承诺，在电影、游戏等领域给予韩国“最惠国待遇”，视听节目合作范围从电影扩大到电视剧、动画、综艺、纪录片，合拍作品不受外国片配额限制。而10年前的韩妆，正是伴随电视剧、偶像、音乐等韩流文化“闯中”。</p><p><br /></p><p>“限韩令”部分松动前，头部韩妆已迫不及待。1月，韩国政府喊话头部美妆集合店Olive Young重返中国，成为中小美妆出海的“容器型”平台；5月，Olive Young参加CBE中国美容博览会，韩国龙头美妆测评平台化解Hwahae，在上海开设亚太首家实体店。</p><p><br /></p><p>品牌紧随其后。BeginS、Dr.Althea、Lilybyred、SKIN1004、TIRTIR、RoundLab等约20个美妆品牌入驻中国。11月的进博会上，韩国中小企业振兴公团再次参展，其中绝大多数是尚未进入中国市场的美妆品牌。</p><p><br /></p><p>数据证实韩妆的确已回潮：2026年1到10月，韩国对中国出口化妆品金额约18亿美元，同比增长3.7%，结束了连年下降。</p><p><br /></p><p>10年前的中国美妆市场，韩国“财阀”激战欧美“资本家”、日本“财团”；韩妆与欧莱雅、雅诗兰黛、宝洁、强生分庭抗礼。如今国货品牌加入战场，占据市场半壁江山，韩妆回潮，如何在群狼环饲中吃到一块蛋糕？</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/91087495-1d90-4cc9-abe9-f5c281778880.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">回顾韩妆首次入华：3个发展阶段</p><p><br /></p><p>作为桃瑞丹等品牌的代运营，贝峰集团是新一批韩妆来华的促成者之一。副总经理李维斌称，过去韩妆品牌大多背靠爱茉莉太平洋、LG生活健康等大集团。数据显示，至2020年，这两大集团市值占全行业80%以上。第一批来华的，正是它们旗下品牌，在华发展大致3个阶段：</p><p><br /></p><p>12010年以前：起步期</p><p><br /></p><p>两家巨头均于上世纪90年代入华。当时，已有包括日本资生堂、美国强生、OLAY和雅芳、法国欧莱雅、美宝莲在内的大批海外品牌涌入中国市场。</p><p><br /></p><p>新世纪初，国货品牌已经掌握平价市场。欧美集团切入中国市场的策略之一，也是收购国货品牌。如杉树三个品牌，分别被强生、欧莱雅和科蒂收购。</p><p><br /></p><p>当时韩国两大巨头旗下品牌初入中国，略晚于欧美品牌，故暂未起势。</p><p><br /></p><p>22011年至2019年：随韩流文化起势</p><p><br /></p><p>2013年，爱茉莉太平洋入华20年，韩剧《来自星星的你》热播，剧中女主使用的艾诺碧气垫粉底霜、兰芝唇膏、韩律洗面奶，均为其旗下产品。同年，《继承者们》热播。2年后的2015年，悦诗风吟亚洲最大旗舰店在上海开业，请来了剧中饰演男主的韩星李敏镐。</p><p><br /></p><p>韩流文化撬动认知，背后是供应链和渠道的布局：2014年，“爱茉莉上海美丽妆园”在上海建立，产能是原上海工厂的10倍。同年，近200家免税店成为集团最大营收来源，占比从2013年同期的17%提升至25%，中国消费者贡献高达74%，雪花秀、兰芝等高端品牌是该渠道的主要增长动力，百货专柜和折扣店销售占比逐年降低。</p><p><br /></p><p>高端品牌走免税店，平价品牌走单品牌店。旗下悦诗风吟曾“每年新增100家门店”。2015年，集团在华收入约6.89亿美元，同比增长64.72%。</p><p><br /></p><p>爱茉莉旗下的“梦妆”，是最早与阿里系代运营——丽人丽妆合作的外资品牌，于2011年达成合作。这颗种子埋下近10年后，随着线上化需求激增，终于开花结果：爱茉莉太平洋成为丽人丽妆的活招牌和最大金主之一。</p><p><br /></p><p>2017年至2019年，雪花秀与兰芝始终位列丽人销售收入TOP 10品牌，2019年二者合计收入约8亿元，是2017年的2.2倍（2017年3.6亿元，2018年5亿元）。</p><p><br /></p><p>另一巨头LG生活健康旗下核心品牌Whoo后，2016年品牌天猫旗舰店销售额1.55亿元，丽人接手后仅3年便迎来爆发：2019年8.7亿元，2020年22亿元，2021年25.6亿元。然而数据背后存在隐忧：</p><p><br /></p><p>2021年仅双11期间，Whoo后销售额约18亿人民币（天猫约13.5亿，抖音约4.5亿），同比增长61%。其中“天气丹水乳套装”售出88万余套，销售额超12亿元。在薇娅直播间，该爆品销量约35万件，销售额约5.6亿元。品牌在天猫全年销售额半数来自双11，爆品销售额约一半由薇娅贡献，绑定过深。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/934ab0b1-05ab-4773-a75e-0daa675b6aeb.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">韩妆回潮“整装”变“散装”</p><p><br /></p><p>进博会上，“韩国中小企业公团”参展，跟团企业数从去年的30多家增至80多家。其中多为尚未进入中国的美妆品牌，经过韩国政府筛选后随团参展。HA:F就是其中之一。</p><p><br /></p><p>王经纬是HA:F的中国总代，品牌销售底妆产品和抗衰护肤品。他对产品颇为自信：韩方老板是他赴韩留学时的同学，负责科研的是同学的韩国教授，最常用这款产品的是他皮肤有问题的老婆；上次来进博会从韩国带来的气垫产品，第一日就售罄，此次进博会产品同样热销，和他交流时，还有人在微信私信下单。</p><p><br /></p><p>但有次国内展会，这款气垫被行内人指出可能漏液，而该产品正是在国内生产的包材。他本人对国内工厂信任度整体不高。目前HA:F把绝大多数生产流程放在韩国。在他们看来，韩国工厂更精细，料体混合的控温控时更精准，玻璃瓶比在国内做的更平整。该专利成分过去只能在实验室生产，后续品牌与韩国工厂合作，才解决这一问题。</p><p><br /></p><p>HA:F的情况是韩妆回潮的缩影。据了解，韩国OEM、ODM业务的成熟，为部分由教授、医生、前韩妆大厂科研人员创办的品牌提供条件，故整体呈现分散化趋势。科研侧专业，但这类中小品牌进入中国的成本高。有品牌就表示想注册字母商标，结果被驳回；作为进口品牌，新成分备案要用两年、花费几十万元；升级新配方，产品还要重新备案。</p><p><br /></p><p>韩国政府称，希望将Olive Young打造成“容器型平台”，作为中小美妆企业的共同载体，通过集中参与，降低单一品牌入华成本。虽然Olive Young总体上对中国市场仍保持“我不就山”的态度，但在韩国本地，它还是拿出了匹配“山来就我”的服务。</p><p><br /></p><p>据悉，外籍消费者为Olive Young贡献了33%的销售额，2022年仅为2%。在明洞、圣水洞等旅游区，更可达80%以上，明洞Town店超95%。在这些旅游区，Olive Young还会设置品牌快闪店。李维斌称，这种快闪的作用类似面向C端的进博会或美博会，“消费者可能不认识这个品牌，但来到了这个空间，会接触到很多韩国的品牌。”</p><p><br /></p><p>也有部分品牌曾在中国销售，但一度进入调整期，2026年杀回战场。护肤品牌诞兴薇小鲸鱼（Dancing Whale）就是其中之一。品牌成立于2018年，韩国皮肤科院长参与研发，包装由韩国艺术家NOVO独家设计，明艳可爱。2021年，品牌入驻天猫旗舰店，曾被千万级博主“我是张凯毅”推荐。</p><p><br /></p><p>2025年，品牌曾出现乱价现象，严重到在2025年12月至2026年春节停售，砍掉部分批发渠道才得以解决。</p><p><br /></p><p>另一调整举措是，为提高动销，品牌在商超渠道上架了6片装面膜，日常售价49元，在胖东来、永辉等售价可低至35元。</p><p><br /></p><p>这也是本轮韩妆回潮的共性，绝大多为百元级的平价品牌。2026年再次登陆中国市场的韩妆，迎面撞上的就是大众价格带上“传统优势”的国货美妆品牌。双方的正面竞争才刚刚展开。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/931d9468-74b8-4d15-92a1-7c23d5fb933a.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-big-title" label="大标题">线上经营面临“流量围城”</p><p><br /></p><p>对手增加，营销环境也在变化。</p><p><br /></p><p>有韩妆的中国代理商称，看不上部分国货达人高佣金、低产品成本的行为。但在初入中国时，他们同样愿意给达人大额分成，“成本价也没问题”，只为打开市场。</p><p><br /></p><p>韩妆此番入华，绕不开线上渠道。进博会上，部分品牌开启店播，用大额优惠和大声叫卖，同时吸引线下逛展和线上看直播的观众。王经纬认为，韩国品牌也在布局直播带货，但不会“像街边卖大力丸”一样，用大额优惠、大量赠品等作为叫卖噱头，吸引顾客下单。</p><p><br /></p><p>他暂未组建自媒体团队，计划请有一定专业度和调性、粉丝粘性高的达人带货。但头部达人动辄十几万、几十万的坑位费，他们之前随同参加进博会的韩国品牌，少有能同意该条件的。此前在活动上接触的达人，他们认为影响力有限，始终未达成长期合作。</p><p><br /></p><p>这并非个例。回潮中国的头一年，韩妆在线上平台的渠道布局，尚在摸索行进。</p><p><br /></p><p>前几年就由中国团队接手线上运营的韩妆护发品牌麦娜姿，过去在韩国沙龙店使用，引入中国后配方基础不变，由广州工厂生产，品牌在线下几乎没有布局，主要靠达人带货或短视频挂车销售，达播主做纯佣。</p><p><br /></p><p>进博会上和麦娜姿内部人士聊起投流，对方抱怨今年投不动。双11尤甚，流量被超头部主播吸走，“投流白扔钱”，不如靠自然流，或靠达人的忠实粉丝、品牌的活跃用户转化。同时，有业内人士称，部分品牌会针对竞对卷佣金比例：竞对给45%，自己就给60%。为保持高佣金比例，部分同行宁愿做低成本高客单的品牌。</p><p><br /></p><p>亿邦动力统计，2026年在中国有深入动作的韩妆中：在内容侧，所有品牌均以官方账号的形式入驻小红书，有82%的品牌入驻抖音；在销售侧，94%的品牌入驻淘天，71%入驻小红书，76%入驻抖音。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/f6540792-68ab-46ce-95c7-1f1ed8799a97.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>然而深入了解其布局，就会发现，有的品牌虽有账号但内容长期停更，有的品牌开设旗舰店却已清空货架。如LILYEVE抖音仅1条内容、79个粉丝；丽驻兰在淘天仅有医疗器械海外旗舰店，无护肤相关门店；TIRTIR抖音、天猫均有海外旗舰店，但均无商品。可见2026年韩妆虽然大量回潮中国，但相当比例尚未确立线上经营的策略和决心。</p><p><br /></p><p>同时韩妆的传统竞争力——定位上的独特性也正在被抹平。</p><p><br /></p><p>早在1932年，尹独亭女士创办爱茉莉太平洋前身“昌盛商店”，当时主营产品之一是山茶花油。近百年后，山茶花作为化妆品原料IP在中国“遍地开花”：林清轩以山茶花油为核心产品，溪木源的山茶花系列，青蛙王子的山茶花儿童护肤品……LG生活健康和爱茉莉太平洋初入中国时，一个营销重点就是天然原料。而原料IP化现已是国内护肤品牌的常见叙事。</p><p><br /></p><p>李维斌介绍了韩妆四五年前的4个卖点，如今都成为国货的行业共识。纯净美妆，即精简、低刺激性配方，对应国货的“敏感肌护肤”；专利成分研发，在国内成分备案政策放开后，已不再是壁垒；医美概念，对应国内的“妆械结合”；PDRN成分，则已成为国内多家头部企业研究的热门成分。</p><p><br /></p><p>这一背景下，韩妆的另一传统特征——“产品即内容”，重要更加凸显。进博会上，爱茉莉展位，新品唇膏做得像软糖，新品气垫做得像耳机盒，护发精华做成滚珠。</p><p><br /></p><p>2008年，他们推出首款气垫产品。18年过去，他们把气垫做成了耳机盒。别具一格的料体质感、包材设计创新也许仍是差异化竞争的关键底牌。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 《复联5》的多元宇宙靠谱吗？现实里至少有4种，你想信哪个？</title>
+        <link>https://www.huxiu.com/article/4913989.html?f=rss</link>
+        <guid isPermaLink="false">28797c81ba8cae0951f7acf9bb1ea8b6c8e2915b76f4afd55e7813ee8f022660</guid>
+        <pubDate>Wed, 16 Dec 2026 16:19:50 +0800</pubDate>
+        <author>果壳</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：借《复联5》切入，系统梳理物理学中至少4种多重宇宙理论，并关联宇宙碰撞痕迹与冷斑观测证据，兼具科普深度与事实密度，有长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&amp;mid=2652386031&amp;idx=1&amp;sn=9106ef0e084dcbdc88817c29d81da5cf&amp;chksm=5c7f3f58a8a7876a8698d7751e32bd0f805854e01e3c998feab4aedeebab4df50eba48836a3a#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 果壳 </span></a><span class="text-remarks">，作者：Steed</span></p><p><br /></p><p>纽约的夜晚，高楼亮着灯，街上一切如常。唯一不对劲的是天上——那里凭空多出了两颗星球，一左一右悬在天际线上空，看得出，都是地球。</p><p><br /></p><p>这是《复仇者联盟5》给出的末日图景。3个宇宙正撞向彼此：X教授站在学院窗前，另一颗地球的蓝光裹着火焰迎面压来；神奇四侠身后的大屏上，3颗地球越靠越近，角落里一串数字不停地跳，像是倒计时。</p><p><br /></p><p>规矩是漫画早就定死的：撞击点永远是地球。不同宇宙的地球在彼此的天空里只能共存大约8小时，不想同归于尽，就得抢在归零前炸掉对方，同时让对方的整个宇宙跟着陪葬。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/6d018840-3dab-4a3c-94d1-ea5a9dd60a69.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">《复仇者联盟5》电影海报丨漫威</p><p><br /></p><p>听着很离谱？但“宇宙撞宇宙”这件事，物理学家还真认真算过。</p><p><br /></p><p>他们算出了撞击后会留下什么痕迹，还拿着卫星拍下的全天图，一块一块地排查。天上确实有一片说不清来历的冷斑，有人怀疑那就是另一个宇宙撞出来的。</p><p><br /></p><p>电影里叫多元宇宙，物理学里叫多重宇宙。至今一种都没有实锤，可从主流理论里推出来的版本，至少有4种。其中有的根本撞不到一起，有的撞法和电影完全两样，能像电影里那样迎面撞过来的，只有一种。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/0be16e04-1b11-40dc-98d7-6bb0b0de1bff.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">平行宇宙的艺术想象：一排相似又不同的地球，每一颗代表一个宇宙丨Lee Davy/ESO Supernova天文馆</p><p><br /></p><p class="text-big-title" label="大标题">《洛基》那种，根本撞不到一起</p><p><br /></p><p>有一种多重宇宙，漫威观众早就见过。电视剧《洛基》里动不动就分叉的时间线，物理学里还真有个对应的版本，出自量子力学。</p><p><br /></p><p>量子力学有个让物理学家头疼了100年的毛病。一个电子，没人测它的时候，可以同时待在好几个地方。这是实验反复证实过的。可你一去测量，它立马老老实实只出现在一处。</p><p><br /></p><p>其余那些位置上的它去哪了？教科书的回答是：一测量就没了。可为什么会这样，谁也说不清楚。</p><p><br /></p><p>1957年，美国普林斯顿大学的博士生休·埃弗雷特（Hugh Everett）给了个答案：其他位置上的电子根本没消失。电子在左边、在右边，两种结果都发生了，只是世界从这一刻起裂成了两个。一个世界里的你看到它在左边，另一个世界里的你看到它在右边，两个你都以为自己看到的就是全部。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/4c209757-9f33-4a0d-bc06-c967130f8be7.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">多世界诠释下的薛定谔的猫：测量那一刻世界一分为二，一个分支里猫活着，另一个里猫死了，此后再无交集丨Christian Schirm/Wikimedia Commons（CC0）</p><p><br /></p><p>照这个说法，世界每时每刻都在分叉，版本多到数不清，每个版本里都有一个你。另一个你也不在什么遥远的地方，就叠在你现在坐的位置上，只是谁也感觉不到谁。</p><p><br /></p><p>当然，这只是物理学家解释量子力学的一种方式，除了前面说的教科书版本，学界还有其他好几种说法。不过，认可埃弗雷特这套“多世界诠释”的人并不少：2025年一项有1100多名研究者作答的调查里，约15%的人选了它。</p><p><br /></p><p>只是，漫威的时间线分了叉还能串门、能打架，最后还能撞到一起；而埃弗雷特的世界一旦分开，就彻底断了联系，没有通道，连一句话都递不过去。</p><p><br /></p><p>照现实中的多世界理论，《复联5》里多元宇宙的碰撞压根不会发生。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/1cc51806-2b65-428f-8fba-5bfad4ee5210.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">生活里每个“二选一”都是一次分叉，多世界诠释的回答是：两个都选了，只是在不同的世界里丨Olena Shmahalo/Quanta Magazine</p><p><br /></p><p class="text-big-title" label="大标题">另一个你，永远见不着</p><p><br /></p><p>多世界撞不了，是因为分开之后就断了联系。另一种多重宇宙正相反：其他的世界和我们一直待在同一片空间，只是远得离谱。</p><p><br /></p><p>这个理论的前提很简单：空间无限大，且各处的物质分布得差不多。</p><p><br /></p><p>宇宙诞生到现在约138亿年，更远地方的光还没来得及跑到地球。所以我们能看到的，只是以自己为中心的一个大球，叫可观测宇宙。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/05652357-a469-43ed-b5a7-be3603e2ca08.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">可观测宇宙的对数尺度艺术图，太阳系在正中央。我们能看到的只是以自己为中心的一个球，球外的光还没来得及传过来丨Pablo Carlos Budassi/Wikimedia Commons（CC BY-SA 3.0）</p><p><br /></p><p>球外面还有多少空间？没人知道。</p><p><br /></p><p>如果空间真的无限大，怪事就来了。一片空间里能装的粒子是有限的，摆法再多也有个数。就像一副扑克牌，洗的次数够多，早晚会洗出一模一样的顺序。空间无限延伸下去，必然有一片区域，里面的粒子和我们这片摆得分毫不差。</p><p><br /></p><p>那里有一个地球，地球上有另一个你，也正在读一篇一字不差的文章。</p><p><br /></p><p>美国麻省理工学院的物理学家马克斯·泰格马克（Max Tegmark）算过，离你最近的另一个你有多远。用米作单位的话，大约是1后面跟着10²⁸个零。作为对比，整个可观测宇宙的直径用米来写，也只是个27位数。</p><p><br /></p><p>那个你和我们确实在同一个空间里，可宇宙一直在膨胀，两边越离越远。别说像电影里那样挂在纽约天上撞过来，那个地球连一束光都传不到你眼前。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/84a6d00d-60b5-4d54-92ec-de22c359dda1.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">韦布望远镜第一张深场图，最远的光走了130多亿年，差不多是我们视野的尽头。另一个你，远在我们视野尽头之外丨NASA,ESA,CSA,STScI</p><p><br /></p><p class="text-big-title" label="大标题">我们的宇宙，可能是撞出来的</p><p><br /></p><p>第三种多重宇宙总算能撞了，只是撞法和电影完全两样。</p><p><br /></p><p>一只蚂蚁在纸上爬。它只知道前后左右，全部的世界就是这张纸，不知道纸的上方还有地方。</p><p><br /></p><p>有一派物理学家认为，我们的处境和这只蚂蚁差不多。我们的整个宇宙，所有的星系、所有的光，都困在一张“膜”上，出不去。膜的外面还有空间，只是伸向一个我们感觉不到的方向。这个想法来自弦论，一种想把所有基本力统一起来的理论。</p><p><br /></p><p>纸可以不止一张。我们这张膜的旁边，可能还悬着另一张，就像蚂蚁头顶上还有一张纸，只是它永远看不见。</p><p><br /></p><p>2001年，美国普林斯顿大学的物理学家保罗·斯坦哈特（Paul Steinhardt）等人提出：这两张膜撞过，就像两页纸啪地合在一起，撞出来的巨大能量，变成了宇宙里所有的光和物质。</p><p><br /></p><p>那一撞，就是138亿年前的宇宙大爆炸。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/5cdc77ec-95b4-4a5d-925e-8eaa0a4da46f.gif" /></p><p class="text-img-note" label="图片备注">NASA动画演示膜宇宙：每一张薄板是一个宇宙，漂在更高维的空间里，两张膜相撞的地方迸出强光丨NASA/Goddard SVS</p><p><br /></p><p>电影里，宇宙相撞是末日。在这个模型里，宇宙相撞是创世，没有那一撞，就没有我们。</p><p><br /></p><p>事情还没完。按斯坦哈特他们后来的计算，两张膜撞完会弹开，弹开之后又会被慢慢拉回来，再撞。大约每1万亿年撞一回。</p><p><br /></p><p>我们的宇宙才138亿岁，离下一撞还远得很。可真到了那一天，这张膜上的一切都会被烧个干净，新一轮大爆炸重新开张。上一撞撞出了我们的宇宙，下一撞抹掉的，也是我们的宇宙。</p><p><br /></p><p>只是这场末日和电影里的不是一回事。蚂蚁看不见头顶那张纸，我们也看不见对面那张膜，天上不会出现另一个地球，也没有任何东西朝你飞过来。</p><p><br /></p><p>到了那一刻，是你身边的每一寸空间同时烧起来。屋子里，地球和月亮之间，星系和星系之间，所有地方在同一瞬间被滚烫的光填满，和138亿年前一模一样。大爆炸从来不是在某个地方炸开的，它是在所有地方一起发生的。</p><p><br /></p><p>这个模型在宇宙学界属于少数派，信的人不多。</p><p><br /></p><p class="text-big-title" label="大标题">每个气泡都是一个宇宙</p><p><br /></p><p>最后一种，才是别的宇宙真的朝你撞过来。它出自如今宇宙学的主流理论：暴胀。</p><p><br /></p><p>上世纪80年代初，美国物理学家阿兰·古斯（Alan Guth）提出，宇宙刚出生的那一瞬间，曾经疯了一样地胀大过一阵。这就是暴胀。今天的宇宙不管朝哪个方向看，都差不多，靠的就是当初这一胀，把一切都抹匀了。</p><p><br /></p><p>麻烦在于，后来几位物理学家发现，这种疯长一旦开了头，就没法在所有地方一起刹住。大部分空间还在继续疯长，只有零零星星几处，疯长停了下来。</p><p><br /></p><p>停下来的每一处，就成了一个宇宙。我们住在其中一个里。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/0613edf9-433d-4fec-9619-84f416341791.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">泡泡宇宙艺术想象图：我们的宇宙只是其中一个泡泡，别的泡泡里物理规律可能完全不同丨NASA/JPL-Caltech/R.Hurt(IPAC)</p><p><br /></p><p>整个场面像一锅烧开的水。水一直在滚，气泡不停地往外冒，每个气泡都是一个宇宙。所以这种多重宇宙也叫泡泡宇宙。</p><p><br /></p><p>每个泡泡里的物理规律还可能不一样。这个泡泡里引力强一点，那个泡泡里电子重一点，有的泡泡里可能连原子都凑不出来。这样的搭配一共有多少种？有物理学家估算过，大约有10⁵⁰⁰种。而整个可观测宇宙里的原子，一个一个全数完，也才10⁸⁰个左右。</p><p><br /></p><p>泡泡会长大。挨得近的两个，长着长着就可能碰到一起。</p><p><br /></p><p>这下就和《复联5》对上了：另一个宇宙，带着另一套物理规律，迎面撞过来。美国纽约大学的几位物理学家专门算过这种碰撞，论文标题就叫《当世界相撞》。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/420f7bf9-b993-4574-8710-5f4bea6c25d9.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">泡泡会长大，挨得近的就会撞上，泡壁相交处就是物理学家计算「宇宙碰撞」的地方丨Olena Shmahalo/Quanta Magazine</p><p><br /></p><p>按他们的计算，要是真撞过，天上会留下印子。</p><p><br /></p><p class="text-big-title" label="大标题">天上有块“淤青”</p><p><br /></p><p>宇宙还很年轻的时候，如果被旁边的泡泡蹭过一下，宇宙照样可以长到今天，只是身上会留个印子。</p><p><br /></p><p>印子可能留在一张照片上。宇宙诞生约38万年后，放出了第一批光。这批光一直飞到今天，布满整个天空，天文学家用卫星把它拍了下来，叫宇宙微波背景。它相当于宇宙婴儿时期的一张全身照。</p><p><br /></p><p>这张照片上各处几乎一模一样。可要是当年被别的泡泡蹭过，照片上就会多出一个圆盘状的斑，里面的冷热和周围略有不同。</p><p><br /></p><p>2010年，英国伦敦大学学院的斯蒂芬·菲尼（Stephen Feeney）、希兰亚·佩里斯（Hiranya Peiris）等几位宇宙学家写了一套程序，把整张照片筛了一遍，挑出了4处可疑的地方。</p><p><br /></p><p>其中一处，天文学家早就认识。它在波江座方向，宽度相当于20个满月并排，比周围冷了一点点，外面还套着一圈偏热的环，人称冷斑。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/3276a619-2be1-4a34-8367-13cf6a649868.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">宇宙微波背景中的冷斑，位于波江座方向，宽约20个满月丨ESA and Durham University</p><p><br /></p><p>关于它，原本有个顺理成章的解释：那个方向上正好有一大片空荡荡的区域，星系特别少，光从中间穿过时损失了一点能量，看上去就冷了。</p><p><br /></p><p>2017年，英国杜伦大学天文学家汤姆·尚克斯（Tom Shanks）的团队去查了。他们测了那个方向上约7000个星系，没找到够大的空洞。照他们的估算，没有空洞的话，冷斑纯属巧合的概率只有1/50左右。</p><p><br /></p><p>尚克斯说，如果它不是巧合，最让人兴奋的解释就是：我们的宇宙，被另一个泡泡宇宙撞过。“淤青”这个外号，就是这么来的。</p><p><br /></p><p>2021年，另一个团队换了种办法再查，发现那里确实有一大片空洞，可只够解释冷斑降温的10%到20%。剩下的大半是怎么来的，到今天也没人说得清。</p><p><br /></p><p>冷斑是被另一个宇宙撞出来的，眼下只是一种猜测，大多数天文学家并不这么看。可这么多年过去了，这块“淤青”的嫌疑一直没洗掉。</p><p><br /></p><p class="text-big-title" label="大标题">真撞上了，没有预告</p><p><br /></p><p>蹭一下，留个印子。要是迎面撞个正着呢？</p><p><br /></p><p>还是那样一个夜晚。高楼亮着灯，街上一切如常。这一回，天上也一切如常，没有多出来的地球，没有倒计时。</p><p><br /></p><p>你在路口等红灯，低头回一条消息。</p><p><br /></p><p>没有巨响，没有闪光，没有人来得及抬头。上一刻世界还在，下一刻，你、你脚下的街、头顶的星星，一起没了。从头到尾，你什么都不会看见。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/2d4d34c1-f246-4d79-bbf1-39ff58824fbd.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">真空衰变示意插画：另一套物理规律扫过的地方，原子抱不成团，连一杯茶也就地散架丨Nico Roper/Quanta Magazine</p><p><br /></p><p>最坏的情况下，撞过来的是一堵墙。两个泡泡撞上的地方，这边是我们的物理规律，那边是另一套，中间那道分界以接近光速朝这边推。</p><p><br /></p><p>人能看见东西，是因为它发出的光先到了眼里。可这堵墙跑得几乎和光一样快，光到的时候，墙也到了。</p><p><br /></p><p>漫画里好歹留了8小时，物理学1秒都不会给。</p><p><br /></p><p>墙扫过的地方，一切都得按另一套规律来，你身上的原子还能不能抱成团，都不好说。有几位物理学家专门研究过这种墙，论文标题叫《末日的信号》。</p><p><br /></p><p>就算退一步，真像电影里那样，另外两颗地球先挂上了天，你也没法站着看。</p><p><br /></p><p>月球在38万千米外，就能把海水拉出潮汐。头顶这两颗地球，每一颗的质量都是月球的81倍，又近到能看清上面的云。最先有动静的是海，海水朝着它们高高隆起，扑上岸。接着是脚下的地，开始晃。然后是火山。那两颗地球还隔着老远，地面上已经站不住人了。</p><p><br /></p><p>《复联5》里的英雄还能站在窗前抬头看天，已经是编剧手下留情了。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/128bd602-08cf-406e-adef-59a3bfcb6bbc.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">系外行星LP 791-18 d想象图：邻近的大行星反复用潮汐揉它，揉出遍地火山。天上要是真挂着两颗地球，被揉的就是我们脚下这颗丨NASA Goddard/Chris Smith(KBRwyle)</p><p><br /></p><p class="text-big-title" label="大标题">多元宇宙大拼盘</p><p><br /></p><p>说到底，没有人见过别的宇宙。这4种多重宇宙都只是理论，没有一种拿得出实锤。</p><p><br /></p><p>为这个，物理学界吵了几十年。一派说，看不见、摸不着、没法检验的东西，压根不该算科学。另一派说，一套理论用不着每句话都能检验，只要有一处能拿去和观测对账，就算数。两边谁也没说服谁。</p><p><br /></p><p>物理学家还在吵，漫威已经把它拍成了电影。回头再看《复联5》，会发现漫威的多元宇宙是拼出来的。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/3d9ad646-f4b7-461f-be87-ed0d938df429.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">如果宇宙真像扭蛋一样多，轮到你挑的时候，凭什么选？丨Kouzou Sakai for Quanta Magazine</p><p><br /></p><p>时间线会分叉，每条线上都有另一个自己，这像量子力学那一种。可量子力学的世界分开就断了联系，漫威的却能串门。</p><p><br /></p><p>别的宇宙里也有一颗地球，这像空间无限大那一种。可那颗地球远在天边之外，漫威的却能挂到纽约上空。</p><p><br /></p><p>宇宙和宇宙会迎面相撞，这像泡泡宇宙。可泡泡撞过来1秒都不给，漫威给了8小时。</p><p><br /></p><p>几处改动，为的是同一个目的：让几个世界的人见得着面，看得见对方，还有时间犹豫。</p><p><br /></p><p>因为漫威要拍的是一道选择题：想活，就得毁掉别人的世界。为了这碟醋，它包了一顿多元宇宙那么大的饺子。</p><p><br /></p><p>物理学里的多重宇宙，撞不上的不用选，撞得上的来不及选。真实的宇宙哪天要是收场，不会通知谁，也不会问谁的意见。</p><p><br /></p><p>电影不一样。它把另外两颗地球挂到你头顶，给你8小时，让你自己决定。那两颗地球上也住着几十亿人，按漫威的设定，那里也有另一个你。毁掉它们，你的世界就能活。</p><p><br /></p><p>8小时，你怎么选？</p><p><br /></p><p>参考文献</p><p><br /></p><p>[1]Everett H."Relative State" Formulation of Quantum Mechanics.Reviews of Modern Physics,1957,29(3):454–462.</p><p><br /></p><p>[2]Gibney E.What does quantum mechanics say about reality?Nature,2025,643:1175–1179.</p><p><br /></p><p>[3]Tegmark M.Parallel Universes.Scientific American,2003,288(5):40–51.</p><p><br /></p><p>[4]Khoury J,Ovrut B A,Steinhardt P J,Turok N.Ekpyrotic universe:Colliding branes and the origin of the hot big bang.Physical Review D,2001,64(12):123522.</p><p><br /></p><p>[5]Steinhardt P J,Turok N.A cyclic model of the universe.Science,2002,296(5572):1436–1439.</p><p><br /></p><p>[6]Guth A H.Inflationary universe:A possible solution to the horizon and flatness problems.Physical Review D,1981,23(2):347–356.</p><p><br /></p><p>[7]Chang S,Kleban M,Levi T S.When worlds collide.Journal of Cosmology and Astroparticle Physics,2008(04):034.</p><p><br /></p><p>[8]Feeney S M,Johnson M C,Mortlock D J,Peiris H V.First observational tests of eternal inflation:Analysis methods and WMAP 7-year results.Physical Review D,2011,84:043507.</p><p><br /></p><p>[9]Mackenzie R,Shanks T,Bremer M N,et al.Evidence against a supervoid causing the CMB Cold Spot.Monthly Notices of the Royal Astronomical Society,2017,470(2):2328–2338.</p><p><br /></p><p>[10]Kovács A,Jeffrey N,Gatti M,et al.The DES view of the Eridanus supervoid and the CMB cold spot.Monthly Notices of the Royal Astronomical Society,2022,510(1):216–229.</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.0分] 摩尔线程不必成为英伟达</title>
+        <link>https://www.huxiu.com/article/4913999.html?f=rss</link>
+        <guid isPermaLink="false">a84e16eb8c974d670219dc71c2bf01ff67b0cf5570e20f51f21d6eabbd686eaa</guid>
+        <pubDate>Wed, 16 Dec 2026 16:51:39 +0800</pubDate>
+        <author>半镜</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.0 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以2万卡交付为切口，追问国产GPU商业化真问题：收入增长与现金流承压、客户持续采购意愿、与英伟达使用成本对比，超越数字播报，具产业分析深度。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/upeZEaVBekjLOkkOiyvQtg" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 半镜 </span></a><span class="text-remarks">，作者：怀景明</span></p><p><br /></p><p>国产算力的生意，靠客户用出来。</p><p><br /></p><p>12月6日晚，摩尔线程披露了一项新的业务进展：面向同一个智算集群的2万张MTT S5000全功能GPU（图形处理器）已全部完成交付。根据终端客户反馈，集群已经全部上架、点亮，接下来将主要用于大模型训练，也可支持推理任务。</p><p><br /></p><p>这一次，集群由终端客户主导建设，摩尔线程通过整机厂商和经销渠道供货，主要负责GPU产品供应。这是摩尔线程迄今在单个智算集群项目中规模最大的一次批量交付。</p><p><br /></p><p>对一家上市不久的国产GPU公司来说，同一个项目累计交付这么多卡，显然是件好事。此前摩尔线程已经在万卡集群建设上积累了一些经验，2万卡外部项目的交付，又把这种能力往商业化推进了一步。</p><p><br /></p><p>不过，客户已经买到卡，和客户用这些卡稳定地完成大模型训练，还有一段距离。英伟达多年积累的技术、软件和客户服务能力，也会在这段距离中体现出来。</p><p><br /></p><p>摩尔线程的生意已经开始上量。接下来，客户会不会继续买，卖卡能赚多少钱，与英伟达相比使用成本有没有优势，这些问题比2万这个数字本身更值得关注。</p><p><br /></p><p class="text-big-title" label="大标题">收入涨了三倍多，</p><p><br /></p><p class="text-big-title" label="大标题">现金流为何还在承压？</p><p><br /></p><p>2万张卡到底值多少钱？摩尔线程并未公布此次项目的合同金额、具体成交单价，也没有披露相关收入分别在哪些季度确认。项目累计交付的数量已经确定，实际给公司带来多少收入，还要等后续财报。</p><p><br /></p><p>但从此前的业绩来看，摩尔线程已经度过了收入规模只有几亿元的阶段。</p><p><br /></p><p>2025年，摩尔线程全年营业收入为15.05亿元。到了2026年第三季度，单季收入就达到了15.52亿元，超过去年全年，同比增长约17.7倍，环比增长55.4%。今年前三季度，公司累计实现营收32.89亿元，同比增长319.15%。</p><p><br /></p><p>更值得注意的是盈利的变化。第三季度，摩尔线程归母净利润为4926万元，扣除非经常性损益后的归母净利润约2007万元，首次实现单季度扣非盈利。</p><p><br /></p><p>过去，收入规模偏小是摩尔线程长期亏损的一个重要原因。芯片架构、软件平台都需要持续投入，即便销量不大，研发人员、开发工具和技术支持等费用也很难随之降下来。现在产品销售规模扩大，研发费用可以由更多收入来分摊。</p><p><br /></p><p>这在财报里已经有所体现。前三季度，摩尔线程研发投入13.40亿元，同比增长55.72%，研发投入占收入的比例却从去年同期的约109.7%降到了40.75%。按财报数据计算，同期毛利润也从约4.85亿元增加到17.66亿元。</p><p><br /></p><p>单季盈利值得关注，不过利润空间仍然比较薄。第三季度扣非净利率只有约1.3%；前三季度归母净利润虽然达到3769.73万元，扣非净利润仍亏损1.31亿元。政府补助及金融资产相关收益等非经常性损益，对前三季度的利润贡献较大。</p><p><br /></p><p>毛利率也在下降。今年前三季度综合毛利率约53.71%，比去年同期低了8.16个百分点。未来的收入增长能在多大程度上转化为利润，还要看产品组合、销售价格以及供应链成本的变化。</p><p><br /></p><p>摩尔线程眼下还有一笔更难算的账：备货需要占用大量现金。</p><p><br /></p><p>截至9月末，公司存货33.63亿元，去年底为13.32亿元；预付款项由17.82亿元增加至25.99亿元。存货和预付款项合计约59.61亿元，接近前三季度营业收入的1.8倍。同期经营活动现金净流出33.09亿元。</p><p><br /></p><p>公司在三季报中解释，为满足市场需求、保障供应链稳定，扩大了生产规模，并增加了备货及采购支出。</p><p><br /></p><p>芯片企业从采购晶圆、组织封装测试到交付产品，需要提前投入资金。客户的货款又有自己的结算周期，销量增长越快，短期需要垫付的钱可能越多。摩尔线程9月底应收账款约9.94亿元，去年底约4.34亿元，也反映出业务扩张带来的资金占用。</p><p><br /></p><p>如果存货能够顺利转化为销售，客户也能按期付款，前期备货投入就有机会逐步转化为现金流。反过来，如果需求不及预期，或者产品更新换代加快，库存也会带来减值风险。</p><p><br /></p><p>所以，2万卡项目完成交付之后，接下来的财报尤其值得看。除了收入能增长多少，还要关注毛利率是否企稳、扣非盈利能否延续，以及经营现金流有没有改善。</p><p><br /></p><p class="text-big-title" label="大标题">2万张国产GPU，</p><p><br /></p><p class="text-big-title" label="大标题">能顶多少张英伟达？</p><p><br /></p><p>摩尔线程此前已在大规模集群上进行过不少技术探索。2025年年报显示，公司基于MTT S5000搭建的夸娥万卡级集群已完成部署并上线服务。此次2万卡项目由外部客户主导建设，对摩尔线程的产品供应、适配以及交付能力提出了更高要求。</p><p><br /></p><p>单卡性能仍然是客户选择芯片的基础。MTT S5000是摩尔线程基于第四代平湖架构推出的旗舰智算卡，支持大模型训练、推理等任务。根据公司披露，单卡FP8（8位浮点）稠密理论算力最高约1000 TFLOPS，每秒可进行约一千万亿次浮点运算。</p><p><br /></p><p>按照同样的稠密计算口径，英伟达H200 SXM版的FP8理论算力约1979 TFLOPS，接近S5000的两倍。英伟达HGX B200的8卡平台FP8/FP6稠密理论算力约36 PFLOPS，折算下来，单卡约为S5000的4.5倍。新一代Rubin GPU公开规格中的单卡FP8/FP6训练稠密算力则达到17.5 PFLOPS（每秒千万亿次浮点运算）。</p><p><br /></p><p>显存也是一项重要差距。S5000的显存为80GB、显存带宽为1.6TB/s，H200分别为141GB和4.8TB/s，B200的单卡显存为180GB，显存带宽最高可达8TB/s。显存更大，单张卡能装下更多模型数据，显存带宽更高，也有利于加快数据读取。卡间互联方面，S5000公布的带宽为784GB/s，与H200 SXM版的900GB/s相对接近，但实际通信效率还取决于网络拓扑和软件优化。</p><p><br /></p><p>这些都是厂商公布的规格。具体到一次大模型训练，模型结构、计算精度、软件优化和通信效率都会影响实际速度。理论算力的倍数，只能作为比较的起点。</p><p><br /></p><p>假如客户原本需要1万张H200，按照两款芯片的FP8理论算力粗略换算，约2万张S5000就可以提供相近的峰值算力。这个计算看上去很简单，但实际部署中，多出来的1万张卡通常需要更多的服务器和网络设备，也会增加机房空间、供电、散热以及运维压力。跨卡交换数据的时间，也会影响训练效率。</p><p><br /></p><p>即使只算GPU采购成本，在这一假设下，S5000的单价也需要低于H200的一半，才有采购金额上的优势。至于算上其他设备、用电和人力之后哪套方案更便宜，就需要客户根据实际运行情况重新计算。</p><p><br /></p><p>目前，公开资料还不足以得出两款产品的实际训练成本对比结果。两家厂商的交易价格会因采购规模、渠道等因素而变动，集群测试条件也各有不同。</p><p><br /></p><p>摩尔线程此前披露过一些集群运行数据。根据2025年年报，夸娥万卡级集群在密集型大模型训练中的模型算力利用率达到60%，在混合专家模型训练中达到40%，有效训练时间占比超过90%，训练线性扩展效率达到95%。这些指标反映了公司在集群优化上的进展，但属于此前项目的披露数据，此次2万卡集群的实际训练效率和长期稳定性尚未公开。</p><p><br /></p><p>对客户而言，采购国产GPU还有供应稳定、自主可控等方面的考虑。尤其是先进算力采购受到限制的情况下，能够按期交付、有技术支持、能稳定运行的国产产品，本身就有市场价值。摩尔线程有机会在现有技术水平下扩大销售规模，前提是客户能够用这些卡完成自己的业务任务，并且愿意为此持续付费。</p><p><br /></p><p class="text-big-title" label="大标题">英伟达最难追的，</p><p><br /></p><p class="text-big-title" label="大标题">还是软件和客户</p><p><br /></p><p>单卡算力的差距可以随着芯片迭代逐步缩小。相比硬件，英伟达在软件上的积累可能更难追赶。</p><p><br /></p><p>英伟达2006年推出CUDA（统一计算设备架构），如今大量人工智能开发工具、计算库和模型训练程序都围绕这套体系运行。客户换用其他厂商的GPU，往往还要考虑原有程序能否兼容、模型训练是否需要重新调试，以及出了问题有没有成熟的解决方案。</p><p><br /></p><p>这些工作也会产生费用。企业的研发团队如果需要花几个月时间完成迁移，或者模型训练经常因为软件问题中断，原本节省下来的部分硬件成本就可能被抵消。</p><p><br /></p><p>摩尔线程正在通过自研的MUSA（统一系统架构）计算平台解决这些问题。公司已适配PyTorch等主流人工智能开发框架，并在大模型训练和推理方面持续完善软件工具。对于开发人员来说，原有代码能否以较少的改动迁移过来，遇到问题能否迅速解决，比支持多少个软件版本更实际。</p><p><br /></p><p>在一些项目上，摩尔线程已经有了具体的训练案例。公司2026年半年报披露，有合作伙伴使用S5000集群完整训练了一个总参数规模达2360亿的混合专家基础模型；北京智源人工智能研究院也与摩尔线程合作，在S5000集群上完成了具身智能模型RoboBrain2.5的全流程训练。</p><p><br /></p><p>这些案例的价值在于，芯片已经进入实际模型研发流程。随着类似项目增加，软硬件适配和故障处理经验也可以逐渐积累。不过，公开资料尚未给出这些项目与英伟达同类方案在训练耗时、能耗和总成本上的完整对比。</p><p><br /></p><p>摩尔线程还在推进下一代产品。根据公司2025年年报，花港架构是继平湖之后的第五代自主芯片架构，公司规划了面向人工智能训练和推理的华山芯片，以及侧重高性能图形渲染的庐山芯片。</p><p><br /></p><p>12月1日，董事长张建中在投资者交流活动上表示，预计年内推出基于花港架构的全功能GPU产品。具体产品规格、量产和交付进度，还要看公司后续披露。英伟达也在持续更新产品，摩尔线程的追赶过程会伴随长期的研发投入。</p><p><br /></p><p>对于现阶段的摩尔线程来说，在国内积累一批愿意长期采购的客户，比在所有性能指标上赶平英伟达更迫切。科研机构、大模型公司、云服务商对算力的要求各有不同，国产GPU可以在适合自己的场景里逐步扩大应用范围。</p><p><br /></p><p>2万卡项目已经完成交付，摩尔线程现在需要拿出更多实际运行的结果。如果这批芯片能够长时间稳定工作，客户后续还有扩容和采购需求，同时公司的利润和现金流能够改善，这次交付的商业意义就会更加清楚。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.2分] 多智能体的可追溯性悖论：越专业，越不敢签字</title>
+        <link>https://www.huxiu.com/article/4914002.html?f=rss</link>
+        <guid isPermaLink="false">1f82aa61c10f80b3def9495175281a417270cef8b7b9a2d17f98ac0c1cba031c</guid>
+        <pubDate>Wed, 16 Dec 2026 16:54:48 +0800</pubDate>
+        <author>独雕寒江雪</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.2 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：文章直击多智能体在严肃场景中的可追溯性悖论，基于真实测评数据揭示分工越细越难担责的核心矛盾，对AI落地投研等高风险领域有长期警示价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/oTl7OVhjFU9BgGyD4ihk5g" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 独雕寒江雪 </span></a><span class="text-remarks">，作者：独雕寒江雪</span></p><p><br /></p><p>“单模型不够，就上多智能体”——这几乎是当下AI落地严肃场景的条件反射。逻辑听起来无懈可击：让一组分工明确的Agent各管一段、互相校验，总比一个模型单打独斗稳。</p><p><br /></p><p>但现实并没有这么乐观。在近期的多轮真实任务测评里，投研Agent的表现并不好看：多家原厂模型、数十遍测试，相当比例的报告没能通过“可交付”的检验——数字错漏、事实编造、把“未定”写成“已定”，几乎成了通病。</p><p><br /></p><p>真正值得追问的，不是“多智能体能不能算得更全”，而是一个更少人问的问题：分工越细、链路越长，这份报告还能不能追溯、敢不敢签字？</p><p><br /></p><p>答案可能反直觉——多智能体治好了“算不全”，却让“敢签字”变得更难。它不是银弹，在要担责的严肃场景里，它甚至可能是反方向的力。</p><p><br /></p><p class="text-big-title" label="大标题">一、先给公道：多智能体确实治好了一半的病</p><p><br /></p><p>多智能体不是伪命题。有一类问题的病根就是“复杂度过载”，而分工恰好对症。</p><p><br /></p><p>单个模型啃一百页材料，注意力会随长度稀释，尾部读不全、前后对不上；让它又做纪要、又答问题、又给建议，也容易顾此失彼。拆成几个Agent各读一段、各司其职，再让一个唱多、一个唱空做对抗式辩论，确实能缓解“读不全、偏一头”。这类问题——凡病根在“一件事太复杂、塞给一个脑子扛不住”的——分工是有效的工程解，能把一大截“工程范畴”的毛病往前推。</p><p><br /></p><p>承认这一点，后面的转折才不虚伪。</p><p><br /></p><p class="text-big-title" label="大标题">二、但红线的病根，分工分不掉</p><p><br /></p><p>投研、审计、诊断这类场景最要命的错，不是“过载”，是“失真”：把1.12亿写成11.2亿、把“未量产”写成“已量产”、把一家客户的结论安到两家头上。</p><p><br /></p><p>这类错，分工是无能为力的。如果你的识别层把水印盖住的数字读错了，那分十个Agent，也只是“十个Agent分工明确地一起看错”；如果“凭记忆自信地编造”是模型生成的底层倾向，那多智能体不会让模型变诚实，只会把幻觉分散到更多环节——原来一个Agent编，现在三个Agent各编各的。</p><p><br /></p><p>更麻烦的是，失真里最危险的那类——以偏概全、把局部当全局——恰恰是分工的天敌。每个Agent只看自己那一摊局部，天然更容易把局部结论当成全局事实。分工治的是“过载”，治不了“失真”；而严格场景里的红线，多半长在“失真”这一侧。</p><p><br /></p><p class="text-big-title" label="大标题">三、更要命的：多智能体新增了三种病</p><p><br /></p><p>这才是真正被忽略的地方。多智能体不仅没根治失真，还额外添了三种病，而且每一种都精准地打在“敢不敢签字”的命门上。</p><p><br /></p><p>第一种，误差级联。学术界已经把这件事研究得很透。多智能体是流水线：A提取的事实喂给B，B的推断喂给C。上游一个细微错误，会沿自然语言上下文“静默传播”，到下游才暴露。一项针对真实生产环境121条故障轨迹的研究（TraJudger，ATC 2026）发现，45.5%的案例存在至少3步的错误传播链；当轨迹超过10步，最先进的“AI判官”定位根因的准确率会从0.67骤降到0.39。另一项研究（REPA/ErrPropBench）量化得更直白：同一个错误若被喂给共享输入的多个Agent（常见错误暴露），系统准确率会掉16到27个百分点；而只在一个节点引入的局部错误，只掉2到4个百分点。</p><p><br /></p><p>这意味着——多智能体会产出一种单模型产不出的东西：一份内部高度自洽、却整体建立在错数之上的报告。它比单模型更隐蔽、更危险，因为它看起来更专业、更经得起粗看。</p><p><br /></p><p>第二种，口径打架，裁决权又甩回人。三个Agent给出三个估值，听谁的？再加一个“裁判Agent”，就多一层可能出错；而且裁判本身也可能被上游的错误前提带偏。矛盾并没有消失，只是从“模型内部”搬到了“Agent之间”。</p><p><br /></p><p>第三种，也是签字的命门——可追溯性崩塌。签字要的不是“答案对”，是“追得到人”。可多智能体恰恰把可追溯性搞模糊了。单项研究（TraceElephant/Who&amp;When）指出，在约21%的故障里，如果只看Agent的输出、看不到它当时收到的输入，根本无法可靠归因——因为Agent答错，可能不是它自己推理错，而是上游喂给它的信息本来就错。有研究审计了上万token的失败轨迹后直言：多智能体的“责任边界模糊”，你很难说清一个失败到底是某个Agent能力不行，还是编排者给了它错误的指令。</p><p><br /></p><p>一句话：单模型写一版，你要查“这句话哪来的”相对直接；多智能体链路里，一句话可能经过提取、加工、汇总、润色四道手，想追溯“到底是谁、在哪一步把1.12亿写成了11.2亿”变得困难得多。责任链越长，越没法签字。</p><p><br /></p><p class="text-big-title" label="大标题">四、美国一线机构已经在替这个悖论买单</p><p><br /></p><p>这不是理论推演。华尔街最激进的几家公司，正在用真金白银的架构选择，替这个悖论投票——它们不约而同地把AI锁在“出草稿+做核验”，把签字、裁决、担责牢牢攥在人手里。</p><p><br /></p><p>五大行的分工高度一致：AI出初稿，人做“签收”。摩根大通的LLM Suite、高盛的GS AI Assistant、摩根士丹利、花旗、美银，都已把自研AI助手铺到全行。但五家对junior银行家工作变化的描述几乎同出一辙：研究笔记、可比公司名单、pitch页的“第一版”现在常由机器生成，而分析师真正要干的，变成了两件事——提出那个能生成它的指令（request），和签下那句放行它的核验（sign-off）。高盛已经开始在Anthropic的Claude上搭Agent，做交易会计和客户尽调，但定位始终是“辅助人”，不是“替人签字”。</p><p><br /></p><p>PE和VC把界限划得更直白。一家服务私募股权的AI工具把话说得很清楚：AI能在合同里找条款、对账、分析客户集中度、翻查数据室，每条发现都附上原文出处——但“某个发现是否重大，由交易团队决定，AI不决定”；AI替代的是铺财务模型、读CIM摘要、排版这些活，替代不了“对推荐意见的问责”。VC圈的讨论更透彻：把“研究生产、投资判断、机构问责”拆成三种不同的工作，AI能接第一种、辅助第二种，但无法承接第三种——受托责任（fiduciary accountability）。一个模型能产出推荐，却“不独立承担附着在这笔投资上的声誉、法律、关系和财务后果”。</p><p><br /></p><p>对冲基金甚至把“权力在模型之外”写成了架构铁律。一个开源的对冲基金Agent评测项目，把“AI能安全做什么、什么必须留给代码或人”做成了硬规则：Agent只能起草，不能定仓位、不能批准、不能记账；仓位来自公式、限额来自人写的策略文件、批准来自人的commit；每一条检查“只能缩小、叫停或升级一笔交易，没有任何一条能凭空造出一笔或把仓位调大”。它甚至特意只用一个Agent而非两个“批评Agent”——因为第二个Agent共享同一套上下文，会被同一个看似合理的论点一起骗过。这几乎是对“多智能体误差级联”的镜像印证。</p><p><br /></p><p>最典型的是那份SpaceX 411页IPO招股书的AI尽调实验。生成第一版投资备忘录花了约2小时，而判断这份备忘录到底能不能信，花了约5小时——这个2:5的比例，才是整个实验最重要的发现。复盘下来，真正的问题极少是“AI漏了事实”，而是“AI过度自信、暗示了证据支撑不了的精确、把不确定性藏了起来”。实验还发现一个和“多智能体偏误”完全对应的现象：当把审阅拆成多个专家流（法证会计、风险、治理、外部研究），且每个审阅者都被设定为“找问题”，结果整份报告系统性偏负面——不是因为公司真有那么多问题，而是“偏误嵌进了工作流本身”。</p><p><br /></p><p>把这些摆在一起，结论就很硬了：最懂行的机构，恰恰是把AI按得最死的机构。它们不是不信任AI的能力，是太清楚“算得准”和“敢签字”之间隔着一道鸿沟——所以宁可花5小时去核验2小时的产出，宁可把权力写死在模型之外，宁可只用一个Agent也不赌多Agent的“集体智慧”。它们花的这些额外的钱，本质都是在为那道“责任门槛”买单。而监管也没闲着：SEC已经就“AI washing”（谎称用了AI或夸大AI能力）开出过罚单，还有案子直指“声称全自动、实则大量靠人工输入”——在一个签字要担责的世界里，把功劳归给AI是要被罚的，把责任推给AI更是不可能的。</p><p><br /></p><p class="text-big-title" label="大标题">五、悖论的本质：能力架构≠责任架构</p><p><br /></p><p>把四层看下来，一个更本质的分界浮出来：业界默认“更强的架构=更可用的AI”，但在严肃场景里，“能力架构”和“责任架构”是两回事。</p><p><br /></p><p>多智能体优化的是能力架构——算得更快、更全、更聪明。但它和责任架构背道而驰——可追溯、可归因、可担责。这解释了一个长期被忽略的矛盾：为什么模型跑分年年涨，“敢签字”却原地踏步？因为卡点从来不在架构复杂度，而在那套“可验证、可追溯、可担责”的纪律环境。你换一个更复杂的脑子，那副“能被追责的骨架”还是没有。</p><p><br /></p><p>这甚至不只是技术问题，已经是制度问题。监管层面正在把“可追溯”从建议变成硬约束——有治理研究明确提出，对具备自主执行能力的智能体系统，须建立覆盖任务规划、工具调用、协议连接、结果反馈的全链条日志标准，对关键操作强制标注可信时间戳、保留第三方审计通道。而多智能体的现实是：多层代理会让“归属稀释”——任务经多层转发、分包、协同，原始发起者对远端分支的感知持续衰减，最后没有任何一方能完整承担后果。制度要的是“全链条可追溯”，多智能体的技术特性却是“全链条易稀释”，这个张力会越来越大。</p><p><br /></p><p class="text-big-title" label="大标题">六、那多智能体到底该用在哪</p><p><br /></p><p>不是要唱衰多智能体，而是给它划对位置：它的正确用法是“认知增强”，不是“责任替代”。</p><p><br /></p><p>用在信息收集、交叉验证、找矛盾、扩覆盖这些环节——这些地方错了一眼能看得出来、且背后有真人兜底，多智能体的价值是实打实的。而“下结论、出估值、签意见”这类要担责的动作，链路必须短、必须能回链原文、必须留人类签字位。用多智能体去“扩信息”，别用它去“替签字”。</p><p><br /></p><p>落到工程上，现在业界已经有LangSmith、Langfuse、Arize Phoenix这类Agent可观测性（observability）工具在做执行追踪。但要清醒：这些工具大多回答的是“这次调用发生了没、花了多久、报没报错”，而不是“这句话的责任该归谁”。可观测性解决的是“看得见”，离“追得到人、担得起责”还差着一层。别把“上了tracing工具”误当成“解决了可追溯性”。</p><p><br /></p><p class="text-big-title" label="大标题">结语：值得盯住的几个节点</p><p><br /></p><p>这个悖论到底成不成立，几个信号比任何叙事都更说明问题：</p><p><br /></p><ul class="list-paddingleft-2"><li><p>会不会出现专门衡量多智能体“可追溯性/可归因性”的Benchmark，而不是只看准确率和速度？学术界已有Who&amp;When、TraceElephant、CHIEF这类故障归因基准，但它会不会进入工程验收的常规指标？</p><p><br /></p></li><li><p>监管把“全链条日志、可信时间戳、第三方审计通道”落成强制合规后，多智能体系统的链路长度会不会被迫缩短——因为链路越长，合规成本越高？</p><p><br /></p></li><li><p>严肃场景里，会不会出现“可追溯性”与“能力”的显式权衡：宁可用短链路、略笨一点、但每一步都能回链原文的方案，也不用长链路、更强、但追不到人的方案？华尔街“宁可单Agent、把权力写在模型之外”的选择，会不会从个别风控变成行业标配？</p><p><br /></p></li><li><p>第一起“多智能体误差级联导致的重大误判”进入司法程序时，责任怎么判——归编排者、归单个Agent的部署方、还是归签字的那个人？这才是悖论到底多硬的真正压力测试。</p><p><br /></p></li></ul><p>多智能体把报告做得更好看了，也把责任搅得更浑了。在要签字的地方，好不好看从来不重要，追不追得到人才重要。而这件事，恰恰是再多的Agent分工也分不出来的。</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.2分] “先锋”or“先烈”，情绪硬件是个能成的生意吗？</title>
+        <link>https://www.huxiu.com/article/4913017.html?f=rss</link>
+        <guid isPermaLink="false">78d721dc641e83b4e0dcdfecd944d5ab953a386dcf2a5ad01a02b606870b05d8</guid>
+        <pubDate>Wed, 16 Dec 2026 16:44:19 +0800</pubDate>
+        <author>黄天媛</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.2 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：深度剖析情绪硬件创业公司Nuna的技术路径与商业化困境，含毫米波雷达情绪感知原理、隐私处理机制及投资人视角，对AI硬件创新有长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">出品｜虎嗅科技组</span></p><p><span class="text-remarks" label="备注">作者｜黄天媛</span></p><p><span class="text-remarks" label="备注">编辑｜苗正卿</span></p><p><span class="text-remarks" label="备注">头图｜Nuna AI</span></p><p><br /></p><p><strong>&ldquo;硬件100&rdquo;是虎嗅科技组推出针对AI硬件创新栏目，这是本系列的第「27」篇文章。</strong></p><p><br /></p><p>Nuna这家公司是一位投资人朋友向我推荐的。</p><p><br /></p><p>她有一段时间看了很多挂坠、戒指之类的AI硬件，相比于眼镜、耳机，她觉得新形态还留有投资空间。&ldquo;但我们当时感觉Nuna的商业化和产品路径不清晰，所以没投。不过他们还是有点意思的，是国内最早做情绪挂坠的。你可以去看看。&rdquo;</p><p><br /></p><p>我和创始人谢志渊在香港中文大学深圳研究院的会议室里见面。他本科毕业于北大计算机系，2019年进入港中文读博，导师是邢国良&mdash;&mdash;也是物启科技的联合创始人。这家公司创办于2024年，Nuna这款产品是一枚16克左右的吊坠：用毫米波雷达感知心跳、呼吸带来的细微变化，结合语音语调、环境声，由端侧模型估计情绪状态，在 App 里生成按小时排列的情绪卡片。它不保存录音，原始音频在手机上处理完就丢掉。北美售价299美元，国内1399元起，正常使用大约两三天充一次电。</p><p><br /></p><p>为了测评，我从深圳背回一台样机。头三天我是很有新鲜劲的，几乎天天戴。到公司，从衣服里掏出来，打开手机，滑动心情卡片，给同事鉴赏我的心情，&ldquo;大部分时候是平静的，写稿的时候居然是兴奋？&rdquo;同事拨弄APP，&ldquo;除了这个卡片以外还有啥功能？&rdquo;我俩把头凑在一块看着屏幕，&ldquo;总结心情&hellip;&hellip;生成会议纪要&hellip;&hellip;噢，这还有一个呼吸训练&hellip;&hellip;然后就没别的了。&rdquo;</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/2026/12/12/193750344496_1797075470797_0_58574.png?imageView2/2/w/3360/format/png/interlace/1/q/85" /></p><p><br /></p><p>除了心情记录，然后呢？这个问题，不论是用户还是我，都问过谢志渊。</p><p><br /></p><p>Nuna功能只聚焦于情绪，没有更多实用性的功能，这是Nuna的主动选择。谢志渊认为，情绪会是未来人类需要广泛重视的问题。有用户找到他们，只为了有一个不需要连接飞书和钉钉的硬件产品。他们押注情绪，也让他们在早期获得了一些声量和关注。</p><p><br /></p><p>但声量没有变成销量。据公开报道，京东 2026 年6月首发前，Nuna拿到了 1000 多个预订单。我们见面当天，谢志渊说累计卖出约1.4万台。对一个已经做了两年的硬件公司，这个数字不算多。</p><p><br /></p><p>谢志渊很诚实，&ldquo;卖得不好就是不好&rdquo;。产品早期不稳定、海外销售渠道错位、后续融资没跟上，成为了&ldquo;卖不动&rdquo;的主要原因。</p><p><br /></p><p>一个只谈技术的博士生，被推到创业公司CEO的位置，试图卖一个带着消费品逻辑的AI硬件。</p><p><br /></p><p>谢志渊跟我说，他是个I（内向）人。开始管理公司之后，他经历了团队变动、硬件生产等艰难时刻，&ldquo;终于也过去了稚嫩时期。&rdquo;</p><p><br /></p><p>以下是谢志渊与虎嗅的对话，有删改：</p><p><br /></p><p class="text-big-title" label="大标题">情绪，是不是伪需求？</p><p><br /></p><p class="text-question" label="Q">虎嗅： 跟你们同期的智能穿戴一些已经死了，或者争议不断，比如AI Pin、Friend，你觉得他们的问题出在哪里？</p><p class="text-answer" label="A">谢志渊：产品失败很少是单一原因。把一个产品判死刑，对做硬件的人不公平。</p><p><br /></p><p>AI Pin 停售的原因很复杂，价格、交互、生态、交付都有关，我不掌握他们的内部情况，不能替他们下结论。但我自己买过一台，当时觉得它很酷，却没有解决我的需求。对我来说，它更像一个伪需求。抬腕、投影、再点按，信息密度不高，步骤比手机还多，所以我很快就不用了。</p><p><br /></p><p>海外对Friend一个比较大的批评是：我为什么要跟 AI 对话？假如就是对话，为什么一定要戴个吊坠，讲完还要到手机上看？就多了一层。</p><p><br /></p><p class="text-question" label="Q">虎嗅：但你们做的&ldquo;情绪&rdquo;，不也是个很难讲清楚的需求吗？看起来是一个痒点，而非痛点。</p><p class="text-answer" label="A">谢志渊：大家都觉得这是痒点。但它是我们一开始最早的差异，和讲效率的产品比，它没那么容易讲给消费者和投资人听。</p><p><br /></p><p>但我想，不管生活还是工作，都是你心态和节奏变化的诱因；工作里需要的会议纪要，本来也在这个能力范围里。再往后，可能会有段时间，提供情绪价值的产品反而会超过讲效率的产品。</p><p><br /></p><p><br /></p><p class="text-question" label="Q">虎嗅：这个判断怎么来的？</p><p class="text-answer" label="A">谢志渊：大的方面，收入和消费环境都在变，大家会重新分配钱，把更多注意力放到自身，包括情绪、情感需求。小的方面，是电子排毒需求，和工作需求分开的趋势。</p><p><br /></p><p class="text-question" label="Q">虎嗅：所以你们留存怎样？</p><p class="text-answer" label="A">谢志渊： 我们当时看的 30 日留存，大概三分之一。</p><p><br /></p><p class="text-question" label="Q">虎嗅： 这个数据你满意吗？</p><p class="text-answer" label="A">谢志渊：不满意，还有能提高的地方。最早是设备不好用，不稳定，连接会断。</p><p><br /></p><p>再过一阵，没有那么新鲜了。刚拿回来，天天想看看自己干了什么。时间久了，不可能每天看这些一样的东西。然后用户就会问，你知道了我今天都干了什么，也知道我今天有点烦，然后呢？这部分我们过去做得确实不够深。</p><p><br /></p><p class="text-question" label="Q">虎嗅：我看一个博主给你们产品负责人的建议是，做手表、戒指等配套设备补齐信号，做一个情绪硬件平台，有考虑过这个吗？</p><p class="text-answer" label="A">谢志渊：我也看到这个了。从信息密度上看，普通手环、戒指的传感器，和我们这个平台不在一个量级，补不上吊坠缺的那一路信号。</p><p><br /></p><p>但我不觉得形态之争已经结束，如果有一天眼镜能把佩戴、续航和隐私同时解决，它会是更强的载体。</p><p><br /></p><p class="text-question" label="Q">虎嗅：如果一家 AI 硬件公司一两年没做起来，死掉一般是什么原因？</p><p class="text-answer" label="A">谢志渊：没有人用。根本原因是自嗨的需求，你以为自己是大多数人。现在真能改变使用方式的产品，我也没看到特别多。大家做一点局部创新，想颠覆一下，没准就成了先烈。</p><p><br /></p><p class="text-question" label="Q">虎嗅： 有谁是先烈？</p><p class="text-answer" label="A">谢志渊： 我们差不多算一个，算半个。但我还是有信心把这个事搞好。</p><p><br /></p><p class="text-big-title" label="大标题">难点</p><p><br /></p><p class="text-question" label="Q">虎嗅：京东给了资源，为什么没卖起来？</p><p class="text-answer" label="A">谢志渊：我们往市场推的时间线拉得很长。最早期产品确实不稳定，破坏了最早一批人的印象。一鼓作气、再而衰、三而竭。现在业内有点知名度，但除了少量核心用户，还没到大众圈层。投放、预算也要到一定量级，才有机会自己往外扩。</p><p><br /></p><p>但京东是货架电商，我们这东西得先种草。海外更适合独立站加 TikTok，亚马逊也偏货架，我们最开始却做了 Instagram。北美跑了一段，后来停了，没那么多子弹。</p><p><br /></p><p class="text-question" label="Q">虎嗅：所以销售的难点在哪里？</p><p class="text-answer" label="A">谢志渊：销售它有点玄学，市场跟个黑箱一样。</p><p><br /></p><p>我们往市场推的时间线拉得很长，最早期产品确实不稳定，破坏了最早一批人的印象。一鼓作气、再而衰、三而竭。现在业内有点知名度，除了少量核心用户，还没有到大众圈里。投放、预算也需要到一定量级，才有机会自己往外扩。</p><p><br /></p><p>我们之前的渠道也有点问题。京东主动给我们的资源，但它是货架电商，我们这东西得先种草。海外我们觉得比较适合独立站加 TikTok，亚马逊也更像货架，但我们最开始是做的Instagram。北美跑过一段，后来停了，没那么多子弹。</p><p><br /></p><p>你说什么最难，没钱最难。同样一件事，别人可以三个人并行，我们只能一个人做完再去做下一件。钱是约束条件。</p><p><br /></p><p class="text-question" label="Q">虎嗅：现在整个智能穿戴行业融资怎么样？</p><p class="text-answer" label="A">谢志渊： 去年底到今年初我觉得还挺好，尤其年初。现在逐渐回归理性了。大家开始都觉得这是个趋势，真出去跑了一遍，分化就挺明显。纯讲故事讲不通了，得有实打实的战绩。有时候在PPT上反而好讲，产品出来了，卖得不好，更难。能不能把东西做出来，先筛掉一批人。能不能卖出去，又是另一道题。</p><p><br /></p><p class="text-question" label="Q">虎嗅：所以真聊到销量，你怎么跟投资人说？我看你们平台上的销量一般。</p><p class="text-answer" label="A">谢志渊：我一点不怕问这个。我可以很坦诚地告诉他，卖得不好就是不好，但我知道为什么卖得不好。还有问得多的就是技术壁垒。</p><p><br /></p><p class="text-question" label="Q">虎嗅：你怎么回答技术壁垒？</p><p class="text-answer" label="A">谢志渊：如果只看单点算法，现在没有所谓的壁垒。你今天做出来，明天就有人追上。</p><p><br /></p><p class="text-question" label="Q">虎嗅：你就是这么回答他们的？</p><p class="text-answer" label="A">谢志渊：当然也不能这么回答。还会问商业化，这块确实要承认是我们一直在补的。我们一步一步把其他课补上了，接下来是销售。</p><p><br /></p><p class="text-question" label="Q">虎嗅： 假如预算够了，也有人把种草和销售做起来，销量就能上去吗？</p><p class="text-answer" label="A">谢志渊： 我不会说只要这样就能解决。概率会大一些。大到我们能接受这个风险。</p><p><br /></p><p>我现在做着这件事，反正越做越觉得有希望。资源少也有一个好处，优先级会更紧。我们产品几次重要的改版，都是在预算很紧的时候做出来的。但这不是长期状态，该花的钱，还是得花。</p><p><br /></p><p class="text-question" label="Q">虎嗅：没钱不是会很恐惧、焦虑吗？</p><p class="text-answer" label="A">谢志渊：焦虑是应该的。创业的时候，有时候心态不好就先放一放。但我对拿到钱之后也没那么乐观，甚至有点习惯没钱的时候。但你不能把团队拖死，至少得活下来。</p><p><br /></p><p class="text-question" label="Q">虎嗅：有了钱之后，新的难点是什么？</p><p class="text-answer" label="A">谢志渊：没钱时，你做各种决策偏理性，手也会收得紧。有了钱以后，这个也想做，那个也想做，人一多，战略就容易乱。融了很多钱之后，也有新的麻烦。</p><p><br /></p><p class="text-big-title" label="大标题">硬件生意，最后拼什么？</p><p><br /></p><p class="text-question" label="Q">虎嗅： 现在AI硬件，或者说智能穿戴，到底在争什么？</p><p class="text-answer" label="A">谢志渊： 争的是谁是手机最好的搭档。眼镜有显示，可以应个急，复杂的任务还是靠手机。前一阵还有些眼镜想直接替掉手机，我觉得还没到那个时候。真要像手机替掉一部分桌面场景那样，再往下走，可能得是个完全不一样的东西。</p><p><br /></p><p>从我们做可穿戴来说，最好的产品，就是我感觉不到它存在。</p><p><br /></p><p class="text-question" label="Q">虎嗅：最可能的形式是什么？</p><p class="text-answer" label="A">谢志渊：无形。</p><p><br /></p><p class="text-question" label="Q">虎嗅：真要跑出来，有什么必须解决？</p><p class="text-answer" label="A">谢志渊：AI在专业化，也在小型化。要把可穿戴作用发挥出来，从安全、隐私和其他角度看，还是得尽量把它做到端侧，小一点。</p><p><br /></p><p class="text-question" label="Q">虎嗅： 眼镜、耳机离嘴更近，手表很多人已经在戴。你们最开始为什么选吊坠？</p><p class="text-answer" label="A">谢志渊： 胸前能兼顾收音和佩戴。有没有收音更好的位置？其实有，眼镜、耳机还能多放几个麦，但很难让人一直戴。</p><p><br /></p><p>手腕的话，小孩可能已经有小天才，大人可能已经有 Apple Watch，你让他再戴一个，很难。录音的话，手腕也不行。最近我看到有人拿一款手环和另一款吊坠做测评，同样上一节课，手腕上的形态最后转出来的文字少一些。</p><p><br /></p><p>戒指临时记个灵感很方便，一直开着就难了。有的戒指电池只有二三十毫安时，续航撑不住。吊坠的电池空间大一个量级，才可能做到两三天一充。</p><p><br /></p><p class="text-question" label="Q">虎嗅： 但吊坠也容易摘。比如我换个穿搭，就想换一下。</p><p class="text-answer" label="A">谢志渊：邢教授（虎嗅注：指香港中文大学信息工程学系教授邢国良，谢志渊的博士导师、物启科技创办人）给了个很实用的解法。戴在衣服内侧，看不出来，也不影响功能。冬天当毛衣链没问题；夏天穿短袖，胸前这么大一块，确实有点违和。这是产品形态还没解决的问题，二代要解。<br />二代的目标是把体积做到一代的四成左右，还能换配件戴在手上。当然这只是目标。真让我选，我还是建议戴胸前，收音更好。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/2026/12/12/193522897565_1797075322277_0_12469.png?imageView2/2/w/5269/format/png/interlace/1/q/85" /></p><p><br /></p><p class="text-question" label="Q">虎嗅：能拉开差距的是什么？</p><p class="text-answer" label="A">谢志渊：摄像头。但我们现阶段不做。第一是隐私侵入性，第二是端侧算力，always on 的摄像头数据很难在本地实时处理，除非牺牲续航和佩戴舒适度。如果哪天视频能在端侧处理完、只输出结构化特征，我会认真考虑。现在还没到那个阶段。</p><p><br /></p><p class="text-question" label="Q">虎嗅：我之前采过一家做AI眼镜的，他们说可以先拍，再把一些信息模糊掉，然后视情况自动唤醒拍照。</p><p class="text-answer" label="A">谢志渊：这就有点像之前有一种摄像头产品，最后显示个火柴人模型。原理上这个摄像头在那儿，你穿的什么衣服、做什么事情，都能够完全采到，只是最后用算法在上面做一层，我觉得有点自欺欺人。</p><p><br /></p><p>另外还有续航问题。</p><p><br /></p><p>有一种模式默认隔一段拍几秒。你就按两分钟里拍不到十秒举例，120秒里大概只有十分之一有图像，其余时间是空的。第二种是环境变化才唤醒，那个时机是算法定的，不在用户手里。不管哪种模式，到底是拿丢掉九成时间做代价，换剩下这一小段里更丰富的信息，还是让已有的一路信息保得连续？我们目前选择的是后者。</p><p><br /></p><p class="text-question" label="Q">虎嗅：吊坠、眼镜、手环现在都能做随身记录，Apple Watch 装个软件也能做。大家的差异化在哪里？</p><p class="text-answer" label="A">谢志渊：要让用户一直用的话，订阅成本是最大的区别。</p><p><br /></p><p>有些产品说可以全天记录，但订阅是按时长卖的。我打开一个我在用的给你看。一个档每月三千分钟，往上是八千分钟，摊下来每天也就四五个小时，肯定不够全天记。收订阅也说得过去，音频上云、调 API 都要花钱。我们很多计算放在手机上，按现在的结构，不收订阅也能覆盖。</p><p><br /></p><p class="text-question" label="Q">虎嗅：那你们的成本花在哪？</p><p class="text-answer" label="A">谢志渊：我们用了用户的手机算力。好一点讲，这是优势。但其实也是一种生态依附。要是操作系统哪天把权限收紧，连接不一定能一直保持。</p><p><br /></p><p>我们就像攀附在手机操作系统里的一个细胞，这是实话。代价也要说清楚，端侧计算会占一点手机的电和存储。这个成本是真实的，不能假装没有。我们接下来要把这部分说明做得更清楚。</p><p><br /></p><p class="text-question" label="Q">虎嗅：这是主动选择，还是钱不够的妥协之举？</p><p class="text-answer" label="A">谢志渊：主要是技术上的取舍。再加一颗算力芯片，也能加，但续航可能从两三天崩到几个小时。对一个要全天戴的东西，这是不能接受的。</p><p><br /></p><p class="text-question" label="Q">虎嗅：从技术到产品，最难的是什么？</p><p class="text-answer" label="A">谢志渊：站在两年前，算法到硬件、生产量产到销售，都是新题。现在看，销售最难。制造有大湾区成熟的条件，都是第一次做，大家最后基本上能做出来，但中间怎么走差别很大。</p><p><br /></p><p>邢老师给的是研究方向、人才和判断；把原型做成产品、把产品卖出去，是团队的事。核心算法、产品定义和 App 是我们做的。夹在中间的嵌入式，我们原本不擅长，就找方案商。方案商做 PCBA 和嵌入式软件，交付后我们再和结构件组装。</p><p><br /></p><p class="text-question" label="Q">虎嗅：你眼里最大的竞争对手是谁？</p><p class="text-answer" label="A">谢志渊：太多了。海外有做得挺好的新团队，融资能力很强。现在回头看，我们可能是在还没准备好的时候就过早曝光了，后面产品的研发和GTM反而没跟上节奏。这不是别人的问题，是我们的节奏问题。</p><p><br /></p><p class="text-question" label="Q">虎嗅：现在竞争压力大吗？</p><p class="text-answer" label="A">谢志渊：会。我特别怕起个大早、赶个晚集。我们真的做得挺早，全球可能团队比我们早，也有差不多同期。但也没法回到过去去改。眼镜现在除了雷鸟、Rokid，还有其他公司在不同细分赛道也做得不错。我不是特别担心最后只剩一家，但当下要解决销售的问题。我们觉得做了一盘好菜，怎么让大家都来尝一尝？</p><p><br /></p><blockquote><p class="text-sm-title" label="小标题">硬件小队点评：</p><p><strong>天机辩：</strong></p><ul class="list-paddingleft-2"><li><p>看见产品的第一眼就沦陷了，确实是可穿戴设备，这不就是耳机舱，再整个项链。还有点像安唯伊的小圆瓶润肤乳。</p></li><li><p>现在的AI硬件，同质化太严重。创始人要做的第二代产品，其中就包括了其他家的第一代产品形状。</p></li><li><p>产品并不追求对情绪的绝对正确，肯定也无法感知某些&ldquo;无声的情绪&rdquo;。那么情绪硬件会不会变成&ldquo;搞你心态&rdquo;的硬件？希望后面App的商业闭环不会变成保健品商城。</p></li><li><p>如果产品够抗摔，我是不介意买来生气的时候多摔几次的。</p></li></ul><p><br /></p><p><strong>岭南天问阁主：</strong></p><ul class="list-paddingleft-2"><li><p>第一感觉是又双叒一个智能硬件，形态毫无惊喜，功能乏善可陈。</p></li><li><p>在智能硬件行业做了二十年，看过的产品不少，也特别期待看到真正有想法的东西，哪怕只是一个 idea。但研读完产品功能和创始人对定位的解释，问题不在有没有惊喜，而在有一个结构性硬伤。</p></li><li><p>这枚吊坠的核心支点是 &ldquo;情绪&rdquo;，但这个支点悬空。创始人说得很坦诚：&ldquo;我们并不追求绝对准确，我们追求相关性的准确。&rdquo; 问题在于，&ldquo;相关性的准确&rdquo; 同样无法验证 &mdash;&mdash; 没有 ground truth，没有对照组。产品的底线指标只剩一条：不出现极性反转。一个把标准定在 &ldquo;别把开心判成难过&rdquo; 的产品，凭什么让人长期戴在身上？</p></li><li><p>真正成立的场景是 ADHD 的 &ldquo;时间盲&rdquo; 和阿尔茨海默症的行为学追踪。但创始人说，为了规避监管与伦理风险，把严肃心理健康那部分去掉了。于是出现一个矛盾：不敢认这群人，却拿这群人的故事当卖点。 这不是技术差距，是叙事没闭环。</p></li><li><p>顺带一句：建议还是应该深挖AGI赛道，传统健康与运动领域的土都不知道翻了多少遍了，情绪这块虽然看着是空白，但空白的原因可能不是没人做，而是它不可测。</p></li></ul><p><br /></p><p><strong>Warren吕：</strong></p><ul class="list-paddingleft-2"><li><p>情绪价值是能产生好生意的领域，但是一个只检测情绪的硬件能为用户提供什么使用价值或者愉悦体验呢？</p></li><li><p>这款硬件应用的关键新技术是心率雷达，结合了麦克风拾音，是否可以去找找一些有使用价值的细分场景，比如运动员、老人、婴儿等的生命状态检测。泛泛的ToC定位是找不到用户的。</p></li><li><p>从这款硬件还看不到Personal Agent 的可能性，没必要硬往热点去擦边。</p></li></ul></blockquote>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.2分] “木头换来的人”，和他们被买断的一生</title>
+        <link>http://www.infzm.com/contents/347253</link>
+        <guid isPermaLink="false">9bb2595ae359d78b70abb7d1c555589a1d6525a0a13bae342a0139ed46a50c38</guid>
+        <pubDate>Tue, 15 Dec 2026 19:55:27 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.2 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以个人命运折射国企下岗潮与阶层流动，细节扎实、叙事克制，兼具社会史价值与文学质感，是少见的深度非虚构长文。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <div><i>2026-12-15 23:00:00</i></div><p><img border="0" height="1200" src="http://images.infzm.com/cms/medias/image/26/12/11/mYn3Fli2JebXtjP19yb387rsq5UHGIQjbNVzzRkw.jpeg" width="1600" /></p>
+<p>在张爱玲的作品中，华盛顿大学客座教授舒安最喜欢的是《倾城之恋》——世界在下沉，一切都在着火，人与人之间流露出了难得的温情。</p>
+<p>最初在高中读到张爱玲时，舒安的世界也在着火。2002年初中毕业后，舒安从福建北部的一个小县城胜文搬家到厦门，下岗的父亲在那里找到了工作。</p>
+<p>过去父亲是国营胜文木材厂（<span>简称“胜木厂”）</span>的小领导，但1999年木厂倒闭，三千多名职工被“下岗买断”，舒安的父亲也在其中。在这场世纪之交的下岗潮中，全国有约2800万国企职工下岗。</p>
+<p>凭着全市第二的成绩，没有厦门户口的舒安获得了进入重点高中的机会。老师答应她，如果能考进实验班，便免除3万元的借读费，而后她做到了。</p>
+<p>在厦门读书时，舒安发现自己和同学不一样。她不会说厦门方言，本地同学也不知道胜文在哪儿。与舒安同样出身闽北的老师说话时带着“啵”的口癖，学生们都叫他“菠萝”，闽南的同学曾问舒安，这是否是闽北习语——询问的语气中带着戏谑。</p>
+<p>写作也不再是舒安的优势。同学们读《了不起的盖茨比》，而她写作的启蒙是《还珠格格》与TVB的电视剧，还有木厂职工口耳相传的故事。为了合群，她开始读张爱玲和三毛。</p>
+<p>直到2026年，她才在《木头换来的人》中坦露那些少年时代“世界着火”的日子：木厂倒闭、父亲下岗、社区消散、背离故土……青春期时，她耻于自己下岗职工子女的身份，在那时的主流话语中，是职工的懒惰、低效葬送了国企。</p>
+<p>“记者们都很感兴趣个人的生长，大家一直在问写这本书的意义是什么？”她说。</p>
+<p>这本书脱胎于舒安博士期间的田野调查，记录了16位胜木厂职工的故事，当然也有她与家人的过往。成年以后旧地重游，她才知道职工们都是“木头换来的人”：上世纪五六十年代，山东、上海从福建拿木头，而福建则向两地要人，以支援前线建设。</p>
+<p>写作使舒安将旧事翻出，在直面曾经试图遮蔽的记忆时，她逐渐获得了对自我、家族与养育了她的那个木厂社区更深的认识。她写道，听长辈讲完故事，“我闭上眼，看见他们各自转身奋力前游，在水中划出了自己的波纹。”</p>
+<p><img border="0" height="1200" src="http://images.infzm.com/cms/medias/image/26/12/11/bII7TgY9vXuAfkgx703dmWYVorpBiVr7mnGWPXqe.jpeg" width="1701" /></p>
+<p style="color: #999; text-align: center;">胜木厂的老厂房<span style="color: #aaa;">（受访者提供/图）</span></p>
+<h4>胜木厂不再是宇宙中心</h4>
+<p>“胜木厂就是宇宙的中心，哦，不对，胜木厂就是全宇宙。直到它不再是……”</p>
+<p>舒安出生时，胜木厂发展到了顶点。在那个物质条件稍显贫乏的年代，厂内职工享受到了可观的富足：苹果、菜籽油、鸡肉、舟山的速冻带鱼、苏北的剥皮绵羊肉、江西的四特酒、上海的永久牌自行车……有一年厂里分的橘子特别多，有些来不及吃就烂掉了。</p>
+<p>舒安自称童年是“厂史中另类的十年”，而颠沛的日子才是胜木厂的常态。</p>
+<p>1960年，当福建与山东约定的“木头换人”期满时，那些住着草棚、竹棚的工人被通知“以厂为家，以林为业，安家落户”。大多数工人留了下来，而那些回家的人，许多失去了户口和粮食证。</p>
+<p>当舒安的外婆新莲在60年代中叶来到胜木厂时，条件已有了些许改善。红泥混着茅草砌起的厂区宿舍，成为了新莲与四个孩子的栖身之所。四个家庭共用一间厨房，方寸之间仅容得下一口灶台、一只水缸和一张方桌。</p>
+<p>经过了70年代的兵团管理后，胜木厂在八九十年代迎来了顶峰。在改革开放后的城市化进程中，木材行业是绝对的卖方市场，胜木厂的销售收到港商台商送来的磁带、卡拉OK机，甚至摩托车都是常事。而木厂的招待标准，也从30块的招待所变成了180一晚的宾馆，外加好烟好酒、卡拉OK。为了招待外国客商，还会让厨师去杭州学习西餐。</p>
+<p>顶峰之后，胜木厂的世界开始自由落体。</p>
+<p>舒安对一个日子记得格外清楚：1994年9月1日，星期四。她在书中写道：“之于我，是龙虾的旧壳钙化，与肉形成间隙而启动蜕壳的一天。”林业小学停办，舒安成为第一批离开胜木厂读书的学生。</p>
+<p>在新学校里，她意识到规则变了：老师要求同学们介绍父母的工作，许多同学的家长在学校或教育局工作，而舒安不知道如何介绍木厂中即将下岗的父亲；当没有订牛奶的舒安拿起一个男生的茶缸时，男孩的奶奶批评她：“怎么小小年纪，就偷别人的东西。”她以为这里跟厂办学校一样，其他孩子有的东西，她也会有。</p>
+<p>后来厂里的国营工下岗买断，舒安的父亲从国营木厂的小领导，变成了燃气灶节能网罩推销员——下岗职工们为了省液化气，都会买这东西。舒安听母亲反复念着，家里没有存款了。</p>
+<p>母亲原本是厂里的检尺员，负责检查木材的尺寸与质量，后来转去做销售。在下岗前她便离开了木厂，去到市里一家宾馆的销售部工作，她说：“这么多年木头越来越小、越来越差，我知道林业的繁荣维持不了多久了。”在舒安的记忆中，母亲的说法更夸张——山头都被砍秃了，尽管这不是真的。</p>
+<p>年少的舒安不能完全理解世界的变动，只觉得“一阵风吹过，然后一切都乱了”。</p>
+<p><img border="0" height="1200" src="http://images.infzm.com/cms/medias/image/26/12/11/PkqXmpcrWDLyMnbzgv5N9WJihBbMfDEF6BfaLggg.jpeg" width="1642" /></p>
+<p style="color: #999; text-align: center;">1988年12月，木材加工车间<span style="color: #aaa;">（受访者提供/图）</span></p>
+<h4>愤怒是一种生产力</h4>
+<p>回厂里采访时，舒安发现父母一辈的第二代工人都不愿意讲述过往。他们普遍觉得第一代工人勇敢、勤奋，而自己却因为落后、懒惰、无能，葬送了原本昌盛的木厂。</p>
+<p>年少时，舒安也对这套叙事深以为然，不愿意提起家中的下岗往事，希望能泯然众人，不落痕迹。</p>
+<p>直到2008年，大三的舒安去旁听一门演讲课，主题是“我是谁”。一位男生走上台，侃侃而谈知识分子的家庭背景，长辈对他“不中庸、不平凡”的期许，最后说道：“那些泯然众人的人是特别可悲的。”</p>
+<p>愤怒点燃了舒安的勇气，她想到了木厂的家人与长辈，他们如今想维持“泯然众人”都耗尽了力气。</p>
+<p>于是她站上台，第一次面对这么多人讲出了自己的故事。有母亲一边育儿一边工作的不易，有自家客厅每天晚上雷打不动的一桌麻将、一桌扑克，有舒安将远房亲戚的鞋扔到楼下的顽皮，还有山东工友家里蒸的馒头、肉包和糖包。舒安说她的童年应了一句西方谚语：It takes a village to raise a kid.（<span>养育一个孩子需要全村的力量。</span>）</p>
+<p>演讲中也有大厦的崩塌：“厂被肢解，分别卖给了四个私人企业。厂里的三千多号人在三年内失去了他们的生计、身份与尊严，从此颠沛流离。”</p>
+<p>与那个时代许多国营工厂一样，胜木厂不仅是生产机构，也是社会组织形式。企业要处理职工的生老病死，领导有时还要调解夫妻吵架，即便发生冲突，念着抬头不见低头见，大家也都相对客气。</p>
+<p>而私有化后，含情脉脉一去不返。私人厂的老板们觉得老职工不服管，许多职工也向舒安回忆，再就业后最不能接受的就是老板的辱骂。</p>
+<p>但工人们很快接受了周遭的变化。“私人老板就是这样的。”“现在不是国企了，资金有时候回不过来。”“下岗工人没有效率，需要到市场里锻炼。”舒安认为这是一种受挫中的“应对机制”：当人正在经历危机时，最好思考如何解决危机，而不是思考危机是谁造成的。</p>
+<p>2014年再回胜木厂时，她开始听到退休的职工们争论，当年的国营工是否真的偷懒、低效，许多人的回答是否定的。</p>
+<p>直到去美国读书，舒安读到严海蓉、罗丽莎（Lisa Rofel）这些学者讨论劳工理论、资本主义批判的著作。</p>
+<p>舒安有时会想，如果等到医疗、养老、卫生从企业转移到政府以后，再让胜木厂的工人下岗，那样对社群照料与延续影响会不会小一些？</p>
+<p>这是当年推动她走上讲台的东西，也支持她完成了博士论文：一份围绕胜木厂历史中的劳动、性别与抗争的研究。曾经，她被教育要喜怒不形于色，而现在她觉得愤怒也可以是生产力。</p>
+<p>后来听到职工为下岗政策辩护时，她偶尔也会说：“你这样想，是不是太看低自己了。”</p>
+<p><img border="0" height="1596" src="http://images.infzm.com/cms/medias/image/26/12/11/x8RyYmfkzds0PcOO36b4PF1EytET1FDiBmZ2s7bo.jpeg" width="1200" /></p>
+<p style="color: #999; text-align: center;">胜木厂1996年妇女节活动<span style="color: #aaa;">（受访者提供/图）</span></p>
+<h4>遗腹子</h4>
+<p>舒安早就想写厂里的故事了，她开玩笑说读博的“动机不纯”。</p>
+<p>2008年，在中央财经大学读金融的舒安看到了学者刘瑜的书《送你一颗子弹》，她了解到在美国读博除了做研究，也可以成为写下胜木厂故事的契机。</p>
+<p>那一年在北京大学旁听佟新老师的“性别社会学”后，舒安时隔六年回到胜木厂，第一次开始记录这里的故事。与记忆中不同，胜木厂空旷而安静，熙来攘往的人群不再。2013年再回来时，空旷也没有了——管理混乱导致垃圾堆得到处都是。</p>
+<p>外婆是舒安认为最难采访的人。不论舒安怎么问，外婆都会从“我的命很苦啊，十岁爸爸就死掉”讲起，痛陈父亲被国民党抓壮丁，自己在地主家做工，建国成为工人不久后，丈夫离世留下她养育四个孩子，最终收束到“我的命苦不苦，你外婆的命苦不苦？”不待舒安回答，便自答道：“我的命很苦呦！”</p>
+<p>与侃侃而谈厂史的男性职工不同，大多数女工都不愿接受采访——要么认为自己没文化，要么觉得都是上班、做饭、带孩子这种琐事，不值一提。直到一位山东奶奶出于帮助舒安“完成家庭作业”的心态接受了采访，而后又劝其他女工“帮人家闺女一下”，这才打开了话匣子。</p>
+<p>困难在舒安意料之内。她解释道，弱势群体往往不愿讲述自己的故事，因为周遭环境就像一面镜子，如果长久看不见自己的倒影，那么自我慢慢便也不存在了。</p>
+<p>作为应对，舒安会劝她们说，男女职工的工作内容不同，如果只听男方讲，就不知道家属工（<span>有别于大多男性正式工</span>）的生活了，故事就只写了一半。</p>
+<p>但对于外婆，舒安没有更多办法，只能从档案中了解她的过往。母亲看过外婆的档案后，喃喃地问舒安：“你觉得，人知道自己的档案里都写了些什么吗？”又像是自言自语。</p>
+<p>外婆的档案中有一份两页的检讨，以第一人称记录了外婆与男同事的婚外恋和发生性关系的时间。外婆是文盲，甚至不会写自己的名字，检讨自然出于他人之手。1964年，在丧偶数月后，外婆诞下了她与同事的孩子——这个女孩就是舒安的母亲。</p>
+<p>登记户口时，外婆将母亲的生日从10月提前到了5月，这样或许能让其他人相信，母亲是她与亡夫的孩子。</p>
+<p>2016年，舒安回到胜文举办婚礼，酒过三巡，母亲在亲朋好友的酒杯环绕中替舒安夫妇解围。“让他们回去休息吧，她怀孕三个月了，”母亲接着说，“他们四个月前在美国结婚了。”——她不想让亲朋知道舒安未婚先孕。</p>
+<p>现实中不存在一场四个月前的婚礼。这一刻让舒安想起了外婆，还有她为母亲改生日的那个时刻。</p>
+<p><img border="0" height="1200" src="http://images.infzm.com/cms/medias/image/26/12/11/IUrTBua6VULLI3wf4CisfVdIOuwfFTTaB36pvLKZ.jpeg" width="2133" /></p>
+<p style="color: #999; text-align: center;">厂房被拆除以后<span style="color: #aaa;">（受访者提供/图）</span></p>
+<h4>想抛弃又无法割舍的</h4>
+<p>舒安从小便知道母亲与外婆的嫌隙。在母亲口中，外婆刻薄，在外批评她不留情面，会背着自己把桂圆干藏起来炖蛋，也不过问女儿的学业。</p>
+<p>母亲最不能释怀的是，外婆提前内退将岗位让出后，反复絮叨自己为女儿做出的贡献——子女接班在当时的国营工中很常见。</p>
+<p>在外婆的叙述中，女儿不愿读书，想报名知青下乡，她为了避免女儿吃苦，谎称心脏病提前退休，在45岁这个最能干的年龄将岗位让给了女儿。</p>
+<p>在舒安看来，尽管母亲总是强调自己与外婆的不同，但代际间的许多东西都继承了下来：固执，有时过分在乎别人的看法，有时又对此全然不顾。</p>
+<p>离开胜木厂后，母亲先去了厦门的国营宾馆，也去装修行业做过销售，后来自己开茶馆。那些年舒安常听到母亲讲“胜木厂的人就是这样”，后面通常跟着负面评价：小气、没文化、眼界狭窄……那时母亲对木厂职工的身份心存芥蒂，正在工作中摸索着如何成为一名城市中产——至少是在行为上。</p>
+<p>母亲一度想远离昨日的世界，但终究是故土难离。退休后父母搬回了胜文，将一间仓库改造成了一室一厅的小套房。房门常常虚掩，前来送韭菜、花菜、包子、馒头的熟人络绎不绝，新家成了老同事们叙旧的据点。</p>
+<p>2024年舒安回国时，母亲搞了四五十人的烧烤流水席，来的大多是厂里的老职工。山东的工人包饺子，而上海人在煮馄饨，母亲一边张罗，一边烧烤。母亲平时也喜欢热闹，不过舒安开玩笑说，这次更像是想“显摆”：女儿从美国博士毕业归来，外孙女也回来了，加上组织这么大规模的聚会，让母亲很有成就感。</p>
+<p>不过母亲不总能理解博士女儿。她会当众对舒安说，读博士没什么用，为什么不想办法去赚钱，又或者嫌女儿没有给自己买名牌包——在她看来这是孝顺的标志。</p>
+<p>舒安会说买名牌包是一件很蠢的事，自己办不到，但她也理解这种直率乃至没有边界感的状态，是老一代木厂人的相处方式。</p>
+<p>母亲给舒安的女儿打电话时，偶尔会用老一辈的口吻劝外孙女好好学习、认真上课。当听到读书是为了上好大学，外孙女回答：“我不在乎。”这让舒安的母亲非常惊讶。</p>
+<p>如今10岁的女儿也会问舒安是哪里人，她还分不清福建与厦门的区别，但知道妈妈是从中国搬到美国来的。女儿曾说不喜欢西班牙语，舒安会教育她，讲西班牙语但英语不好的小朋友会难过的，就像妈妈从中国来，英语永远带着口音一样。</p>
+<p>当着美国丈夫和女儿的面，胜木厂的老工人从不会抽烟，而面对舒安他们会自如很多，“她就是我们这儿长大的，从小闻着吸烟的味道长大。”工人们说。</p>
+<p>小时候，每当父母和工友们打牌、搓麻将时，舒安都会躲进他们的卧室看电视。8点档结束，她回到房间，给门留一点儿缝隙，好让客厅的喧闹、灯光潜入，这样的环境使舒安感到安全，伴着二手烟的味道，她很快进入了梦乡。</p>
+<p></p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[8.2分] 大模型强装身体，具身偷补大脑</title>
+        <link>https://www.huxiu.com/article/4914006.html?f=rss</link>
+        <guid isPermaLink="false">8e788aa13f4381229e9c7851918cee9633707d947faf2a9ea681ddc52db9d9dc</guid>
+        <pubDate>Wed, 16 Dec 2026 17:02:15 +0800</pubDate>
+        <author>山自</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：8.2 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：以招聘、工商变更和投资记录为证据，梳理大模型与具身智能双向渗透的产业动向，揭示双方各自瓶颈下的战略合围，信息密度高且具长期参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/traPCzFHMc-hcaOXo7Q2yA" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 山自 </span></a><span class="text-remarks">，作者：Rayking629</span></p><p><br /></p><p>AI赛道，正在上演一种整齐到诡异的默契：做大模型的，纷纷下场啃具身；做具身智能的，转头拼命自研基座大模型。两股原本分头赛跑的队伍，突然朝着对方的阵地合围，表面看着是AGI的双向奔赴，剥开一层看，更像是两家同时撞上瓶颈之后，彼此借来的新故事。</p><p><br /></p><p class="text-big-title" label="大标题">大模型厂商，集体“下海”拧螺丝</p><p><br /></p><p>过去半年，中国大模型赛道最诚实的信号，不在评测榜单上，而在招聘启事和工商变更记录里。</p><p><br /></p><p>DeepSeek的动作最密集，也最“不挑食”。它以1.41亿元参与宇树科技IPO战略配售，双方签下战略合作备忘录，约定在同等条件下优先采购对方的高性能通用机器人及技术方案。紧接着，它入股了成立仅四个月的温宇瓦力，领投腾讯前混元多模态负责人胡瀚的Winverse AI种子轮，又出现在前逐际动力人形基础模型负责人俞涛创立的理格万物的天使轮名单里。从本体到“大脑”到数据，梁文锋几乎把具身智能的整条链子摸了一遍。他私下那句“可能终点都是具身”，成了整条赛道最诚实的注脚。</p><p><br /></p><p>MiniMax挂出了具身智能方向的大模型算法工程师岗位，优先面试来自头部具身本体厂的候选人，同时和智元机器人达成合作，为后者提供文本到语音的全流程AI技术支持。月之暗面通过内推接触具身人才，之前还挂出过视觉、3D和Robotics方向的Agent评测实习岗。字节跳动走得更远，去年就发布了通用机器人模型GR-3，自研双臂移动机器人ByteMini，能收拾餐桌、整理衣物。OpenAI则做了一个更刺眼的示范：GPT-6 Astra没有为机器人做过任何专项训练，第三方实机测试中，双臂机械臂抓取方块放入碗中的成功率达到95%，而上一代专用具身模型Fable 5.1只有40%。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-16/663fb85a-5ac9-496b-bf28-3af7af50ce34.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>大模型公司不是突然对物理世界产生了浪漫兴趣，是故事快讲完了。</p><p><br /></p><p>高质量文本数据逼近极限，继续“砸卡”硬卷通用旗舰模型的性价比越来越低，头部模型发布不到半年就被竞品追平，真正跑出商业闭环的仍然只有Coding和Agent几个窄口子。当“更大参数、更多算力”不再自动兑换成“更强模型、更真收入”，资本需要一个新容器，具身智能恰好长得像一个。</p><p><br /></p><p>于是大模型公司集体发现：缺的不是算法，是身体；缺的不是智商，是数据。</p><p><br /></p><p class="text-big-title" label="大标题">具身智能厂商，偷偷补“大脑”</p><p><br /></p><p>另一边的画面，讽刺得几乎对称。</p><p><br /></p><p>具身大脑独角兽们的故事曾经无比性感：大语言模型被困在屏幕里，懂写诗但不懂拧螺丝，物理世界需要一个独立的“具身大脑”。靠着这句话，银河通用、星海图、千寻智能、自变量、智平方等公司集体跨过200亿估值门槛，截至2026年6月，国内已有8家具身智能公司进入“200亿俱乐部”，其中五家押的就是“大脑+数据壁垒”的叙事。星海图两个月内估值从100亿翻到200亿，千寻智能上半年累计融资超40亿，沙特阿美、云锋、红杉悉数入局。2026年上半年国内具身智能赛道融资总额935亿元，仅半年就超过2025年全年的735亿元，同比增长约5倍。</p><p><br /></p><p>钱堆出来的不是数据，是焦虑。</p><p><br /></p><p>全球合规可用的真实物理交互数据总量截至2026年初仅约50万小时，而训练一个具备通用泛化能力的具身模型，业内普遍认为至少需要千万小时级数据，缺口超过99%。更扎心的细节在后面：北京人形机器人创新中心的数据基地里，采集员一天工作8小时，搭场景、摆道具去掉一部分，录制完成后质检再筛一遍，真正能交付的只有3到4个小时；部分采样轨迹的重复率高达99.2%，同一个动作在同一个场景里被反复录制，大量投入是无效的。按传统采集速度攒够通用家庭机器人的数据量，“可能需要上百年”。</p><p><br /></p><p>而在这个数据荒里，智元是那个把“上量”跑通了的异类，也是最能说明问题的人。</p><p><br /></p><p>智元2026年3月跨越万台关口，截至2026年9月累计下线机器人突破2万台，是全球三家具备万台级量产能力的整机厂商中下线量最高的一家。2026年上半年营收逼近20亿元，出货9700台，占全球人形机器人市场份额超过43%。</p><p><br /></p><p>彭志辉自己把底牌翻了过来：“我们不是很缺钱。”“最缺的就是数据。”“跟训练大语言模型用的海量互联网数据相比，差了3到5个数量级。”</p><p><br /></p><p>一个出货量全球第一、营收半年近20亿、估值600亿的公司，亲口说自己的核心瓶颈不是钱、不是产能，是数据。这不是智元一家的问题，这是整个具身智能赛道最诚实的自白：身体造出来了，大脑的“教材”还没有。宇树2026年上半年出货5900台，前三季度营收18.17亿，人形机器人已经取代四足成为第一增长引擎，但同样绕不开泛化能力和真实场景数据的老账。出货量可以靠供应链和性价比堆上去，具身智能的“ChatGPT时刻”堆不上去。</p><p><br /></p><p>怎么办？再讲一个新故事。于是“世界模型”被推到台前。星源智由智源研究院孵化，成立10个月完成三轮融资，累计融资突破10亿元，资金明确用于“下一代具身大脑与世界模型核心技术研发”。极佳视界靠世界模型故事拿下“国内首个世界模型独角兽”，大晓机器人开源开悟世界模型，星源智的客户覆盖七成头部具身企业。一个和大模型公司当初一模一样的句式出现了：不是VLA不够好，是世界模型才是通往物理AGI的真正底座。具身大脑赛道从世界模型、世界动作模型到通用世界基座模型，分支越分越细，估值越垒越高，但那个“50万小时对千万小时”的缺口，一个都没填上。</p><p><br /></p><p class="text-big-title" label="大标题">谁也别说谁，都在给对方递梯子</p><p><br /></p><p>所以当下的局面本质上是一场心照不宣的叙事互换：</p><p><br /></p><p>大模型公司需要具身智能来证明“我的智能不止于聊天框”，具身智能公司需要大模型来证明“我的身体不是遥控玩具”。DeepSeek一边投本体一边招具身算法，MiniMax一边给智元做TTS一边挂具身岗位，字节一边发GR-3一边造ByteMini——大模型缺身体和数据，具身缺泛化和大脑，双方各持半张拼图，互相看了一眼，发现拼在一起刚好够画一张新饼。</p><p><br /></p><p>但拼图的接缝处，裂缝正在变大。GPT-6 Astra的零样本操作能力说明，“大脑”未必需要一群独立的具身大脑公司来造；当万卡算力的大模型厂商集体下场，具身大脑稀缺溢价的窗口期正在迅速坍缩。反过来，智元用三年走完从6台样机到2万台下线的路，彭志辉依然说数据差了3到5个数量级——身体的上量可以靠工程和资本，大脑的泛化不行。具身智能的真实出货量、场景ROI和硬件可靠性，也不是靠一个大模型API就能一夜翻过去的。大模型公司有算力和人才密度，头部具身公司有“端”的出货优势，夹在中间的具身大脑创业公司，既没有大模型公司的造血主业，又没有本体厂的量产底盘，融资一旦跟不上，研发就难以为继。</p><p><br /></p><p>大模型到了瓶颈期，于是去拿具身智能的“身体”续命；具身智能到了瓶颈期，于是去拿大模型的“大脑”融资。智元把机器人造到了两万台，然后说缺的是数据；大模型公司把参数堆到了天花板，然后说缺的是物理世界。两边都在用对方的语言，掩盖自己暂时解不出的题。这个故事目前还能撑住600亿的估值，还能撑住935亿的半年融资，还能撑住投资人那句“再给一点时间”。</p><p><br /></p><p>只是当身体和大脑都凑齐了，当万台机器人在仓库里等着一个真正能泛化的“大脑”来接管，而那个大脑还在等上千万小时的数据时，下一张饼，该画什么？</p>
+        </div>
+        ]]></description>
+    </item>
+    <item>
+        <title>[7.8分] 师生互扇耳光，一堂大学课走向失控之前</title>
+        <link>http://www.infzm.com/contents/347241</link>
+        <guid isPermaLink="false">e69916fe41775889fd661871c4d847e827c58ebfda1a6db4b2b671a4df52c5a1</guid>
+        <pubDate>Tue, 15 Dec 2026 19:55:27 +0000</pubDate>
+        <author>未知作者</author>
+        <description><![CDATA[
+        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
+                🎯 AI 深度评级：7.8 / 10.0
+            </div>
+            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
+                <b>【精选推荐】</b>：南方周末深度调查，还原师生冲突完整过程与校方处理细节，揭示课堂管理、外聘教师处境及学生行为边界等深层问题，具社会议题参考价值。
+            </div>
+        </div>
+        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
+        <div>
+            <div><i>2026-12-14 15:00:00</i></div><p><img alt="2026年12月2日，姜秋鸿与学生发生冲突的瞬间。视频截图" border="0" height="1176" src="https://images.infzm.com/cms/medias/image/26/12/14/fb64c633c0.png" width="1125" /></p>
+<p style="color: #999999; text-align: center;">2026年12月2日，姜秋鸿与学生发生冲突的瞬间。视频截图</p>
+<p style="text-align: justify;">姜秋鸿事后觉得自己失控了。</p>
+<p style="text-align: justify;">“我连说了好几个‘滚’，要不是事后看视频我都不知道，当时自己说了这么多‘滚’。”烟台科技学院外聘教师姜秋鸿这样回忆2026年12月2日晚上的课堂。在那段被截取并广泛传播的几十秒视频中，伴随着她连说的“滚”，一名男生回以“狂吠什么”的嘲讽，随后演变为双方互扇耳光。</p>
+<p style="text-align: justify;">一名当时课堂上的学生向南方周末记者回忆，当时，老师布置了课堂作业要求当堂完成，但有些人没做。老师走到一名正在玩手机的同学面前催促，当同学口头答应“立刻做”却没有动作时，老师便想上去拿走手机。这名同学的同桌见状说了一句“老师你怎么还抢人手机”，老师突然看向他，并也开始想要收走他的手机。随后双方便发生了视频里的冲突。</p>
+<p style="text-align: justify;">针对此事，烟台科技学院通报，该校外聘教师姜秋鸿在为信息工程学院2026级计算机应用专11班讲授《生理与心理健康教育》课程期间，“在维持课堂秩序过程中，言行不当，简单粗暴，与学生发生冲突”。</p>
+<p style="text-align: justify;">2026年12月9日，校方公布处理结果，姜秋鸿被解除劳务合同，涉事学生被给予留校察看处分。通报发布后，舆论迅速分裂，有人指责教师暴力越界，也有人认为学生挑衅在先。</p>
+<p style="text-align: justify;">南方周末记者发现，涉事学校存在多种招生批次并存的情况，不同班级间的课堂生态差异较大，部分学生配合度较低。同时，学校为迎接2027年的本科教学工作合格评估，正在对课堂加强管理。在缺乏有效惩戒手段的情况下，一线任课教师夹在校方与学生之间。</p>
+<p style="text-align: justify;">北京外国语大学法学院教授姚金菊告诉南方周末记者，从法理上看，高校教师同样应当拥有教育惩戒权。但她同时强调，教师可以愤怒，但必须注意方法，一旦抬手使用武力，传递给学生的信号就是“可以用暴力解决问题”。</p>
+<h4>复杂的生源结构</h4>
+<p style="text-align: justify;">“急了，哎哟，你看她急了。你在狂吠什么？”在网络上流传的几十秒视频里，学生向周围同学刚说完这句话，穿着黑衣的女性突然挥手，打在了对方脸上。男生立刻回了一巴掌。教室里一阵骚动。</p>
+<p style="text-align: justify;">但在视频之外，这场师生间的冲突经历了一番拉扯。事发次日，姜秋鸿向学校递交了一份《关于2026年12月2日9—10节课堂情况说明》（下称《情况说明》）。根据《情况说明》，她当时是要上前制止学生在课堂上玩手机，试图拿走手机，但学生无视了她的劝阻。12月10日下午，姜秋鸿在电话里向南方周末记者补充：“一开始我是好言好语相劝的，让他们把手机收起来别再玩了。他不听，所以说才想收他手机的，但是抢不过他。”</p>
+<p style="text-align: justify;">收手机未果后，姜秋鸿让对方离开课堂。对方依然坐在座位上不理会，她便上前去拖拽。男生随即露出挑衅神情，语称“狂吠”，还做了一个唤狗的动作。</p>
+<p style="text-align: justify;">“那一刻感觉老师的尊严碎了一地，被踩在地上肆意蹂躏，想都没想就呼了他一个耳光。”在《情况说明》中，姜秋鸿承认动手打人的事实，并表示无论出于何种原因，这种行为确实过激了。</p>
+<p style="text-align: justify;">但她同时坚称，自己进行课堂管理的初衷是出于责任与良知，“总想着能救一个是一个”。她坦言，也许任由学生辱骂就能避免后续的风波，但她“不想跪着给学生上课”，无法接受一个老师的尊严被践踏。</p>
+<p style="text-align: justify;">但在前述在场学生的视角里，辱骂和打人都不能被合理化。学生用侮辱性语言对待老师，确实是不尊重他人的表现，学校可以调查后依规处分，但“学生有错，能等于老师获得了动手的权利吗？”</p>
+<p style="text-align: justify;">发生这一冲突的烟台科技学院是所民办高校。该校全日制在校生约2.6万人，生源结构复杂，同时容纳统招本科生、专升本学生、普通专科生和单招、综评专科生。综评即综合评价招生，与面向中职毕业生的“单独招生”并列，是山东省高职（专科）的两种主要分类考试招生方式，两者都不需要考生参加夏季高考。</p>
+<p style="text-align: justify;">该校新生入学须知显示，学院会按照批次和专业划分班级，以信息工程学院为例，“专升本”批次对应着计算机科学与技术、软件工程专业，“单、综招”批次学的是计算机应用技术、软件技术专业，此外就是“春、夏考本专科”批次，拥有计算机科学与技术、虚拟现实技术等六种专业。</p>
+<p style="text-align: justify;">此次涉事班级为信息工程学院2026级计算机应用专11班，系该校面向中职毕业生单独招生的专科班。</p>
+<p style="text-align: justify;">在该校，老师上课要兼顾不同类型的班级。姜秋鸿教的是公共课，据她介绍，自己的课“这一学期上的是专科班，下一学期上本科班”，并且分两个合堂，即不同班级合并上课，“另一个合堂就比这个好多了，学院的学风也不一样”。</p>
+<p style="text-align: justify;">一名通过综合评价招生进校的大二专科生向南方周末记者介绍，合堂通常只在专科班级之间进行，本专科不会混上。</p>
+<p style="text-align: justify;">姜秋鸿觉得，几类班级中，单招班的管理相对更为困难。“专升本、本科班好多了。专科班里分单招的和正儿八经通过考试上来的，还不一样。这（单招）是成绩比较差的一类学生，他们没参加过高考。”</p>
+<p style="text-align: justify;">这种生态差异体现在学制与培养路径上，也与不同批次的学费门槛密切相关。烟台科技学院官网2026年招生计划显示，信息工程学院计算机网络技术专业的单招计划为50名，综评计划为20名，学费均为每年12800元。而据该校一名大三本科生透露，本科专业的学费一年下来要近两万元，住宿也按8人间、6人间、4人间，收费各异。</p>
+<p style="text-align: justify;">受访师生均感受到学校生源的割裂。上述大三本科生观察，专科生上课通常习惯性地往后排坐，除非坐前面能加分，而本科班中有上进心的学生通常坐前排，准备考研的则会主动选择靠后的安静位置。在平时课堂上，学生对老师的管教有抵触情绪是常有的事。</p>
+<p style="text-align: justify;">事发时临近期末，第14周正是统计平时成绩的节点。按照学校的期末考核要求，平时成绩不及格将直接失去期末考试资格。姜秋鸿发现，这个合堂里还有约40人平时成绩不及格。考虑到民办高校学费较高，她留了几分钟时间让学生补做作业，最终却演变成了一场失控的冲突。</p>
+<p><img alt="烟台科技学院蓬莱校区。学校官网 图" border="0" height="963" src="https://images.infzm.com/cms/medias/image/26/12/14/6e7e77fb4a.jpg" width="1673" /></p>
+<p style="color: #999999; text-align: center;">烟台科技学院蓬莱校区。学校官网 图</p>
+<h4>“严抓课堂管理”的原因</h4>
+<p style="text-align: justify;">烟台科技学院多名受访老师提到，学校最近十分重视教学管理，与即将到来的2027年本科教学工作合格评估有关联。</p>
+<p style="text-align: justify;">据教育部《普通高等学校本科教学工作合格评估实施办法》等公开文件显示，该评估主要针对新建本科高校，结论分为“通过”“暂缓通过”和“不通过”。若评估结论为“暂缓通过”，学校将被限制或减少招生数量、暂停备案新设本科专业；若结论为“不通过”，则可能面临暂停招生甚至撤销建制的风险。</p>
+<p style="text-align: justify;">烟台科技学院的前身是济南大学泉城学院（独立学院），2021年5月经教育部批准才正式转设为独立建制的民办本科高校。根据教育部规定，各类新建普通本科学校，包括独立学院转设高校，在有一届以上毕业生后，必须参加合格评估。</p>
+<p style="text-align: justify;">这所五年前转设的民办高校即将迎来“大考”，合格评估的结论将直接关联其招生规模与生存空间。自2025年起，烟台科技学院便处于本科教学工作合格评估的攻坚阶段。根据学校官网2025年11月发布的《我校开展合格评估教学专项督察活动》一文，副校长左振华强调，“本科教学合格评估是检验学校办学质量、提升人才培养水平的核心抓手，直接关系学校长远发展”。</p>
+<p style="text-align: justify;">在<span style="text-align: justify;">烟台科技学院的在职教师</span>孙贤瑜（化名）看来，最近预评估期间，管理变得更加严格。根据学校官网2026年11月发布的《信息工程学院召开本科教学评估动员大会》一文，该院明确要求“抓实课堂管理，维持良好课堂秩序、保障到课率”。</p>
+<p style="text-align: justify;">烟台科技学院的老师试图严格管理，遭遇的却是学生们的抵触。2024级专升本学生赵宇（化名）同样在该校信息工程学院就读，学的是计算机科学专业。据他观察，学生在课堂上大多态度散漫，班里几十名学生，除了少数人在听课，大部分人都在低头玩手机。</p>
+<p style="text-align: justify;">据他回忆，曾有一名中年外聘女老师“挺严的”，不仅不允许学生上课玩手机，连大家在课上准备考公、考编、考研的复习都会被制止，要求学生只能听她讲课。由于这名老师还会随机挑人上台画图，学生们“都在骂”，甚至总结出了应对经验，上她的课要早早去占座，坐在教室中间的位置，这样被抽查到的概率会稍微小一点。</p>
+<p style="text-align: justify;">姜秋鸿对这种课堂生态并不陌生。据“烟科教务处”公众号的多篇推文，她长期担任“院级教学督导”。在2025年6月的一次院级督导会议上，姜秋鸿直指问题所在：“部分课堂还存在管理松散问题，亟待通过系统性指导与制度约束加以改进。”</p>
+<p style="text-align: justify;">在事发前不久，2026年9月的开学督导反馈会议上，她再次呼吁“严抓学生课堂出勤管理……强化课堂秩序管控效能”。</p>
+<p style="text-align: justify;">面对失序的课堂生态，学校层面建立了一套课堂考核与巡查制度。孙贤瑜告诉南方周末记者，学校会巡查各班的课堂表现，“理论上是每天都查，有线上也有线下，线上就是看监控，线下是督导或教务处的老师随机推门”。</p>
+<p style="text-align: justify;">她提供了一张该学期的《教学巡查记录表》，表格中包含“课堂学习效果”与“教师授课情况”栏，巡查人员记录的问题涵盖课堂多个细节，其中一部分是对学生学风的监控，记录着“学生存在迟到现象”“学生座位靠后”“学生睡觉玩手机情况普遍”，统计了缺勤人数。</p>
+<p style="text-align: justify;">教师授课行为也会被计入表格，记录中写着，“教师14:05后未进行讲授，在此期间教师15:10—15:12看手机”，“教师15:04—15:16播放视频……教师播放视频超过10分钟”。这些行为均被黄底标注，对应时间精确到分钟。</p>
+<p style="text-align: justify;">课堂管理不佳，会对老师产生影响。孙贤瑜说，一旦被查到课堂管理问题，代价可能是直接的经济处罚，“被教务查到的话会被扣钱，一般是扣除当堂课的课时费，100元左右，相当于那节大课白上”。</p>
+<p style="text-align: justify;">这些指标具体的考核标准，孙贤瑜并不知道依据哪份文件或规章，“但日常交流中领导会提，反正就是任课老师自己想办法”。</p>
+<p style="text-align: justify;">在学生课堂管理方面，《烟台科技学院听课管理制度》将检查学生课堂上课（纪律、出勤、完成作业等）情况列为听课任务之一。《烟台科技学院教学工作定期检查制度》则规定，学校开展期初、期中和期末教学检查。其中期中检查涉及学风建设情况，教师作业布置、批改情况，教学进度的执行情况等内容。期末教学检查包括听课数据的处理与分析情况、学生评教与教师评学数据的处理和分析情况等。</p>
+<p style="text-align: justify;">作为督导，姜秋鸿会讲严抓课堂管理，但作为教师中的一员，她也在这一考核体系中感到压力。她告诉南方周末记者，学生成绩差，学校会“归罪于老师”，并下达及格率指标，同时，纪律考核又“动不动就通报，谁上课没管学生”。</p>
+<h4>老师进退两难</h4>
+<p style="text-align: justify;">校方有课堂要求，部分学生却无意配合，老师们在教学管理中进退两难。</p>
+<p style="text-align: justify;">“学校层面要求到课率、抬头率，不准玩手机，可是学生才不管这些，大部分都是一坐下就开始玩手机。”孙贤瑜说，本科班稍微好点，点名互动会有回应，但专科班大部分学生根本不理老师，“完全无视”。有时候已经上课二十多分钟了，学生推门而入，不拿书不拿笔，拿着一瓶饮料大摇大摆坐下玩手机。</p>
+<p style="text-align: justify;">老师夹在学校与学生之间的困境并非孤例。在山东另一所民办高校任教的老师表示，她看了新闻后很“后怕”，因为自己的课堂在不久前发生了“一模一样的事”。</p>
+<p style="text-align: justify;">为给专科学生上三年级的选修课，她提前一个多月备课，讲到饮食文化时还请大家吃家乡小吃。课上，有个男生戴着耳机打游戏，她提醒了一下，结果男生直接站起来要离开教室。“我当时极其尴尬。回到讲台，我越想越觉得可怕，真不该管他。”课后，同事特意提醒她，学校的期末评教是匿名的，这个学生很可能会在评教时给她打零分，这直接关乎她的绩效考核。</p>
+<p style="text-align: justify;">在这名老师任教的学校，教室里有专门的监控摄像头，校领导能随时线上巡课。她说，如果放任不管被查到，纪律问题会“直接通报主管领导”，有同事因课堂缺勤率高，“被大会上批评并停了一年教学”。</p>
+<p style="text-align: justify;">但学生们有些肆无忌惮，她提到，有一次校领导巡课时发现一个男生在打游戏，刚开口批评，男生直接站起来冲领导大喊了一声脏话，摔下书就走了。</p>
+<p style="text-align: justify;">面对这种两难局面，大部分老师只能选择放任，基本不会和学生发生直接冲突。孙贤瑜向南方周末记者感叹，不管的话学校有要求，管的话口头说说根本没用，更不能产生冲突。面对巡查，大家只能寄希望于不被查到，“查到了就算自己倒霉扣钱，两害相较取其轻”。</p>
+<p style="text-align: justify;">这种一线教师的“明哲保身”，在北京外国语大学法学院教授姚金菊看来，正是评价机制异化带来的直接后果。她指出，在现行考核体系下，管理学生是需要勇气的，如果管多了导致学生在期末评教时给出负面评价，教师往往连是谁打的低分都不知道。这种缺乏保护的机制使得教师在管理上不断退缩。姚金菊直言，如果老师都不敢负责，“这才是我们教育最大的悲哀”。</p>
+<p style="text-align: justify;">学生们的轻慢态度，也与课程性质及自身规划相关。在上述老师教授的饮食文化选修课上，大部分学生都在准备专升本，亦有个别学生长期缺课，即便到了教室，也是戴着耳机打游戏或刷视频，课堂“抬头率几乎为零”。</p>
+<p style="text-align: justify;">姜秋鸿教的是心理健康，提及这门课时，赵宇脱口而出“水课”一词。据学校教务处公布的2024级计算机应用技术专业课程学期分配表（专科），生理与心理健康教育为公共课，是第一学期课程，仅占2个学分。</p>
+<p style="text-align: justify;">在这一学期，这群刚入学的新生，课表绝大部分被公共课占据，包括思想道德与法治、形势与政策、大学英语、大学体育、职业生涯规划、军事理论等，专业类基础课仅有“程序设计基础”和“高等数学”两门。</p>
+<p style="text-align: justify;">不过，即便到了专业课上，学生们的重视程度依旧有限。赵宇提到，老师布置的编程作业，同学们用AI复制过去就交差了。在他看来，这类课程脱离行业前沿，缺乏实际用途，“最近很火的一个段子，说都在学钻木取火，出门发现人家都发明打火机了。我们还在上那种最基础的、已经被淘汰的编程课”。</p>
+<p style="text-align: justify;">他对课堂的轻视，也源于对学校师资门槛的直观感受。在赵宇看来，学校的师资参差不齐，甚至本科生就能来当老师。他举例说，自己认识的一个辅导员，就是本校专升本毕业后直接留校任教的。</p>
+<p style="text-align: justify;">作为学校的年轻老师，孙贤瑜注意到，学校招聘量较大，教师离职率很高，流动性很大，也听其他同事议论过离职一事。该校另一名已离职教师同样向南方周末记者提到，学校近两年在大量招聘教师，“去年和今年为了本科评估，一个学院招了100名青年教师，待遇和教课水平可想而知”。</p>
+<p style="text-align: justify;">学校还会用外聘教师来补充其师资力量，根据学校公布的《2023—2024学年本科教学质量报告》，该校专任教师1050人，外聘教师177人。在这177名外聘教师中，拥有博士学位的仅占11.3%，而拥有学士学位和无学位的占比近57%。在赵宇的印象中，那位曾因为管纪律引发学生抵触的老师，也属于外聘教师，是从外省一所211高校聘来的。</p>
+<p style="text-align: justify;">姜秋鸿解释，自己是六七年前到该校任职的。在来到烟台科技学院之前，她曾拥有过一份亮眼履历。公开资料显示，姜秋鸿毕业于一所师范类院校，2001年调入属于国企性质的山东某矿业集团教培中心，长期担任高级讲师。她不仅是国家二级心理咨询师，还曾荣获该集团“企业十佳培训师”等称号。</p>
+<p style="text-align: justify;">其过往供职国企相关公众号发布的文章提到，为了上好课，姜秋鸿会连夜赶做七十多张课件，去参加省级师资培训时，她是全场五百多人里“唯一课后联系教授要资料的人”。多年前，她曾凭借安全培训课程拿下当地市级培训师大赛一等奖，并获得了市级“五一”劳动奖章。</p>
+<p style="text-align: justify;">在那时的报道里，四十岁出头的姜秋鸿说，自己从小就喜欢当老师，感觉自己“就是为讲台而生的”。</p>
+<h4>外聘教师的惩戒权边界</h4>
+<p style="text-align: justify;">在人事关系上，姜秋鸿是前述国企教培中心的内退职工，在烟台科技学院没有正式编制，签的是劳务合同。她透露，自己的合同去年就到期了，但因种种原因又续签了一年。</p>
+<p style="text-align: justify;">来到这所民办高校之后，外聘老师姜秋鸿密切参与学校的教学与行政活动。</p>
+<p style="text-align: justify;">除了身兼督导外，据“烟台科技学院学团驿站”公众号2022年9月的推文记载，姜秋鸿曾以“心理健康教育中心主任”的身份为教师开展培训。</p>
+<p style="text-align: justify;">在该校艺术设计学院一名2022级本科女生的记忆里，姜秋鸿是一位随和的老师。她提到，同学们普遍觉得姜老师“人还不错”。女生回忆，有一次因为自己没及时回消息耽误了排花名册，老师并没有责怪。平时上课也没有听她说过什么过分的话，有同学睡眠不好，她还会推荐缓解疲劳的梳子，教他们如何释放压力、调节情绪。在该生的印象里，姜老师的课堂纪律“还可以”，管得并不算严。</p>
+<p style="text-align: justify;">前述通过综合评价招生入该校的大二专科生也上过这门心理课，当时该课不用考试，只需交几千字论文，他觉得老师“管得还行”“我也不惹事，她也说不到我”。</p>
+<p style="text-align: justify;">在烟台科技学院的校园匿名论坛里，也有学生指责姜秋鸿平时上课言辞尖锐，甚至因学生不回答问题就出言讽刺。前述在冲突现场的学生也告诉南方周末记者，姜秋鸿带着有色眼镜看待专科生，屡次在课堂上使用贬低性词汇，让他和其他同学心生抵触。</p>
+<p style="text-align: justify;">据该学生提供的一份2026年11月25日的课堂录音，在一个半小时的心理学授课中，老师会用“你不听课也别做苍蝇”“你傻到家了”“像个傻瓜一样”等言语训斥学生。在面对不听讲的学生时，她会说，“其实你们这些小孩我发现了在我的课堂上，你们一直在使用这一招……如果是这样的话，老师为你们感到悲哀，你这三年啥都不学吗？你来这干嘛花了家长那么多钱？”</p>
+<p style="text-align: justify;">关于这些争议，姜秋鸿在前述《情况说明》中并未回避。她直面自己的过激言论，“我不止一次说过，上课玩游戏不听课的人都是傻子，拿着父母的血汗钱来课堂玩游戏不是傻子是什么呢？……我怎么感觉自己在面对一群傻子啊。”</p>
+<p style="text-align: justify;">她坦言，自己知道这些话被学生录下并传到了网上，成为舆论攻击的靶子。但她在受访时解释，这些刺耳的话语背后，初衷是“总想着能救一个是一个”，不希望看着学生把大好年华浪费掉。</p>
+<p style="text-align: justify;">姜秋鸿在烟台科技学院的劳务合同制身份，使得她在面对课堂冲突时，缺乏类似在编教师的制度缓冲地带。《烟台科技学院教学与教学管理事故级别与计负分标准》写道，各级各类教学事故，如造成重大影响或损失的，将从重处理，直至解除劳动合同。</p>
+<p style="text-align: justify;">2026年12月9日，烟台科技学院发布通报，姜秋鸿被解除了劳务合同。</p>
+<p style="text-align: justify;">曾任北京民办教育协会副会长兼秘书长的马学雷认为，提醒学生学习本身体现出教师认真负责的态度，但该事件中双方都越界了。他指出，老师既要承担教学、科研任务，又要维持课堂的管理及秩序，“压力大了之后动作就不可能不变形”。</p>
+<p style="text-align: justify;">在马学雷看来，事件背后是更深层次的问题：“我们大学的课堂到底怎么了？”他指出，如果课堂知识陈旧、不能带来能力的提升，学生自然不愿意听课。如果大学是“卖学历”而不是“卖能力”，学生低头也很正常。此时若强制老师去抓“抬头率”，就难免引发冲突。</p>
+<p style="text-align: justify;">21世纪教育研究院院长熊丙奇指出，民办高校培养模式中存在深层矛盾，学校出于学费考量往往尽量让学生毕业，导致学生对老师的严格要求并不买账。</p>
+<p style="text-align: justify;">在接受媒体采访后，姜秋鸿在社交平台发布了一段视频，称自己这两天闭门反思，却“食不甘味，夜不能寐”，每天只睡三四个小时。每看一次那个网传视频，就感觉“又冲突了一次，又被打了一次”。但面对镜头，她并未将怒火指向其他人。谈及涉事学生，她认为对方只是年轻气盛，且自己“也有错在先”。</p>
+<p style="text-align: justify;"><span style="text-align: justify;">另据南方周末记者了解，冲突发生后，涉事学生在36小时内拨打了120，被确诊为“呼吸性碱中毒”，医生诊断是受到刺激所致，并开具了抗焦虑药物。</span></p>
+<p style="text-align: justify;">因为这场风波，姜秋鸿比预想中更早一步离开讲台。在接受采访时，这位从业29年的老教师说：“我从来没打过学生，这是唯一的一次，也是最后一次。真的，我没想到最后以这样的方式收场。”</p>
+<p></p>
         </div>
         ]]></description>
     </item>
@@ -1942,342 +2420,6 @@
         <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
         <div>
             <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&amp;mid=2247887215&amp;idx=1&amp;sn=3544517286b41de473526a0803e007fd&amp;chksm=c177a62450568641a751ca81b7a53c5b8d74c72d2d6cb76c6354aea458400d100ad8aead29e6#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 财联社 </span></a><span class="text-remarks">，作者：陆婷婷</span></p><p><br /></p><p>近期，汽车PCB（印刷电路板）涨价消息传得沸沸扬扬。财联社记者从供应链企业获悉，多家板厂订单饱满，已与客户建立跟随原料行情调整价格联动机制。</p><p><br /></p><p>值得关注的是，虽然当前汽车PCB迎来需求结构升级，但受整车厂毛利承压、部分PCB产能优先保障AI类订单等因素制约，整体景气度弱于AI相关业务，调价更多由上游原材料供给偏紧驱动，而非需求爆发带动。</p><p><br /></p><p>价格方面，车载PCB生产厂商人士杨辰（化名）告诉财联社记者，相比以往较长的调整周期，当前产品成本传导节奏更快，一旦协议好要涨价，下一批订单就可能执行新价格。分析人士表示，汽车PCB已具备一定调价动力，部分厂商的价格传导已落地，但后续价格预计分化。</p><p><br /></p><p class="text-big-title" label="大标题">价格传导提速：原材料成本推涨联动机制成主流</p><p><br /></p><p>“当前较明确的调价动力是覆铜板、半固化片及金属等原材料成本上涨，以及客户对稳定供货的重视。”沙利文中国高级合伙人兼董事总经理贾庞在接受记者采访时表示。</p><p><br /></p><p>覆铜板和半固化片（PP）均是PCB制造的关键基材。行业龙头建滔积层板（01888.HK）今年八轮上调覆铜板及半固化片价格，前期以全品类普涨为主，后续转向结构性调价。其中主流FR‑4覆铜板、PP单轮涨幅多在10%–20%区间，部分规格累计涨幅翻倍。</p><p><br /></p><p>多位业内人士向财联社记者透露，年内汽车PCB主要依据覆铜板等原材料成本变化调价，且因产品应用场景不同，对应的定价也存在差异。整体而言，价格调整周期相比以往缩短，成本传导提速。</p><p><br /></p><p>眼下，价格联动机制正逐渐成为行业主流，即汽车PCB价格随原材料涨跌灵活调整。</p><p><br /></p><p>杨辰表示，公司三季度已有产品调价计划，叠加后续原材料价格波动较大，目前与客户基本采用价格联动机制。</p><p><br /></p><p>这在上市公司层面得到进一步印证。</p><p><br /></p><p>财联社记者近日以投资者身份致电相关公司证券部，金禄电子（301282.SZ）工作人员表示，汽车PCB在公司整体营收中占比在50%以上。自今年第二季度以来，公司已先后和主要客户就产品调价幅度达成一致，具备价格传导机制。后续公司将根据上游原材料涨价情况与客户保持密切沟通。世运电路（603920.SH）工作人员称，公司现在基本上和客户签的是联动价格。</p><p><br /></p><p>景旺电子(603228.SH)前三季度汽车PCB收入占比，保持在四成左右。公司方面表示，今年以来，公司在该领域推进成本价格合理传导、订单结构优化等重点工作，汽车PCB业务的毛利率已出现修复。</p><p><br /></p><p>不过，杨辰指出，价格变动并不等同于涨价，关键要看产品结构以及用材、工艺有无变化。</p><p><br /></p><p>“原材料型号相对明确，但原料到我们这里后还要再加工，所以（成本边界）没那么好区分。但今年汽车板的原材料有一定涨幅，对应产品价格也随之有些波动。”深南电路（002916.SZ）证券部人士表示，上游材料厂商可以针对某类型料号很快（确定）涨价或者涨多少，而公司产品需要综合考量原材料、工艺等，不太会说要涨多少。</p><p><br /></p><p>汽车PCB从业者王华（化名）告诉财联社记者，终端车企目前毛利并不高，产业链整体共同承压。今年汽车板原材料价格波动明显，成本压力客观存在，行业会依据成本情况进行价格调整。</p><p><br /></p><p>其坦言，这更多因供需不平衡导致，并非像AI赛道那样，由需求爆发式增长所驱动。本质是上游原材料供给偏紧，进而传导至板端，造成汽车PCB供应紧张。</p><p><br /></p><p class="text-big-title" label="大标题">供需结构分化：高端料号偏紧涨价动力或趋缓</p><p><br /></p><p>汽车PCB板块运行节奏，有别于AI服务器板。</p><p><br /></p><p>据了解，汽车PCB通常围绕车型定点、开发验证、量产及车型生命周期展开，量产后的需求主要跟随车型销量和配置渗透率变化。而AI服务器PCB更多受到云厂商资本开支、新平台发布和算力部署节奏驱动，订单放量更集中，产品规格迭代也更快。</p><p><br /></p><p>就供给端情况，贾庞表示，目前汽车PCB供应链在高端料号、关键原材料及已认证产能环节确实存在结构性紧张，但中低端通用板供给仍相对宽松。电子级玻璃布等上游产品的供给结构变化，已对部分覆铜板、半固化片的采购和交付形成压力。即便行业仍有名义产能，也可能因材料、认证或生产排程约束，无法及时转化为客户可用的供给。</p><p><br /></p><p>一家长期外购覆铜板的板厂相关负责人对财联社记者表示，目前覆铜板供应较为紧缺。金禄电子工作人员透露，从当前企业订单情况来看，公司在手订单充足。世运电路工作人员称，“订单旺盛”。</p><p><br /></p><p>王华提到，部分板厂产能优先保障AI类产品，汽车板产量相应被压缩，导致供给偏紧。</p><p><br /></p><p>需求端则呈现结构升级特征。在贾庞看来，新能源汽车、辅助驾驶和智能座舱持续带来增量，但整车市场竞争、不同地区车型销量及客户备货节奏，也使企业订单和盈利表现存在差异。</p><p><br /></p><p>需求变化主要体现在技术规格和应用结构上。</p><p><br /></p><p>“辅助驾驶、域控制及中央计算推动高密度互连和高频高速板需求提升；电驱、高压平台及电源系统则提高对耐高压、大电流、散热和可靠性的要求。汽车电子架构集成化意味着部分独立控制板被整合，应更多关注单车PCB价值与产品结构变化，而非简单判断板件数量全面增加。”贾庞表示。</p><p><br /></p><p>杨辰表示，汽车PCB景气度提升主要受益于智能汽车智能化程度提升，带动PCB层数增加、单价相应提高。传统电子PCB大致在2-6层，智能驾驶领域如智能座舱、激光雷达要用到HDI（高密度互连），通常需做到8层以上。</p><p><br /></p><p>在此背景下，汽车PCB后续价格将如何演绎？</p><p><br /></p><p>贾庞分析，若材料成本维持高位、合格供给持续偏紧，成本补偿及新项目报价调整仍有支撑；技术规格较高、替代供应商较少的产品更有议价基础。但汽车产业链的降本压力和既有价格约定，也会限制提价幅度及速度。随着材料供应和有效产能改善，涨价动力可能趋缓。因此，更合理的判断是分产品、分客户的价格修复，而非全行业持续、同步大幅提价。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] AI跑量剧被清算，“内容农场”的好日子到头了？</title>
-        <link>https://www.huxiu.com/article/4913114.html?f=rss</link>
-        <guid isPermaLink="false">7c3dc9ecdfd5977f24ac46c0142dcdd4a1dadc4a9a4ee86f586d35b163685bcb</guid>
-        <pubDate>Sun, 13 Dec 2026 13:47:20 +0800</pubDate>
-        <author>豹变</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：聚焦AI短剧监管清算与内容农场退潮，提供红果下架8.5万部、万播收益走低等具体数据，揭示行业从冲量到规范化的转折逻辑，具产业参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzI3OTEwMDQwNw==&amp;mid=2649970833&amp;idx=1&amp;sn=4ea428dc91119a52f50a79ae192d62f3&amp;chksm=f2fd849a1dd971f7834a1f84f10c44873f7217d4a9aa3ce69bf6a4294916018136485d1edcb3#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 豹变 </span></a><span class="text-remarks">，作者：高泽，编辑：邢昀，原文标题：《AI跑量剧被清算，「内容农场」的好日子到头了？》</span></p><p><br /></p><p>告别“薅补贴”与冲量狂欢，短剧生意该怎么做？</p><p><br /></p><p>短剧行业变天了。</p><p><br /></p><p>2026年12月1日，国家广播电视总局召开微短剧专项治理推进会，部署八个方面重点治理举措，纠治低俗化与同质化倾向，大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等套路题材占比，要求不得通过推荐与搜索算法加权加热雷同作品。</p><p><br /></p><p>同时监管明确提出，年底前全量取消“看剧送现金”功能，落实“凡播必审”“全量人审”。</p><p><br /></p><p>监管之下，平台也开始大力整改，12月10日，红果短剧发布公告显示，2026年11月至今，红果短剧已拦截、下架8.5万部违规微短剧。</p><p><br /></p><p>短剧圈被掀起一层层震动。12月1日晚政策风声传出后，有工作室连夜整理自查表并登上社交平台热搜；不少依赖低质冲量剧的AI团队紧急裁员或修改片名、调整排期；也有从业者把这次治理视为行业告别野蛮生长、走向规范化的转折点。</p><p><br /></p><p>事实上，在这轮监管信号出现之前，国内短剧市场尤其是AI短剧赛道，已经历一轮分化与退潮。低质冲量剧扎堆导致流量被严重稀释，头部平台免费看剧模式的万播收益一路走低，单纯靠“刷量”“薅补贴”或套模板批量生产的打法越来越难以为继。</p><p><br /></p><p>当政策红线与市场冷暖叠加，无论是做AI短剧、AI漫剧，还是坚守实拍短剧与探索海外市场的从业者，都在想一件事：接下来到底该怎么活？</p><p><br /></p><p class="text-big-title" label="大标题">“内容农场”玩不转了？</p><p><br /></p><p>闷墩儿（祝康钧）团队的AI短剧在腾讯端拿到过榜单第一，但决定他要不要留下这支团队的，是另一个数字：一万次播放能分到多少钱。</p><p><br /></p><p>过去一年多，AI短剧一度被视作低成本、高效率的“造富捷径”，不少团队试图用AI快速生成海量内容，去博取平台流量与分账。但在多位从业者的观察中，这一赛道早已高度内卷，甚至陷入“越做越亏”的尴尬境地。</p><p><br /></p><p>闷墩儿是四川网络微短剧行业专委会副主任、闷墩儿导演工作室创始人，他表示，自己团队曾成立过50多人的AI组，累计做过70多部剧，随着市场越来越卷，在一些平台万播收益一路跌到几毛钱，而人工与打磨成本无法同步压低，整个投产比变成负数。同时他判断AI短剧行业将要迎来一轮出清，最终在2026年9月解散了AI组。</p><p><br /></p><p>潍坊六八九动漫创意有限公司创始人周晓彤也经历了万播收益从200元左右，下滑到十几元乃至五六元区间，单纯靠平台流量分账很难赚钱，公司从6月起便转而以商业化项目为主。</p><p><br /></p><p>大家都感受到，AI让剧做得更快，但供给激增，收益却越来越低。AI短剧工作室负责人容文指出，国内免费短剧本质上是广告引流工具，万播收益下降早在6月伴随上剧数量暴涨就已显现，真正决定留存的依然是内容品质。</p><p><br /></p><p>在这样的背景下，12月的专项治理，又收紧了这套“跑量打法”赖以运转的几个环节。</p><p><br /></p><p>闷墩儿认为，转向“全量人审”后，过往AI内容导向隐晦不良与画面劣质、审美低下的作品都会被卡掉。潍坊六八九动漫创意有限公司导演负责人沈子静也表示，将高质量作品放入推荐池，限制推荐高度相似的穿越、重生套路剧或雷同剧名，实际上是在倒逼团队回到前期脚本与内容精品化上。</p><p><br /></p><p>总体来说，这轮治理打击的是那些只想快速捞钱、制造同质化内容的“内容农场”型公司，对认真打磨剧本和质量的团队反而是一种利好。</p><p><br /></p><p>不同体量团队在这轮调整中的处境，也呈现出不同的境况。百人以上甚至规模更大的公司，资金储备更厚、抗压能力更强，能够支撑更重的项目与买量投入。</p><p><br /></p><p>几十人的中小工作室介于中间，一旦过度依赖单一平台或单一打法，就容易在收益下滑中感到吃力，但也正因为体量适中，部分团队能够更快收缩战线或调整业务重心，比如周晓彤就通过末位淘汰将自有团队控制在30人左右，集中力量做商业项目。</p><p><br /></p><p>规模更小的，甚至一个人在做“一人公司”（OPC），虽然试错成本低，但面对算力支出、审核周期与市场竞争，单打独斗的容错率并不高。</p><p><br /></p><p class="text-big-title" label="大标题">遭AI碰撞后，实拍短剧找“活路”</p><p><br /></p><p>在AI短剧声量最大的阶段，实拍短剧一度被外界看作“夕阳赛道”甚至面临被判“死刑”的危机，大量资方转投AI，实拍剧组的开机数量随之大幅萎缩。不过，从闷墩儿的观察来看，实拍短剧并没有彻底失去空间，只是资方流向与剧组运作方式发生了变化。</p><p><br /></p><p>闷墩儿的工作室自2021年切入短剧以来，一直以真人实拍为主。高峰期时，工作室在成都本地有4个导演组，加上河北和武汉共6个组，每月能拍七八部甚至十来部单部成本几十万、上百万元的精品剧。</p><p><br /></p><p>AI短剧冲击后，实拍业务量一度骤降到每月只有一两部甚至断档，工作室也不得不精简规模。不过，随着部分资方发现AI短剧并不像想象中那样好赚钱，近期已有资金开始回流，工作室重新接洽后，单个组一个月又能排到10部左右的低成本下沉短剧。</p><p><br /></p><p>对于12月出台的专项治理举措，闷墩儿认为，对实拍短剧的直接冲击相对有限。他表示，真人短剧早在2026年6月就经历过一轮更严格的平台红线整顿，萌宝等敏感题材早已提前受限，此次新规对实拍的影响主要集中在片名规避与排期顺延上。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-13/4b3177fa-59e5-46b0-a22d-a34d78aeb6f3.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">曾登上微博热搜的一份“剧本自查表”，</p><p class="text-img-note" label="图片备注">受访者提供</p><p><br /></p><p>但是想要在微利环境下赚钱，仍然需要把“控成本”贯穿到每一个生产环节。闷墩儿表示，工作室目前主打的40集、60分钟平台最低收片标准下沉剧，总成本被严格压在6万到8万元之间，60集、100多分钟的体量则控制在15万元左右。</p><p><br /></p><p>为了实现这个成本，团队在剧本阶段就围绕自有资源定制故事、刻意减少转场次数，拍摄场地全部依托本地资源免费解决，演员避开高价头部、专挑性价比高的腰部演员或有潜力的年轻新人，剧组工作人员则从过去的“日结”改为“月结”，依靠固定班底每月连拍10部剧的规模效应，把单部人工成本摊薄了一大半。</p><p><br /></p><p>由于6万至8万元拍出了接近十几万元的成片质感，平台在上线前就能给出相当于其成本50%左右的保底预付款，再叠加合作资方背后的产业扶持补贴，单部剧未上线就能确认八九成的成本能够收回，即便个别剧目上线后表现平平，亏损也仅在一两万元以内，资方完全能够承受。</p><p><br /></p><p>在闷墩儿看来，当大批低质同质化的AI“跑量剧”在严审下被清理出局后，平台流量与观众注意力不再被海量粗制滥造内容稀释，反而可能为扎实的实拍短剧腾出更多关注空间。</p><p><br /></p><p>但从商业化角度来看，下沉剧要比精品剧好做很多。闷墩儿表示，精品剧动辄80万元起步，还要协调头部演员档期，资金回收不确定性太强。反而是成本可控、两到五天就能拍完、最快22天即可上线的下沉剧，在当前环境下更容易回本盈利。</p><p><br /></p><p class="text-big-title" label="大标题">谁能走通下一程？</p><p><br /></p><p>面对国内平台流量内卷、题材与审核双双收紧的现实，不少短剧团队开始尝试寻找新的业务方向。从受访者的实践来看，政企与文旅定制、工具与课程赋能，以及借道海外短剧切片切入全球市场，是其中几种具有代表性的探索路径。</p><p><br /></p><p>一条偏向稳健的路线，是跳出C端平台分账的单一依赖，与企业、地方机构合作承接宣传或主题短剧。</p><p><br /></p><p>周晓彤所在的潍坊六八九动漫创意有限公司，原本深耕二维、三维动画并长期服务全国各地政企单位。AI技术成熟后，团队顺势将原有客户积累转化为AI漫剧与主题宣传片订单，先后承接了多个优质单位的项目，公司年营收在300万至400万元左右。</p><p><br /></p><p>周晓彤坦言，这类业务虽然剧本沟通和领导审片周期动辄一两个月，且需要深入做地方史实、民俗和服饰背调，不能像爽文那样随意架空，但客户有明确预算立项、回款及时，在平台分账承压时为团队提供了更稳的业务来源。</p><p><br /></p><p>另一条路径，是把自身在工作流与制作上的积累转化为工具与教育产品，做产业链上的“卖铲子”的人。</p><p><br /></p><p>周晓彤团队在发现外部账号积分难以量化管理员工人效后，自研了集成账号管理与AI工作流的平台，每人每天精细打磨3到5分钟成片；同时，他们还开发了老年人生回忆录、教师教案辅助及医患硬件结合等垂直AI智能体。</p><p><br /></p><p>与此同时，出海成为不少从业者试图绕开国内题材与跑量限制的重要方向。容文指出，国内短剧是免费引流模式，而海外是付费消费市场，用户愿意为好内容买单，但这也意味着海外市场同样排斥低质冲量，必须靠精品内容取胜。</p><p><br /></p><p>宇弟所在的杭州漫剧公司虽然在海外跑出了骄人的成绩，但他也提醒，出海做剧并不适合所有团队：他们每天买量就要烧掉十几二十万美金，作为特约机构有更高的万播收益才能保证基本盈利。而新入局的普通机构过审周期长达7至15天，且万播收益已跌至1美金左右，出海未必比在内地发展更稳妥。他曾接触过一支20多人的团队，砸进70多万元制作AI短剧却颗粒无收。</p><p><br /></p><p>正因如此，对于经验与资金有限的中小团队和个人创作者，宇弟提出了一条更轻量的切入方式——做已有海外短剧的“高光切片”推广与分销。</p><p><br /></p><p>创作者无需自己买剧本、烧算力，只需一台电脑、一部手机和约100元账号启动成本，从平台接入已获版权授权的短剧，利用自动剪辑与去重工具截取前3到5秒强吸引力片段，在TikTok、Facebook等允许站外导流的社媒矩阵发布并挂载剧场链接。一旦海外用户点击付费解锁，推广端就可分得充值流水。</p><p><br /></p><p>宇弟表示，公司内部一名普通运营借助自有Agent群控200多个账号，测试期单月收益就达到5700美金，孵化的一组新人账号一周也跑出了4500多元人民币收益。在此基础上，后续还能进一步延伸到海外App拉新以及AI短剧跨境电商带货。</p><p><br /></p><p>但他也提示，当前的收益很大程度上是因为目前处于风口红利期，谁都不能、也不应该为将来的收益打包票。</p><p><br /></p><p>这些不同的尝试，也映照出当前环境下一种可能的生存逻辑：在跑量退潮与规则重塑的阶段，围绕自身既有优势去拆解成本与变现路径，或许比盲目追逐下一个风口更为关键。</p><p><br /></p><p>（应受访者要求，文中容文、宇弟是为化名）</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 承认自己的AI不如友商，微软反而涨了</title>
-        <link>https://www.huxiu.com/article/4913126.html?f=rss</link>
-        <guid isPermaLink="false">43f377fff64e3807a81c219342a837165608984fc2259db2041446b86e072afc</guid>
-        <pubDate>Sun, 13 Dec 2026 15:07:41 +0800</pubDate>
-        <author>硅碳变量</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以微软AI战略转向为切口，揭示其放弃前沿竞赛、转向成本效率的资本逻辑，结合股价与资本开支数据，提供反共识的产业分析视角。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/Ct2AceOMmQ66SGFbHENF3A" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 硅碳变量 </span></a><span class="text-remarks">，作者：沈浪</span></p><p><br /></p><p>据《商业内幕》报道，微软AI部门CEO穆斯塔法·苏莱曼表示，微软有意让自家AI模型落后于OpenAI和Anthropic的顶尖模型两到三个月，因为冲击绝对前沿的成本非常高，而规模化策略已被证明行之有效。</p><p><br /></p><p>在任何行业，CEO公开承认自己在关键技术上落后都是公关事故。可这一天，微软收盘上涨1.90%，报458.57美元。</p><p><br /></p><p>在此之前，该股过去5个交易日跌5.88%，整个12月跌5.88%，年初至今跌5.18%，过去52周跌5.09%。</p><p><br /></p><p>市场焦虑的从来不是微软的模型排第几，而是那笔一年上千亿美元的资本开支什么时候回本。</p><p><br /></p><p class="text-big-title" label="大标题">01.最贵的那一步，不用自己迈？</p><p><br /></p><p>在旧金山举办的一场活动中，微软AI首席执行官穆斯塔法·苏莱曼表示：“我们以50%的成本实现了世界领先的性能。”</p><p><br /></p><p>其中，微软AI部门11月发布的安全专用模型MAI Cyber 2 Flash很有代表性，虽然它不算微软最强的那类模型，但在一个具体任务上把成本和效果同时压到了对手够不着的位置。</p><p><br /></p><p>微软称，在衡量真实漏洞发现能力的CyberGym-E2E基准中，MAI Cyber 2 Flash取得92.3%的任务成功率，略高于GPT-6 Astra的91.5%，而微软披露的每任务成本不足后者的2%。</p><p><br /></p><p>Insight Enterprises的评估称，MAI Cyber模型相较GPT Profile的token效率高出20%，意味着完成类似安全任务时可能消耗更少的计算资源。</p><p><br /></p><p>与此同时，微软首席执行官萨蒂亚·纳德拉纳德拉在11月举行的“Dealbook”会议上也表示，落后于行业最前沿三到六个月其实是一个“非常理想的位置”；因为这样既能保持较高的计算效率，又能通过与OpenAI持续至2032年的合作协议，从OpenAI的模型中实现盈利。</p><p><br /></p><p>但这不意味着微软不训练大模型，微软与OpenAI重新谈判协议后，于去年11月成立由苏莱曼领导的新研究团队，启动内部研发。微软仍将训练更大模型，并计划把训练计算规模提升至现有模型的1000倍，但不会把大量算力投入前沿突破，而是更重视规模扩大及成本效益。</p><p><br /></p><p>这是一门可以折旧的生意：算力变成产能，产能按用量卖给客户，投入先落到资产负债表上，再分年摊进成本。而押注前沿突破不一样，按现行会计准则，研究性投入基本要在当期费用化，钱花出去换来的可能是一次跃迁，也可能只是账面上不留资产，失败无法递延到未来。</p><p><br /></p><p>从这个操作来看，微软选择只做工程，把赌注留给别人，顺带把赌桌租出去。</p><p><br /></p><p>所以这套说法在逻辑上站得住，站不住的是“省钱”这两个字。数据显示，微软第四财季物业和设备支出为358亿美元，同比增长约110%，全年此类开支达到1159.5亿美元，较上一财年的645.5亿美元增长近80%。</p><p><br /></p><p>包括融资租赁获得的资产在内，第四财季微软的资本支出达到410亿美元，低于分析师预期的425亿美元。以约1900亿美元的微软今年支出指引计算，全年支出将较上年增长61%，以会计核算调整后的支出指引1750亿美元计算，全年支出将增长56%。</p><p><br /></p><p>可以说，微软没有少花钱，它换掉的是风险，也就是把不可摊销的赌注换成可折旧的支出。</p><p><br /></p><p>前沿研发是固定成本极高且失败不可摊销的赌注，微软就投OpenAI和Anthropic，用股权和云资源换敞口。然后，再通过Azure和Foundry把它们的模型卖给客户，赚的是算力消费和营收分成，不是每一次调用的抽佣。</p><p><br /></p><p>这个结构虽然很漂亮，但有一个前提是期权卖方愿意继续履约。</p><p><br /></p><p class="text-big-title" label="大标题">02.买单的人不看榜单</p><p><br /></p><p>微软在2026财年第四季度报告中披露，其商业剩余履约义务（RPO）达到6780亿美元，同比增长84%。管理层预计，约30%的积压订单（约2000亿美元）将在12个月内转化为收入。</p><p><br /></p><p>这个数字表面上看是前沿客户在疯狂下单，但剔除OpenAI后，剩余履约义务仍增长25%。公司称，本季度商业剩余履约义务的环比增量全部来自前沿模型企业之外的客户，2026财年微软云收入中近90%也来自这类客户。</p><p><br /></p><p>微软云的绝大部分收入来自那些不自己训练前沿模型的客户，他们租算力、调模型、做微调和跑推理，只是不参与那场烧钱的军备竞赛。</p><p><br /></p><p>换个思路来说，实验室买的是可能性，毕竟多一分能力就多一种下一代模型的解法，所以它们为边际性能付溢价。而企业买的是确定性，主要看调用能不能稳定跑完，账单会不会突然翻倍以及审计时能不能说清数据去了哪儿。</p><p><br /></p><p>一个在为上限付费，一个在为下限付费。</p><p><br /></p><p>每个客户都想要适合当前任务的那个模型，而判断依据是质量、延迟、成本和合规。真正的取舍并不在更好和更便宜之间，因为专用模型在一个窄任务上可以同时赢下质量和成本，被牺牲的是通用性。而合规更是算不上变量，它是一道门槛，过不了就没有后面的比较。</p><p><br /></p><p>比如，DoorDash已将中国月之暗面的Kimi K2.6模型接入内部代码审查流程，用于处理较低阶的开发工作，仅在高难度任务中保留Anthropic等美国模型；初创公司Lindy将其全部AI代理流量从Anthropic转移到了DeepSeek v4，称每年可节省数百万美元的推理成本。</p><p><br /></p><p>事实上，可替换性本身就是一种筹码。</p><p><br /></p><p>云计算与数据化研究所在《2026年上半年Token云服务市场价格走势观察》一文中提到，2026年1至9月，国内代表性大模型场景成本呈现结构性分化，不同模型之间的价格带宽显著拉大。轻量模型，如豆包Lite、通义Turbo/Flash、DeepSeek轻量等成本整体下降，降幅约35%—40%；而旗舰模型，如DeepSeek V4 Pro、豆包Seed 2.0 Pro、Kimi K3等成本整体上升，涨幅约60%—233%。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-13/219bc671-15b2-45e1-ae8a-add90d526da0.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p><br /></p><p>一端是成本在塌陷，一端是溢价还站着。这种分化不是定价混乱，而是市场在重新分层：能力仍然可以被排成一条线，但采购不再沿着这条线下单。</p><p><br /></p><p>事实上，需求不是一座只供着塔尖的塔，而是一座底座极宽的塔。写代码补全、客服摘要、合同比对、告警研判，这些任务每天吞掉巨量调用，增量的大头落在“够用”那一层。它们不是不需要强模型，而是没有一个非最贵的那档不可。</p><p><br /></p><p>现在的问题就是前沿模型的高溢价，究竟能守住多少调用量？而守住的那一部分，够不够摊掉它全部的固定成本？</p><p><br /></p><p>如果只有5%的任务真正需要前沿模型，那剩下的调用量就是自研模型的战场。不是因为它更强，而是因为它更便宜且就在同一张账单上。客户不必重开一次采购，也不必再做一轮合规，切换的摩擦被压到了最低。</p><p><br /></p><p>过去两年，定价权跟着独家能力走，只有它能做，所以它敢开价。现在这层独家性在变薄，定价权没有转移到采购方手里，而是买方比价，价格向边际成本靠。现如今是谁握着货架和账单，谁就可以同时对上游和下游有话说。</p><p><br /></p><p>但整个推演有个前提，就是前沿和次前沿的差距不能拉开。一旦有些任务只有它能干且长期只有它能干，分层的逻辑就失效了。但这个过程不会发生在几个季度里，得走完一两个采购周期。</p><p><br /></p><p>到那时，“够用”这个词会突然变得很贵。</p><p><br /></p><p class="text-big-title" label="大标题">03.中间商的位置，从来不牢</p><p><br /></p><p>微软是OpenAI最大的投资人之一，也是Anthropic的投资人；它还是这两家最前沿模型的销售渠道之一，通过Azure和Foundry把模型卖给客户；同时，它自己的研究团队正在训练可能替代它们的模型。</p><p><br /></p><p>投资人、渠道商、潜在竞争者，三个角色压在同一家公司身上。</p><p><br /></p><p>苏莱曼认为，既然客户通过微软就能获得最前沿的AI模型，微软便没有必要执着于追赶绝对前沿。还表示，“我们的基本原则是确保客户拥有选择权，再利用客户的选择以及模型商品化趋势，推动价格性能曲线下移。”</p><p><br /></p><p>不可否认的是，微软的货架确实够大。数据显示，Azure云服务年化收入突破1000亿美元，同比增长43%，Microsoft 365 Copilot的付费席位也超过了3000万，Foundry客户达到10万家。</p><p><br /></p><p>这套分发能力，是模型商品化之后它手里仍然值钱的东西。虽然模型的差距在收窄，但入口不会，因为客户可以换一个模型，却很难换掉自己的工作流。</p><p><br /></p><p>直到2025年，微软与OpenAI的协议还限制其独立开发通用人工智能。2025年10月双方重签协议，限制解除；11月，微软组建了由苏莱曼领导的新的研究团队。</p><p><br /></p><p>而到2026年4月，微软与OpenAI双双在官网发布公告，对延续七年的合作框架作出重大调整。微软对OpenAI模型及产品的IP授权延至2032年，同时改为非独家，且微软不再向OpenAI支付收入分成，而OpenAI向微软的分成延续至2030年。</p><p><br /></p><p>可见，条款是可以重谈的，但每一次重谈都是交换，主动权不再由任何一方单方面握着。</p><p><br /></p><p>微软一直以来的从容，都是建立在两个伙伴仍把其当作主要渠道之一的前提上。然而，这个前提正在变薄，OpenAI已经多云，Claude早就三家都上。</p><p><br /></p><p>目前来看，微软的选择在能力趋同、任务分层且客户按任务难度采购的世界里几乎是最优解。为前沿多付的钱买到的是几个月的领先，而这份领先的期限短于算力的折旧周期。</p><p><br /></p><p>如果把资源压在中端模型、推理效率和分发上，反而能吃到最大的一块调用量。当然，量不等于利润，低价段的毛利要靠规模和效率硬撑。大部分云收入来自前沿模型公司之外的客户就说明需求端已经跑通，但盈利端还没到能下结论的时候。</p><p><br /></p><p>在这种情况下，微软的处境不会立刻变差，因为它手里还握着合作伙伴的模型，需求爆发时Azure反而先受益。变差的其实是位置，从唯一的必经之路变成其中一条可选之路。它押的从来不是某条技术路线，而是所有路线都得经过它。</p><p><br /></p><p>所以接下来要看的不是榜单上的分数，而是分数背后的价目表。</p><p><br /></p><p>其一，前沿模型的高溢价是否还守得住。如果守得住，说明能力断层还在，微软的中端策略就只是“经济型市场”的生意；如果守不住，说明商品化真的来了，其今天的位置才配叫战略。</p><p><br /></p><p>有意思的是，11月18日，OpenAI一次上了两款模型。Astra打高难度专业项目，Sol打日常工作，API输入输出价格比上一代各降20%，缓存输入降60%。</p><p><br /></p><p>其二，企业多模型采购的比例是否上升。用得再多，只要默认模型不动，议价就还是纸面上的。如果升，说明客户真的在比价；如果停，未必是回到了只买最强，也可能是把量并给一家换了折扣。</p><p><br /></p><p>其三，两个伙伴的直客占比，以及它们的算力采购是否仍集中在Azure。前者衡量货架还值多少钱，后者衡量房东的位置还稳不稳。</p><p><br /></p><p>苏莱曼预计，AI到2027年可能在许多数字化知识工作任务上超越人类，到2028年则肯定能够做到。</p><p><br /></p><p>但这套打法真正的软肋在于，如果变强的只有一家且领先得足够久，落后两个月就会从成本优势变成生存问题。到那时，一家把最强模型交给伙伴去做的公司，会发现自己站在货架旁边。</p><p><br /></p><p>货架还在，只是产权正在被重新谈判。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 中国分子，坐上全球镇痛主桌</title>
-        <link>https://www.huxiu.com/article/4913120.html?f=rss</link>
-        <guid isPermaLink="false">3670a3074692fe1d4b1ab207271b0634e5a8ce4d4fb8313a8523036328adf270</guid>
-        <pubDate>Sun, 13 Dec 2026 14:39:26 +0800</pubDate>
-        <author>同写意©</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以1.95亿美元融资为切口，揭示中国镇痛管线授权给美国新锐公司的产业信号，并关联PHP孵化Metsera的背景，提供资本转向非阿片类镇痛药的深度分析，具长期参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzU4MzAxNTg0NQ==&amp;mid=2247580020&amp;idx=1&amp;sn=435dc1f16526a0285299313d16b7233d&amp;chksm=fc6d2fcfe97ae6808d9b70de592a9d91c55197ffa25fd92ee3ca635a29ae3df270146c22a477#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 同写意Biotech </span></a><span class="text-remarks">，作者：写意君</span></p><p><br /></p><p>一笔1.95亿美元的融资，把一条中国管线，推到了全球非阿片类镇痛药竞赛的前排。</p><p><br /></p><p>12月11日，成立仅一年的生物技术公司Niroda Therapeutics走出隐身模式，宣布通过A轮和B轮融资筹得1.95亿美元。</p><p><br /></p><p>投资方名单，包括Population Health Partners（PHP）、F-Prime Capital、New Enterprise Associates、LAV Fund、Alpha Wave Global、Monograph Capital、BB Biotech、腾讯投资和Norwest Venture Partners。</p><p><br /></p><p>在疼痛治疗这个沉寂了数十年的领域，一笔接近2亿美元的早期融资本身就足以说明资本的转向；而更值得中国产业界关注的是，这家公司的核心临床资产之一，来自广州。</p><p><br /></p><p>TONACEA</p><p><br /></p><p class="text-big-title" label="大标题">01</p><p><br /></p><p class="text-big-title" label="大标题">PHP“第二台发动机”，为何押注疼痛</p><p><br /></p><p>Niroda或许还不算知名，但它的孵化方PHP，正是减重领域明星公司Metsera的缔造者。</p><p><br /></p><p>Metsera于2022年由PHP与ARCH Venture Partners共同创立，2025年1月登陆纳斯达克，同年11月被辉瑞以最高约100亿美元的价格收入囊中。</p><p><br /></p><p>PHP董事长兼创始普通合伙人Clive Meanwell，同时也是Niroda的联合创始人兼高级顾问。换句话说，Niroda是从一个已经验证过“孵化—上市—天价并购”链条的机构中生长出来的第二个赌注，方向从代谢疾病换成了疼痛。</p><p><br /></p><p>疼痛的市场逻辑并不难理解。全球超过10亿人受到疼痛困扰，但过去几十年患者的选择几乎没有发生根本性改变，阿片类药物的成瘾风险始终是一把悬在头上的刀。</p><p><br /></p><p>Vertex的Nav1.8抑制剂Journavx于2025年1月获得FDA批准，成为首个上市的新机制非阿片类镇痛药，才真正让“选择性钠通道阻滞”从遗传学假设变成了可商业化的临床现实。</p><p><br /></p><p>Niroda的CEO Eshan Vasudeva在融资宣布时直言，这是一个非常清晰的FIC与BIC的故事。PHP在此时下注，赌的不是概念，而是一个已经被初步验证、但远未被满足的市场。</p><p><br /></p><p>值得注意的是腾讯的参与。在中国创新药出海从“个案”走向“系统能力”的当下，腾讯出现在一家纽约临床阶段生物技术公司的A/B轮名单中，多少说明，中国资本和中国资产正在同一张桌子上参与全球疼痛赛道的基础设施级布局。</p><p><br /></p><p>TONACEA</p><p><br /></p><p class="text-big-title" label="大标题">02</p><p><br /></p><p class="text-big-title" label="大标题">一条广州管线，如何进入全球BIC叙事？</p><p><br /></p><p>Niroda最核心的临床资产NR-2501，是一款Nav1.8抑制剂，正在美国推进急性疼痛二期临床，并计划于2027年扩展到慢性疼痛。公开信息显示，这款候选药物由Niroda从广州费米子科技引进，交易不包括大中华区权益。</p><p><br /></p><p>广州费米子成立于2015年，是一家以AI驱动小分子发现为特色的中国生物技术公司。其Nav1.8抑制剂FZ008-145被描述为“全球第二、国内首个高选择性第二代Nav1.8抑制剂”，2023年已将该分子在大中华区的权益独家授权给健康元，2024年初在中国启动临床一期。</p><p><br /></p><p>也就是说，费米子在Nav1.8这个靶点上，同时完成了“大中华区授权给本土药企”和“大中华区以外权益授权给Niroda”的双轨安排。</p><p><br /></p><p>Niroda将NR-2501定位为“潜在的BIC”，并在一期研究中观察到宽剂量范围内的良好药代动力学、安全性和耐受性，以及在冷加压试验中强烈的剂量反应——这是Nav1.8靶点结合的药效学标志物。</p><p><br /></p><p>这件事的产业含义超出了单一分子的交易。</p><p><br /></p><p>长期以来，中国创新药在离子通道领域的角色更多是fast-follower。但Nav1.8是一个由人类遗传学强力验证的靶点：SCN10A功能获得性突变与疼痛表型之间的因果关系，在学术界已经积累了数十年的证据。</p><p><br /></p><p>费米子能够在Vertex之后、在全球范围内较早推出一款进入临床的高选择性第二代Nav1.8抑制剂，并将大中华区以外权益出售给一家由顶级美国VC孵化、腾讯参投的公司，说明中国在这一细分赛道上的发现能力已经开始被全球BIC叙事所吸纳。</p><p><br /></p><p>这不是一个me-too出海的故事，而是一个中国源头分子被嵌入全球竞争性临床开发框架的案例。</p><p><br /></p><p>TONACEA</p><p><br /></p><p class="text-big-title" label="大标题">03</p><p><br /></p><p class="text-big-title" label="大标题">组合疗法的赌注，与中国创新的下一站</p><p><br /></p><p>Niroda的差异化并不止于NR-2501单药。它的第二个临床项目，是将NR-2501与NR-2507联用。</p><p><br /></p><p>NR-2507是一款Nav1.7抑制剂，于2025年底从韩国iN Therapeutics引进，交易总额最高约5.06亿美元，同样不包括中国和韩国权益。</p><p><br /></p><p>Nav1.8和Nav1.7在疼痛信号传导中扮演互补角色：Nav1.8更多参与伤害性信号的产生和传导，Nav1.7则在外周疼痛神经元的阈值设定中起关键作用。Niroda报告称，在原代人类疼痛神经元中，两款分子表现出协同作用，公司正在健康志愿者中开展评估这一同类首创组合的一期临床。</p><p><br /></p><p>这里有一个耐人寻味的结构：Niroda的“组合拳”一端连着中国（Nav1.8，来自广州费米子），一端连着韩国（Nav1.7，来自iN Therapeutics），而公司本身由美国VC孵化、腾讯参投。</p><p><br /></p><p>东亚在电压门控钠通道领域的早期发现积累，正在被整合进一个面向全球注册性开发的临床阶段公司。这或许是当前生物医药地缘格局中最现实的一种协作形态：源头创新分散在多个区域，临床开发和商业化能力集中在资本和监管经验最密集的节点，而中国资产在其中占据的不是边缘位置，而是一个临床阶段支柱分子的位置。</p><p><br /></p><p>当然，风险同样清晰。</p><p><br /></p><p>Nav1.7靶点尽管拥有人类遗传学的强验证，但历史上多个Nav1.7抑制剂在临床中未能兑现预期疗效。Niroda的组合策略本质上是在赌“Nav1.8+Nav1.7”的协同效应能够超越单靶点药物的天花板，而这一假设目前只有临床前和1期层面的数据支撑。</p><p><br /></p><p>Vertex的Journavx已经先行上市，礼来通过收购SiteOne Therapeutics拿到了Nav1.8资产，大型药企的卡位已在成形。Niroda的1.95亿美元，买的是在2027—2028年读出关键二期数据、并在“第二或第三个上市”的位置、凭借BIC特性和组合疗法切走份额的入场券。</p><p><br /></p><p>但对中国创新而言，Niroda融资的意义不在于它最终能否超越Vertex。意义在于，当全球疼痛赛道最受关注的新锐公司搭建其核心管线时，一个来自广州的分子被放在了BIC的赌桌上。</p><p><br /></p><p>这比任何单笔授权交易的金额都更能说明，中国在离子通道这一硬核小分子领域的能力积累，已经开始进入全球竞争性临床开发的上游链条。</p><p><br /></p><p>参考资料：</p><p><br /></p><p>1、Niroda debuts with$195M to rival Vertex and Lilly in non-opioid pain space</p><p><br /></p><p>2、Niroda,a well-funded pain drugmaker,debuts with a plan to challenge Vertex</p><p><br /></p><p>3、Lilly to expand its pain pipeline with acquisition of SiteOne Therapeutics</p><p><br /></p><p>4、Latigo laces up for$247M IPO to fund non-opioid pain drug rival to Vertex’s Journavx</p><p><br /></p><p>5、Suzetrigine,a Non-Opioid Small-Molecule Analgesic:Mechanism of Action,Clinical,and Translational Science</p><p><br /></p><p>6、FDA Approves Non-Opioid Treatment for Moderate to Severe Acute Pain</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 70万家中餐馆，为什么没有一个世界级品牌？</title>
-        <link>https://www.huxiu.com/article/4913131.html?f=rss</link>
-        <guid isPermaLink="false">9c9b709c01555568cff64200c8f7b8403fb0d4c594535ee001104d86645c7857</guid>
-        <pubDate>Sun, 13 Dec 2026 15:30:04 +0800</pubDate>
-        <author>正和岛</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以70万海外中餐馆与3900亿美元市场为背景，用500人调研数据揭示中餐品牌认知高度集中于熊猫快餐等少数品牌，提出文化认同与商业品牌成功脱节的深层问题，具备产业分析价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&amp;mid=2651416804&amp;idx=1&amp;sn=6156f68c8e653a296769bb931d008ac1&amp;chksm=bc277d64bc0ad2e60b8ac78d7396c63f1358c7db56149b1704b4b3b8c95be810f1154f4d40b5#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 正和岛 </span></a><span class="text-remarks">，作者：散人</span></p><p><br /></p><p>2026年12月1日，中餐申遗成功。随着“中餐——中国人关于食物烹饪及享用的知识和实践”被列入人类非物质文化遗产代表作名录，中国的人类非遗项目达到46项，数量雄踞世界第一。</p><p><br /></p><p>消息传来，无数国人振奋不已。毕竟中餐代表的不只是一道道美味佳肴，更是中国人关于食材、烹饪、饮食与日常生活的一整套文化体系。</p><p><br /></p><p>但文化上的认同，不等于商业与品牌上的“成功”。</p><p><br /></p><p>在调查了500名美国主流消费者后，中国连锁经营协会与WEFOOD、MenuSifu联合发布了《2025餐饮出海报告（美国篇）》，结果显示：当被问到能想起哪些中餐品牌时，26%的人说Panda Express（熊猫快餐），13%的人说P.F.Chang’s（华馆），其他品牌普遍不到2%，还有8%的人一个也想不起来。</p><p><br /></p><p>这些人不是不吃中餐。正相反，他们中有4%每周多次吃中餐，20%每周吃一次，38%每月吃一次，频率不算低。世界中餐业联合会发布的《2026中餐品牌全球化观察报告》也显示，截至2025年底，海外中餐馆的数量超过70万家，遍布180多个国家和地区，全球中餐市场规模达到3900亿美元。</p><p><br /></p><p>这无疑揭示了中餐在海外的真实处境：吃的人很多，但能被记住的品牌很少。</p><p><br /></p><p>这不禁让人好奇：海外明明有那么多中餐馆，为什么迟迟没有出现一个像麦当劳、星巴克、肯德基那样，被全球消费者熟悉并认可的中餐品牌？</p><p><br /></p><p>这或许也是中餐申遗成功后，更值得思考的问题。</p><p><br /></p><p class="text-big-title" label="大标题">缺的不是数量，是“质量”</p><p><br /></p><p>什么样的餐饮品牌，称得上是全球餐饮品牌？</p><p><br /></p><p>很遗憾，餐饮行业目前还没有一套公认的全球品牌认证标准，但基于大众的朴素认知，至少有三个要素可供参考：在当地消费者中，有多少人能叫出品牌的名字？又有多少人愿意为品牌持续付钱？以及品牌能否在不同市场实现稳定复利？</p><p><br /></p><p>这三个要素，分别对应品牌认知、品牌价值与经营复制能力。</p><p><br /></p><p>比如海外中餐，吃亏就吃亏在品牌认知与品牌价值上。虽然70万的门店数量看着唬人，但它们中的绝大多数都是华人移民开的家庭店、夫妻店，招牌也多半是“中华料理”“北京饭店”等通用名。“便宜”“量大”，就是它们留给海外的最深印象。但它们在养活了一代又一代移民家庭的同时，也让世界最早品尝到中国味道，这份功劳绝不该被遗忘。</p><p><br /></p><p>相比之下，诸如麦当劳、星巴克、肯德基等品牌，在品牌认知、品牌价值与经营复制能力上都有着出色表现。在Brand Finance发布的《2026全球餐饮品牌价值25强》中，麦当劳（426亿美元）、星巴克（370亿美元）、肯德基（165亿美元）就包揽了前三的位置。包括三者在内的美国品牌，更是一口气占据了榜单的18个席位。</p><p><br /></p><p>好消息是，中国也有三家品牌上榜：蜜雪冰城（46亿美元）首次入围，排第12；海底捞（44亿美元）排第13；瑞幸咖啡（24亿美元）排第19。</p><p><br /></p><p>细心的朋友可能已经发现，上榜的这三家中国品牌，一家卖奶茶，一家卖火锅，还有一家卖咖啡。除了火锅，其他品类似乎都与传统印象中的“中餐”相去甚远。</p><p><br /></p><p>这不是巧合。</p><p><br /></p><p>中国连锁经营协会发布的《2026中国餐饮/新茶饮出海品牌50榜单》印证了这一点：截至2025年底，已上榜的中餐品牌在海外共开设门店6801家。其中，“茶饮”是出海的绝对主力。尤其是蜜雪冰城，海外门店数断崖式领先（4153家，占比高达61%）。相比之下，中式正餐在海外的开拓要和缓许多，哪怕是表现最好的海底捞，也只开了126家海外门店。</p><p><br /></p><p>拉开双方差距的，除了复制难度，还有决策链路的不同。</p><p><br /></p><p>比如买一杯奶茶，老外不需要搞懂什么是中国文化，消费决策相对直接；但如果是火锅，或者更复杂一些，点一桌川菜，他就得先理解川菜是什么？点菜时有什么讲究？怎么吃才更正宗？总之背后涉及一连串中式餐饮文化与习惯，决策链路也因此被拉长许多。</p><p><br /></p><p>问题在于：中餐的文化丰富度，并不会自动转化为品牌的海外竞争力。决策链路越长，意味着品牌的复制难度越大。但中餐最具特色与价值的地方，恰恰是决策链路被拉长、最难被复制的那部分。</p><p><br /></p><p class="text-big-title" label="大标题">越正宗，越难出海？</p><p><br /></p><p>中餐的优势，或者说最具特色与价值的地方在哪里？每个人都能说出几点，比如菜系丰富、做法多样、食材广博、风味鲜明，以及文化底蕴深厚等。</p><p><br /></p><p>但当这些优势进入海外经营场景时，往往会转变为商业化的难题。</p><p><br /></p><p>1.菜系越丰富，品牌越难聚焦</p><p><br /></p><p>中餐是由不同地域、不同食材、不同烹饪方法构成的庞大体系。比如川菜讲究麻辣鲜香，粤菜注重食材本味，淮扬菜讲究刀工与火候……总之各有各的特色。</p><p><br /></p><p>在国内，消费者本就对各大菜系与地方风味有一定认知，品牌当然可以根据不同特色找准自己的位置。但在海外，消费者对中餐的认知还比较模糊，如果品牌想要把更多菜系与风味放进同一张“菜单”，只会失去聚焦，增加消费者的理解成本。</p><p><br /></p><p>2.技艺越复杂，越依赖厨师经验</p><p><br /></p><p>英国哲学家迈克尔·波兰尼曾说：“我们知道的，多于我们能说出来的。”他把这种能掌握但很难用语言完全说明白的知识，叫做“隐性知识”。</p><p><br /></p><p>中餐的烹饪技艺，很多时候全靠厨师的个人经验与手感，是典型的“隐性知识”。正如中国烹饪协会会长杨柳所说：“各类烹饪技法都很讲究火候分寸，不能全靠仪器定死参数。这也正是这些手艺的珍贵之处，没办法完全用标准化、程序化全部替代。”</p><p><br /></p><p>但这就带来一个问题：一道菜越正宗，就越依赖做它的那个厨师；越依赖厨师，品牌就越难复制/标准化，越难扩大规模与影响力。</p><p><br /></p><p>3.食材越讲究，供应链越复杂</p><p><br /></p><p>除了厨师，很多中餐之所以正宗，也离不开特定的（核心）食材与调料。把这些东西从中国运到海外，不仅要考虑物流成本，还需要面对当地的食品进口标准、检验检疫等问题。大量改用当地食材？又可能出现口味变化等问题。</p><p><br /></p><p>如果是一家或少数几家店，还可以靠跨境物流和第三方供应商硬撑；如果门店数量继续增加，就必须考虑建立与自身规模相匹配的供应链体系，否则成本与成品都会失控。</p><p><br /></p><p>4.文化越深厚，消费者的理解门槛也越高</p><p><br /></p><p>中餐的魅力不只有味道，也体现在背后的深厚文化底蕴。但就像之前提到的，文化不会自动转化为吸引力，对于那些不熟悉中餐文化的海外消费者来说更是这样。</p><p><br /></p><p>据行业人士透露，在中餐申遗的过程中，当翻译到“制备和享用中餐”时，相关团队曾先后考虑过eat（吃）、share（分享），但最后还是选择了enjoyment（享用）。</p><p><br /></p><p>享用，意味着有人、有场景、有气氛，这无疑构建起中餐独特的文化叙事与线下场景。但需要人、场景、气氛才成立的东西，往往是最难复制/标准化的。</p><p><br /></p><p>以上四组矛盾，核心其实都指向同一个问题：中餐的价值与复制难度息息相关。想要在海外实现稳定复利，品牌就必须要付出更多的成本与代价。</p><p><br /></p><p>中餐出海真正要解决的，也从来不是“要不要标准化”的问题（标准化是必然），而是应该把标准化做到什么程度？</p><p><br /></p><p>比如茶饮，标准化了配方与制作流程，但保留了不同茶底的口味；又比如火锅，标准化了锅底与蘸料，但保留了灵活的食材搭配方式。相比之下，火锅之外的其他中式正餐，可以梳理清楚核心工艺、关键调味与制作流程后，找到标准化与非标准化的边界，避免走向另一个极端，把所有菜品都做成流水线产品。</p><p><br /></p><p>事实上，标准化从来不是把中餐变成没有个性的“工业产品”，而是让它们在换了厨师、换了城市甚至国家后，依然能保留最重要的味道。</p><p><br /></p><p class="text-big-title" label="大标题">“共性”背后的“个性”难题</p><p><br /></p><p>餐饮出海，说到底是要做好一件事：把人换成系统。任何餐饮品牌想要走向世界，都要经历从依靠老板和厨师，到依靠标准化流程与管理体系的转变。</p><p><br /></p><p>这无关国界，更不是中餐出海独有的难题。</p><p><br /></p><p>麦当劳在法国的经历就很有代表性。1972年，麦当劳在法国开出第一家门店，但真正融入当地市场并非易事。此后几十年间，麦当劳逐渐调整菜单和门店体验，让产品更符合法国消费者的饮食习惯。它的经验说明，全球化不是把一套产品原封不动地搬到另一个国家，而是要在保留品牌核心的同时，学会适应当地市场。</p><p><br /></p><p>又比如星巴克，2025年11月宣布将与博裕资本成立合资企业，由后者持有星巴克中国零售业务60%的股权。作为全球最大的咖啡连锁品牌，星巴克在中国发展了20多年后，显然意识到一个更懂中国市场、实力同样强劲的合作伙伴的重要性。</p><p><br /></p><p>不难看出，餐饮品牌在海外遭遇发展难题是普遍现象。但在此基础上，中餐还有自己的三道坎要迈。</p><p><br /></p><p>1.如何改变已有的海外认知？</p><p><br /></p><p>日料、韩料、泰餐出海时，很多市场对它们知之甚少，可以从零开始建立新的品牌形象。</p><p><br /></p><p>但中餐不行，那70万中餐馆已经给世界留下“便宜”“量大”的深刻印记。虽然这带来了更庞大的消费基础，但也在一定程度上“锁死”了自己的发展上限，并引发了一个更棘手的问题：对于后入场、所图更大的中餐品牌来说，如何改变已经有的市场认知，建立自己的品牌形象？</p><p><br /></p><p>改写旧的品牌形象，显然比从零开始建立新的品牌形象更难。</p><p><br /></p><p>2.缺少企业之外的更多支撑</p><p><br /></p><p>泰国从2002年起就持续推动泰餐出海，并逐步形成了包括Thai SELECT（泰精选）在内的海外推广与认证体系。该认证由泰国商务部推动，主要从口味、食材、厨师水平、卫生和服务等方面进行评估，为海外消费者识别正宗泰餐馆提供参考。换句话说，老外只要走进有Thai SELECT认证的泰餐馆，心里就有底。</p><p><br /></p><p>日本农林水产省则每两年统计调查一次海外日料店的数量，并持续追踪日料在海外的普及度，为日本的农林水产品与食品出口策略提供参考；韩国政府也在持续调查海外韩餐企业的经营情况，并根据市场变化制定针对性的支持政策。</p><p><br /></p><p>相比之下，中餐馆在海外普遍处于单打独斗的状态，很多事情只能靠自己摸索，但尴尬之处在于：大多数海外中餐品牌都没有蜜雪冰城、海底捞那样的试错底气。</p><p><br /></p><p>3.行业内尚未就“正宗”达成共识</p><p><br /></p><p>提到中餐，总绕不开“正宗”两个字，但“什么才算是正宗中餐？”这个问题，国内目前都很难说有一个统一的标准答案。</p><p><br /></p><p>不同于泰餐可以通过认证建立一些基本共识，中餐包罗万象，更有不同菜系、不同地域、不同民族的饮食传统。如果标准过于宽泛，就失去了认证的意义；如果标准过于具体，又可能把丰富的中餐品类压缩成少数几种代表菜，无法服众。</p><p><br /></p><p>这也意味着，海外中餐更需要一套能够识别其基本品质、帮助海外消费者建立认知与信任的公共体系。</p><p><br /></p><p>换句话说，海外中餐缺少的不只是几个成功品牌，还包括品牌与市场之间的那层支撑：让消费者看得懂，让从业者学得会，让企业找得到资源，让产业形成协同的“中间层”。</p><p><br /></p><p class="text-big-title" label="大标题">从走出国门，到真正扎根海外</p><p><br /></p><p>说到底，中餐出海不是没有机会，而是要完成从“把店开出去”到“把体系建起来”的转型升级。</p><p><br /></p><p>这既需要品牌找准自己的位置，也需要行业逐步补齐公共能力：</p><p><br /></p><p>1.先找到适合自己的品类，再稳步推进</p><p><br /></p><p>日料出海主要靠寿司和拉面，韩料则主要靠炸鸡和烘焙，中餐其实也跑出了茶饮（尤其是奶茶）、火锅、麻辣烫等几个品类。虽然它们中有的不那么“中餐”，但这就是客观事实：产品边界越清晰，决策链路越短，品牌越容易复制。</p><p><br /></p><p>进一步说，茶饮和麻辣烫等品类，可以依靠标准化与供应链效率，先建立门店密度；火锅和地方菜等品类，则需要更重视单店体验、城市选择和海外消费者培育；一些具有鲜明文化特色的高端中餐，或许更适合先建立品牌认知和定价能力，再逐步扩大规模。</p><p><br /></p><p>总之，品牌不是菜品越多越好，而是消费者能不能记住你最擅长什么。</p><p><br /></p><p>2.品牌可以本土化，但不能失去自己的核心</p><p><br /></p><p>本土化要建立在充分理解当地消费者需求，且保留品牌核心的基础上。</p><p><br /></p><p>这是无数海外餐饮品牌走向全球化的经验之谈，同样适用于中餐：口味、菜单可以根据消费者需求适当调整，点餐方式和用餐体验也可以重新设计。但如果为了迎合海外市场，放弃自己的核心风味与产品特色，就真的得不偿失。而真正有效的本土化，从来都是让消费者更容易理解中餐。</p><p><br /></p><p>这背后，也关系到品牌的定价能力。同样一道菜，消费者愿意支付多少钱，不只取决于食材成本，也取决于他对品牌、品质和体验的认知。中餐出海不能永远停留在价格竞争，还要让消费者看到产品背后的（文化）价值。</p><p><br /></p><p>3.供应链和组织能力要走在门店扩张的前面</p><p><br /></p><p>如果门店只有一家或少数几家，企业还可以依赖跨境物流和第三方供应商。但随着门店增加，供应链的稳定性、采购成本和食品安全管理都会变得更加重要，企业必须建立与自身规模相匹配的供应链体系。</p><p><br /></p><p>海底捞在海外的发展就给业界提供了有益的思考。从特海国际2025年年报披露的经营情况来看，海底捞的海外发展不仅涉及门店扩张，也涉及标准化运营、管理体系建设和本地化经营。换句话说，海底捞在海外市场的开拓，重点不只是在海外开了多少家店，更在于它正在尝试把一整套餐饮组织能力带到海外的不同市场。</p><p><br /></p><p>值得一提的是，出海并不意味着门店数量只能增不能减。还是以海底捞为例，2025年新开13家海外门店的同时，也关停了9家门店。总之根据市场情况调整布局，及时关停经营不理想的门店，同样是经营能力的一部分。</p><p><br /></p><p>4.企业之外，还需要行业把“中间层”搭起来</p><p><br /></p><p>这不是某一家餐饮企业能独立完成的事情，也不应该全部交给企业自己摸索。毕竟搭建“中间层”不是易事，已经超过企业的能力上限，至少包含四方面的内容：</p><p><br /></p><p>1）建立合适的行业认证与品质标准，让海外消费者更容易识别优质中餐；2）加强厨师培训与技能认证，让烹饪技艺得到传承；3）建立更持续、可信的海外市场数据库，让企业知道市场在哪里、消费者是谁；4）推动餐饮品牌与食品加工、调味品、冷链物流、厨房设备等上下游关联方的协同出海。</p><p><br /></p><p>比如日本农林水产省推动的“日本产食材支持店”认证制度，就为餐饮出海带来更大的想象空间：除了餐饮消费，海外餐馆也可以成为本国食品产业出海的稳定渠道。</p><p><br /></p><p>中餐出海同样如此。有供应链与品牌体系作支撑，有海外中餐馆作渠道，中餐出海才有可能从单个企业/品牌的探索，变成更大规模的产业协同出海，最终成为中国供应链走向全球的重要一环。</p><p><br /></p><p class="text-big-title" label="大标题">结语</p><p><br /></p><p>回到中餐申遗成功，它让世界进一步看见，中餐不只是一道菜、一种味道，更是中国人关于食物与生活的一整套文化实践。</p><p><br /></p><p>但文化被看见，不代表能在商业竞争中自然胜出。</p><p><br /></p><p>从数量惊人但海外影响有限的中餐馆，到被海外消费者真正熟悉并选择的中餐品牌，中间还隔着供应链、人才、组织、行业协同等环节。这些事情虽然不像名菜那样引人注目，却决定着中餐能否在海外真正扎下根。</p><p><br /></p><p>这是条充满挑战的道路。</p><p><br /></p><p>好消息是，中餐申遗成功，证明了世界正在理解中餐。接下来，就需要企业与整个行业共同努力，让世界在理解中餐之后，愿意一次又一次地选择中餐。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 收入造假？融了三轮的AI明星公司黄了</title>
-        <link>https://www.huxiu.com/article/4913128.html?f=rss</link>
-        <guid isPermaLink="false">24cebbd7ee21039a1a0cf368aeb63e9a31ff12949a7d669f25dd9d0637b60103</guid>
-        <pubDate>Sun, 13 Dec 2026 15:08:46 +0800</pubDate>
-        <author>投中网</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：独家披露印度AI明星公司Rocket因ARR造假近10倍导致融资告吹、平台关停的完整事件，包含尽调细节、投资人名单和创始人背景，对AI创投泡沫和财务尽调有高参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzkwMjUxNTkwNQ==&amp;mid=2247639270&amp;idx=1&amp;sn=1adaeace5d698375271d906414095ebb&amp;chksm=c12cbabee5235fb9526e331bfb1fa9d70e0e04ec8c910f7cfd6dc0f6b0b240f84cb28806c757#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 投中网 </span></a><span class="text-remarks">，作者：黎曼，编辑：王庆武</span></p><p><br /></p><p>ARR差10倍，融资告吹。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-13/e52e4a92-4d69-4276-9f9f-d8a6ca26af65.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">本文字数4394</p><p class="text-img-note" label="图片备注">手搓量丨89%AI含量丨11%</p><p><br /></p><p>印度AI明星编程公司Rocket将于2026年12月31日正式关停平台。半年前，它还在按5亿美元估值推进一轮4000万至5000万美元的融资，如今账户、项目和托管的网站将一起注销，估值一夜成空。</p><p><br /></p><p>转折来自一份尽调。11月，印度媒体披露，Rocket向潜在投资人报的年化经常性收入（ARR）约6000万美元，安永进场做完财务尽调，认定的数字仅在数百万美元量级，两者差了近10倍。事件披露后，融资随即告吹，业务开始停摆。</p><p><br /></p><p>Rocket的故事，本来是一个标准的印度式逆袭：一个古吉拉特邦农村出来的年轻人，他没有选择去大城市求职，而是在苏拉特这座二线城市靠软件外包起家，八年后转做产品，四年时间把公司做成了风投争抢的AI明星。</p><p><br /></p><p>在Rocket原本计划的新融资中，360 One Asset将领投2000万至2500万美元，Avataar等机构准备跟投。此前，它已完成3轮融资，当时估值停在6000万美元，投资人名单里还包括Salesforce Ventures、Accel和Together Fund，官网宣称有150万人用过它的产品。在印度创投圈，这无疑是一张漂亮的牌面。</p><p><br /></p><p class="text-big-title" label="大标题">印度AI新星，已完成3轮融资</p><p><br /></p><p>2013年，毕业即创业的Virani在做软件外包时攒下了第一桶金。这段经历为他日后的创业之路留下三样东西：钱、工程团队以及对企业怎么买软件的理解。</p><p><br /></p><p>2021年4月，Virani创办Rocket的前身，DhiWise，成立于古吉拉特邦的苏拉特。这座城市以钻石切割和纺织出名，离班加罗尔和孟买都很远，在印度AI创业版图上原本没有任何位置。</p><p><br /></p><p>Virani在一档播客里讲过自己的出身，家里早年一年收入不到15万卢比，他是家族里第一代工程师，没有任何的背景和资源。他非常努力。他在播客里讲过两句话，一句是：当年最怕拿一份3万卢比的月薪，觉得那种安逸会杀死他的饥饿感；另一句是：“internet does not have any zip code”，他的意思是，互联网不认地址，无论你在哪里，在知识面前和硅谷的人站在同一条线上。</p><p><br /></p><p>这也解释了他为什么想留在苏拉特创业。他希望能从自己的城市做出点东西，并且想让大家看到，只要产品足够好，在哪儿都能做。他提到一位在旧金山工作的印度人用Rocket，但怎么也想不到这东西来自印度，知道来自苏拉特后更不敢相信。他想改变的正是这种成见。</p><p><br /></p><p>这种远离科技中心、靠写软件硬闯全球市场的背景，恰是印度顶级风投最喜欢的叙事。苏拉特能跑出一家对标Lovable的公司，当地政府也是喜闻乐见，对其备受推崇。</p><p><br /></p><p>当时的DhiWise做的是开发者工作流工具，把Figma设计稿直接转成前端和后端代码，拿到了Product Hunt的Golden Kitty年度开发者工具奖。产品得到验证后也顺利拿到了融资。2022年5月，India Quotient与Dholakia Ventures投了250万美元；同年8月，Accel与Together Fund联合领投700万美元A轮。</p><p><br /></p><p>转折发生在2024年。大模型直接写代码的能力一年上一个台阶，设计稿转代码这类工具的价值被迅速削平。资本和用户都换了方向，团队也决定把攒了四年的工程底座重做一遍。</p><p><br /></p><p>2025年6月，新品牌和新定位在同一时间落地。Rocket.new公测。产品定位是Vibe Solutioning，从设计稿转代码，转成用户说一句话、平台生成完整应用。其底层接的是Anthropic、OpenAI和谷歌的模型。它的定价每月25美元起。2026年后，公司又加了生成咨询报告的功能。</p><p><br /></p><p>2025年9月，公司以新定位推进了第三轮融资，Salesforce Ventures领投1500万美元，Accel与Together Fund继续跟投，估值约6000万美元。不过，这里也有口径将它作为新品牌的种子轮融资。</p><p><br /></p><p>Virani当时给出一组数据：用户超过40万，覆盖180个国家和地区，付费订阅超过1万，ARR 450万美元，毛利率50%到55%。收入分布里，美国占26%，欧洲15%到20%，印度本土只有10%。</p><p><br /></p><p>同一场采访里，他还立了两个目标：2025年底ARR做到2000万至2500万美元，2026年6月做到6000万至7000万美元。</p><p><br /></p><p>现在回头看，这第二个目标，就是后来公司报给投资人的数字。</p><p><br /></p><p class="text-big-title" label="大标题">“投资人不再希望继续持有这家公司”</p><p><br /></p><p>转折点出现在2026年6月，也是目标兑现期。</p><p><br /></p><p>6月29日，《经济时报》最先披露了新一轮融资进展：融资4000万至5000万美元，估值5亿美元。九个月时间，估值从6000万美元涨到5亿美元，翻了八倍多。5亿美元对应6000万美元ARR。对一家增速惊人的AI应用公司，这个倍数并不算离谱。</p><p><br /></p><p>准备进场的两家机构来头不小，360 One Asset是孟买老牌资产管理公司，集团管理资产接近800亿美元；Avataar只投B2B和SaaS，管理规模10亿美元。</p><p><br /></p><p>这轮融资尽调分为两块，财务由安永做，法律由一家律所完成。Rocket说法律部分已经做完、没有发现异常。直到11月18日，Moneycontrol引述七位知情人士称，安永的财务尽调认定，Rocket的ARR只有个位数百万美元。同一批信源还提到，营销支出、发票与供应商付款也存在对不上的地方。</p><p><br /></p><p>投资人得知此事后，新一轮融资告吹。公司表态，账上的钱只够员工几个月的工资，计划关停项目。11月28日，Rocket给用户发了一封邮件：12月5日前用完剩余积分，12月6日起关掉消耗积分的开发功能，12月31日全部下线。有人把业务搭在Rocket生成的代码上，托管网站一并关闭，意味着域名解析、数据库和部署环境都要在一个月内搬走。12月7日，公司声明确认关停。</p><p><br /></p><p>对一家按5亿美元估值融资的AI编程公司来说，ARR是估值叙事的核心锚点；一旦这个锚被尽调击穿，融资崩溃就不奇怪了。</p><p><br /></p><p>但公司对外一直没有承认“财务造假”一事，还给出了另一套解释：Virani在9月底遭遇了一次几乎致命的健康事件，随后确诊严重心脏疾病，归期不定，投资人决定取消这一轮，等他回来再谈。发言人还强调收入没有问题，到账、账面与对外报告三者一致，财务尽调是没做完，不是出了问题。</p><p><br /></p><p>虽然事情还未有官方结论爆出，但从投资人的表现上却很说明问题。</p><p><br /></p><p>据《经济时报》报道，投资人不再希望继续持有这家公司，也没有足够信心让创始人独立监督清算过程，便委托外部机构主持。一份文件还显示，投资人希望剩余现金先用于各项结算，之后才轮到创始人和董事。</p><p><br /></p><p>据悉，这一轮融资推进期间，Sierra Ventures从Dholakia家族手里买了约500万美元老股。这笔老股交易的价格现在也被投资人翻出来质疑。</p><p><br /></p><p>除此之外，德勤被爆出正在洽谈以收购式招聘的方式接收Rocket约50名员工，还包括部分IT硬件，唯独不包括三位创始人。</p><p><br /></p><p class="text-big-title" label="大标题">印度出过更贵的教训，硅谷正在上演“数据大跃进”</p><p><br /></p><p>在热钱涌动的AI赛道，发生的谎言事件并不少。</p><p><br /></p><p>印度出过更贵的一次是AI独角兽Builder.ai。其于2016年成立，前身叫Engineer.ai，创始人Sachin Dev Duggal是印度人，公司虽然注册在英国，研发主力一直放在印度。Duggal毕业于帝国理工学院，14岁靠组装PC入行，17岁为德意志银行做过自动化套利交易系统，被媒体称作“AI界的马斯克”。</p><p><br /></p><p>这个故事卖出了很高的价钱。2023年5月，卡塔尔投资局领投2.5亿美元D轮，累计融资超过4.45亿美元，当时估值16.3亿美元。微软同期入股，还把它接进了自己的云服务。</p><p><br /></p><p>最后这家AI公司被爆出财务造假，同时还爆出AI是人工产出，并不是AI写的结果。这件事《华尔街日报》2019年就质疑过，但资本市场的热情丝毫未减，融资一轮接一轮。直到2024年3月，内部审计发现营收虚报20%到25%，游戏才开始散场。更多故事细节可以查看我此前报道的这篇文章：“欺骗投资人8年，这家AI独角兽破产了”</p><p><br /></p><p>这两家公司都属于AI编程赛道。不难发现，近几年虚报收入的公司多发生在AI领域。除此之外，也有媒体于近期爆出，硅谷在上演一场极其荒诞，甚至令人不安的“数据大跃进”。</p><p><br /></p><p>近期，一位曾在旧金山科技圈的创业者，在社交网络上发文拆穿当下硅谷AI圈的“游戏规则”：</p><p><br /></p><p>两周内拿下价值300万美元的实验室订单，乘以26，对外宣称年收入（ARR）约为8000万美元；将全年的所有订单都安排在同一个月内签署，然后把业绩最好的这个月，直接乘以12当作全年的数据；和朋友的初创公司、大学同学互相签署500万美元的意向书（LOI）。你签一个，我签一个。这在大型模型实验室和算力中心圈子里也屡见不鲜；花6美分一个的价格，去黑市买GitHub星标（Star）。</p><p><br /></p><p>“上一家靠和合作伙伴互换发票、吹出2.2亿美元营收的公司，现在已经破产了。令人难过的是，现在完全变成了一场格雷欣法则（劣币驱逐良币）的游戏，如果你不参与造假，你就会被淘汰。”这位创业者表示。</p><p><br /></p><p>Array Ventures的合伙人Shruti Gandhi也发表过对这类现象的看法：“这是ARR灌水。现在根本没有任何问责机制。”她指出创始人夸大收入时，最常用的辩护是：“大家都这么做。”</p><p><br /></p><p class="text-big-title" label="大标题">为什么会这样？</p><p><br /></p><p>一方面，在如今的AI大模型初创圈，ARR已经变成了一个可以被随意揉捏的橡皮泥。</p><p><br /></p><p>传统SaaS的ARR之所以可靠，是因为它对应着一份年度或多年期合约，Salesforce或Workday卖出去什么，一年能收多少钱，签约时就大致锁定了。AI编程公司不是这样。它们卖的是积分，是token消耗，是按用量计费——一个用户这个月狂写代码，下个月可能只偶尔改几行；一次“成功签约”可能只是试用期还没扣款的意向。所以经常性收入，在AI的用量计费模式下就变味了。</p><p><br /></p><p>另一方面，创始人有不得不这么做的理由：VC们只看这个。</p><p><br /></p><p>在顶级风投的模型里，如果你的ARR不能在一个季度内翻倍，连见合伙人的资格都没有。“如果你不刷单、不吹高ARR、不买星标，你的估值就会比别人低，你就招不到最贵的天才，你就买不到英伟达的显卡。”</p><p><br /></p><p>而投资机构内部也有“乐见其成”的原因：KPI压力、FOMO情绪。基金经理需要快速投出明星项目、推高账面回报，才能在下一期基金向LP（出资人）募资。创业者要下一轮的钱，VC要账面的回报，LP要有人接盘。这变成了一场击鼓传花式的循环。</p><p><br /></p><p>另外，大机构入场后，其他投资人跟投，也放大了这个问题。领投方的名字本身就是一种信用，跟投的人未必查得更深，但更不愿意做第一个质疑的人。于是估值在一轮轮跟投里越堆越高，真正被验证的东西反而越来越少。</p><p><br /></p><p>从Builder.ai从被媒体质疑到破产用了八年时间来看，这套机制的纠错周期，可能比大多数人以为的长得多。而且，这期间，投资人们都选择了视而不见。</p><p><br /></p><p>投中网原创</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] “幽灵药房”扎堆小区：合规流程被架空</title>
-        <link>http://www.infzm.com/contents/347138</link>
-        <guid isPermaLink="false">6041580157a68a034aa3262cc929caee2f7a27450025b8ed4b4ad780af0de116</guid>
-        <pubDate>Sat, 12 Dec 2026 21:25:52 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以《人民日报》实地核查15家线上药店注册地址全部大门紧闭为硬证据，揭示药品网售合规流程被系统性架空，触及监管制度与平台审核的结构性漏洞，事实密度高、公共价值强。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-12 09:58:12</i></div><p><img alt="幽灵药房。 农健/插画" border="0" height="1440" src="https://images.infzm.com/cms/medias/image/26/12/12/45ba98785a.jpg" width="1920" /></p>
-<p style="color: #999999; text-align: center;">幽灵药房。 农健/插画</p>
-<p>《人民日报》近日报道了线上售药乱象。有些线上药房所依托的线下药店是隐身的“幽灵药房”；有的卖处方药线上“秒开”处方，无实质诊疗过程；还有的打着药品名头售卖“李鬼”消字号、健字号制品。<br /></p>
-<p>《药品网络销售监督管理办法》规定，从事药品网络销售的，应当是具备保证网络销售药品安全能力的药品上市许可持有人或者药品经营企业。国家药监局对这一条的解读是，“药品网络销售企业必须是线下实体药品企业”。根据这一规定，没有线下实体药房，不允许在线上卖药。</p>
-<p>然而，《人民日报》记者来到某电商平台上15家药店公示的药品经营许可证的登记地址，这些门面全部大门紧闭，根本没有经营的痕迹。物业工作人员和附近居民都表示，从没见这些店铺开过门。当地负责药品监管的市场监管局相关负责人证实，确实存在一批“线上线下经营不一致”的药品经营企业。</p>
-<p>药品是一种特殊的商品，事关公众的身心健康。所以，国家对药品经营设置了更加严格的监管制度。如果允许纯线上的药店经营，那监管部门就难以对这些药店的药品来源、储存和运输条件等进行监管，药品的安全性难以得到保障，消费者权益也难以获得保障。</p>
-<p>除了没有实体店，这些“幽灵药房”也存在“挂羊头卖狗肉”的问题。有的虽然号称是“大药房”，也有药品经营许可证，却只卖保健品和食品。虽然法规并没有禁止药店卖保健品和食品，但广告法明确禁止保健品广告涉及疾病预防、治疗等功能。以“药房”之名为保健品背书，有打擦边球虚假宣传的嫌疑。</p>
-<p>除了保健品，有些“幽灵药房”还售卖和正规药品包装、名称相似的“撞脸药”“李鬼药”。比如，消费者要买治疗过敏性鼻炎的处方药“糠酸莫米松鼻喷雾剂”，到手的却是“糠酸喷雾剂”，外包装与正品几乎一模一样，却是消字号产品；买儿童常用药“开喉剑喷雾剂”，到手变成消字号“开喉箭喷雾剂”。</p>
-<p>这种“用李鬼代李逵”的行为，严重侵犯了消费者的知情权与公平交易权，属于欺诈行为，甚至可能涉嫌销售假药。如果消费者对药品和消字号、健字号产品的区别不甚了解，就可能误以为在这些店买到的都是“药”，把不具有治病作用的产品当药用，得不到治疗效果，有可能延误病情。</p>
-<p>为什么网上“幽灵药房”售卖“撞脸药”“李鬼药”会如此猖獗？这与不法分子钻了制度漏洞有关，也和一些监管部门疏于监管有关。</p>
-<p>根据《药品经营和使用质量监督管理办法》，只从事乙类非处方药零售的，提交申请材料和承诺书后，符合条件的，准予许可，当日即可颁发药品经营许可证，此后三个月内，药品监督管理部门再组织开展技术审查和现场检查。简化审批、先发证、后核查，本是一项便民措施，但却被不法分子利用，用虚假的承诺文件骗到许可证，就可以在网上卖药了。</p>
-<p>而发证之后疏于监管，迟迟不依法组织技术审查和现场检查，监管部门给不法分子留下可乘之机。据《人民日报》报道，临漳县市场监管局相关负责人介绍，药品监管队只有3名工作人员，2026年以来审批核发的药品经营许可证超过400张，有些企业未能在三个月内完成技术审查和现场检查。不到一年时间开出超过400张药品经营许可，每个工作日几乎要开出2张，确实不少，但这不能成为借口。工作人员只要实地探访，就根本不需要再费时间进行“技术审查”，“幽灵药店”恐怕早就被注销了。</p>
-<p>网上售药还有一类问题，就是“秒开处方”。根据相关规定，处方药必须凭医生处方才能购买。但药品电商平台往往与“互联网医院”打通，消费者想买某种处方药，下单后会自动跳转到网络问诊界面，只需简单填写个人信息，再勾选“已确诊”“不过敏”等内容，几秒钟后医生就开出处方，消费者就可以付钱买药。有的平台即使要求消费者上传线下医生开具的处方，但审核并不严格，连P图也能过关。</p>
-<p>这种流于形式的“秒开处方”，看似“方便”，但无疑直接突破了处方药管理制度，为诊疗和药品安全带来了极大的风险。而药和医属于不同部门监管，药监部门做好药品监管，卫健部门也要对互联网医院的诊疗活动做好监管，查处没有实质诊断而“秒开处方”的虚假诊疗现象。</p>
-<p>药品网上销售给消费者带来了便利，但安全也不容忽视。线上售药乱象的症结不在无法可依，而在合规流程被架空。“幽灵药房”有证无店钻空子，“撞脸”冒充药品，“秒开处方”让处方药管理制度沦为形式，侵害消费者权益，扰乱公平竞争秩序。药品网销应加强监管，推动跨部门协同、压实平台审核责任、让许可约束与处方审核回归实质，兼顾便利与安全。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 无罪释放的少年，不接受检察院“迟到的道歉”</title>
-        <link>http://www.infzm.com/contents/347140</link>
-        <guid isPermaLink="false">350b6ac6ae225caee6ad6395447f3a2cf912716964778aa568ccfdac2ea0e76a</guid>
-        <pubDate>Sat, 12 Dec 2026 21:25:52 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以蒋昊宇案检察院上门道歉的现场细节切入，还原国家赔偿执行中&#x27;消除影响、恢复名誉&#x27;的落地困境，呈现司法纠错程序末端的具体博弈，具法治个案长期参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <div><i>2026-12-12 14:00:00</i></div><p><img alt="2019年，14岁的蒋昊宇在学校遭多人围殴霸凌，持刀反抗，造成三名学生受伤。视觉中国图" border="0" height="1863" src="https://images.infzm.com/cms/medias/image/26/12/12/c0f8ad2a93.jpg" width="1920" /></p>
-<p style="color: #999999; text-align: center;">2019年，14岁的蒋昊宇在学校遭多人围殴霸凌，持刀反抗，造成三名学生受伤。视觉中国图</p>
-<p style="text-align: justify;">“我是代表吉首市人民检察院来的……向你表示赔礼道歉，接不接受？小蒋，你已经满20岁了。我现在征求你的意见，可不可以，这是法律规定的。”</p>
-<p style="text-align: justify;">2026年11月20日，湖南省邵东市砂石镇乌龙村村委会。湖南省湘西州吉首市人民检察院检委会专职委员李启明坐在蒋家人对面。他称自己受检察长委托，专程从吉首赶来，准备履行一份国家赔偿决定中的两项义务：在蒋昊宇（化名）户籍所在地发布信息，为他消除影响、恢复名誉；向他赔礼道歉。</p>
-<p style="text-align: justify;">李启明先介绍了蒋昊宇被羁押、被起诉和后来被法院宣告无罪的经过。他说，检察院此前已经支付国家赔偿金，这次来是要把剩下的工作做完。“这个工作已经做了99%了，就剩下1%了。”这个“1%”，是指消除影响、恢复名誉，以及向蒋昊宇本人赔礼道歉。</p>
-<p style="text-align: justify;">蒋昊宇没有马上回应。李启明几次问他是否接受道歉，并说只有他表态接受，自己才继续说下去。蒋昊宇没有明确表示接受，他和爷爷蒋佑华对检察院带来的公告有意见，认为公告没有说清办案机关错在哪里。双方围绕公告内容和道歉方式谈了一个多小时。</p>
-<p style="text-align: justify;">根据家属提供的现场录音，当天双方没有完成口头道歉。检察院工作人员随后在村委会公告栏张贴了公告。</p>
-<h4>人生改道</h4>
-<p style="text-align: justify;">这场未完成的道歉，距离湘西州中级人民法院作出国家赔偿决定，已经过去三年多。</p>
-<p style="text-align: justify;">2019年，14岁的蒋昊宇还是一名初二学生。他在学校遭多人围殴霸凌，持刀反抗，造成三名学生受伤。此后，他被羁押336天。2020年7月7日，吉首市法院认定他的行为构成正当防卫，宣告无罪。当天，他走出看守所。检察机关随后提出抗诉，后又撤回。直到2022年11月，无罪判决生效。</p>
-<p style="text-align: justify;">2023年10月，湘西州中级人民法院作出国家赔偿决定，要求吉首市检察院在蒋昊宇户籍所在地和曾经就读的吉首市第二中学发布相关信息，为他消除影响、恢复名誉，并由检察院有关负责人向他赔礼道歉。</p>
-<p style="text-align: justify;">然而，道歉“迟到”了三年。</p>
-<p style="text-align: justify;">2020年7月7日走出看守所后，他回到邵东老家农村。暑假结束，他重新到镇上的学校读初三。</p>
-<p style="text-align: justify;">“当时有一种重获新生的感觉。”蒋昊宇说。虽然此前经历了近一年的羁押，但他觉得事情已经过去，自己重新获得了自由。他开始憧憬未来，希望把成绩提上去，考上一所好高中。复学后的第一个月，他的数学成绩排在全班第一，总成绩班级前十。此前在吉首市第二中学读书时，他的成绩也一直不错，初一时曾排在班级第一。</p>
-<p style="text-align: justify;">但这种状态没有持续太久。检察院提出抗诉后，办案人员曾到他就读的学校找他询问情况。蒋昊宇开始担心自己会再次被抓。他说，自己每天都处于恐慌中，不知道什么时候会接到电话，被要求去派出所。虽然家人和身边的人告诉他，抗诉未必会成功，但他很难相信这些安慰，“被关押之前，他们也是这么安慰我的”。</p>
-<p style="text-align: justify;">他的成绩随之下滑。中考时，他没能考上理想的高中，只读了一所职业高中，入学不到一个学期就退学了。那段时间，家里为了打官司欠下十几万元债务。蒋昊宇觉得自己精神状态不好，已经无法继续读书，也想出去打工，减轻家里的负担。</p>
-<p style="text-align: justify;">退学后，他辗转广东东莞、佛山和邵阳等地做零工。未满18岁时，他只能做服务员、发传单等日结工作，一天收入50元至100元不等，还曾被黑中介骗走三百多元。成年后，他做过楼盘物业保安、餐厅服务员、网管和外卖骑手，收入不稳定。</p>
-<p style="text-align: justify;">“如果没有这些事情，我可能现在才大学刚刚毕业，可能还没有毕业，还在上大学。”蒋昊宇说。</p>
-<p style="text-align: justify;">检察院撤回抗诉那年，他18岁，他感到如释重负，觉得压在身上的大山突然消失了，“有种不真实感”。但心理上的影响并没有立刻消除。失眠和斑秃持续困扰他，直到2026年才明显好转。即使现在，他夜里想起过去，仍会心痛难过。这些年，他一直避免回忆案件经过，家人也尽量不在他面前提起。</p>
-<p style="text-align: justify;">在老家，偶尔有人调侃他曾被关押的经历，问他“在牢里面过得怎么样”。也有家长叮嘱孩子不要和他玩。遇到这些，他通常只是敷衍着，不会争吵辩解，但心里仍然难受。</p>
-<p><img alt="2018年，在吉首市第二中学读初一的蒋昊宇。受访者供图" border="0" height="1080" src="https://images.infzm.com/cms/medias/image/26/12/12/4a5db24b8d.jpg" width="1080" /></p>
-<p style="color: #999999; text-align: center;">2018年，在吉首市第二中学读初一的蒋昊宇。受访者供图</p>
-<h4>心理包袱</h4>
-<p style="text-align: justify;">这些经历并没有随着无罪判决和抗诉撤回而结束。</p>
-<p style="text-align: justify;">国家赔偿决定作出后，蒋佑华对赔偿金额不满意，主要精力也放在追究办案人员责任上，因此没有专门跟进赔礼道歉一事。直到2025年底领取约22万元国家赔偿金后，他才重新把这件事提上日程。他告诉南方周末记者：“九十九步都走完了，就差最后这一步，怎么可以止步不前。”</p>
-<p style="text-align: justify;">但在四川大学法学院教授韩旭看来，赔偿金的领取与赔礼道歉并不存在先后关系。国家赔偿决定生效后，检察机关就应着手消除影响、恢复名誉，不能等当事人领完赔偿金再道歉。</p>
-<p style="text-align: justify;">韩旭介绍，国家赔偿法虽然没有明确规定消除影响、恢复名誉和赔礼道歉的履行期限，但最高人民法院2014年发布的《关于人民法院赔偿委员会审理国家赔偿案件适用精神损害赔偿若干问题的意见》规定，赔偿义务机关应当自收到国家赔偿决定书之日起30日内，主动履行上述义务。逾期未履行的，赔偿请求人可以向作出生效国家赔偿决定的赔偿委员会所在法院申请强制执行。</p>
-<p style="text-align: justify;">韩旭认为，消除影响和恢复名誉的关键在于及时。“越早开展越好，不可能十年、二十年之后再来消除影响。到那时候，大家早就已经把当事人当成罪犯，就学、就业、婚姻都会持续受到损害，所以必须贯彻及时性原则。”</p>
-<p style="text-align: justify;">“考虑到蒋昊宇案发生时还是未成年人，因此恢复名誉工作更应尽早开展。”浙江大学立法研究院副研究员、法学博士蒋成旭告诉南方周末记者，对于未成年人，错误追诉造成的影响可能延伸到学校、老师和同学。检察机关应尽早澄清情况，让此前可能受到影响的人了解案件的最终处理结果。</p>
-<p style="text-align: justify;">蒋佑华认为，检察院应当主动履行赔礼道歉义务，不应等他“反复讨要”才来道歉。73岁的蒋佑华身体状况不如从前，血压不稳，外出为孙子奔波的次数也越来越少。蒋昊宇三岁时，父亲因病去世，母亲后来改嫁，他一直由爷爷奶奶抚养长大。</p>
-<p style="text-align: justify;">蒋佑华说，孙子虽然已经成年，但错案造成的精神伤害仍然存在。“他心里一直压着包袱。现在工作不顺，收入不稳定，心里面会生出怨气、戾气。”他希望检察院完成赔礼道歉，让孙子放下过去的包袱，好好生活，成家立业。</p>
-<p><img alt="吉首市人民检察院张贴的公告。受访者供图" border="0" height="943" src="https://images.infzm.com/cms/medias/image/26/12/12/571d83d579.jpg" width="810" /></p>
-<p style="color: #999999; text-align: center;">吉首市人民检察院张贴的公告。受访者供图</p>
-<h4>公告争议</h4>
-<p style="text-align: justify;">2026年11月20日上午，李启明一行来到乌龙村村委会。现场有蒋昊宇、蒋佑华及几名亲属，还有村干部。检察院方面来了三人，李启明负责沟通，另有工作人员记录。</p>
-<p style="text-align: justify;">蒋佑华提供的现场录音中，李启明说，这次前来主要是履行国家赔偿决定中的两项义务：一是在村委会张贴公告，为蒋昊宇消除影响、恢复名誉；二是向蒋昊宇本人当面赔礼道歉。他还提到，这次过来是因为蒋佑华多次找检察机关。</p>
-<p style="text-align: justify;">李启明现场拿出一份公告。公告写明，蒋昊宇曾被刑事拘留、逮捕并被提起公诉，后经法院认定构成正当防卫，无罪释放。公告最后表示，检察机关将按照国家赔偿决定，为蒋昊宇消除影响、恢复名誉。</p>
-<p style="text-align: justify;">蒋佑华对公告内容并不满意。在他看来，公告只是复述了案件经过，没有明确说明检察机关当年错误批捕、错误起诉。他认为，普通人未必能从“无罪释放”推导出检察机关办案有误。他希望公告直接写明检察机关在案件办理中错在哪里，并向蒋昊宇和村民澄清事实。此外，公告使用了大量“法言法语”，普通村民未必看得懂。</p>
-<p style="text-align: justify;">蒋昊宇称，他和爷爷的意见一样，公告只写了无罪释放，没有说明办案机关错在哪里，他希望检察院承认错误。</p>
-<p style="text-align: justify;">李启明向他解释，公告有固定格式，没有必要写过多案件细节。“无罪释放”已经概括了检察机关办案中的问题。“你所说的法律适用错误、批准逮捕错误、起诉错误，我们已经写清楚了，无罪嘛，无罪就代表我们检察机关犯错了。”他认为，法院判决无罪，已经说明检察机关此前办案有误，没必要再纠结公告中的具体字句。他还表示，公告已经经过领导同意和批准，“这两三百字还不代表我们的诚意吗？”</p>
-<p style="text-align: justify;">相较于在村里张贴公告，蒋昊宇更在意吉首市第二中学。这里是案件发生地，也是他希望检察院恢复名誉的重要地点。李启明称，同样的公告也会张贴在吉首市第二中学。截至发稿，蒋家人称，公告尚未张贴。</p>
-<p style="text-align: justify;">蒋昊宇希望检察院不仅在学校张贴公告，还能联系当年的班主任和任课老师到场见证。他说，案件发生后，自己被羁押，其他涉事学生继续在学校上课。在他看来，一些老师曾对案件产生误解，甚至认为他是施暴者。他希望检察院当着老师的面说明案件结果，让他们知道法院已经认定他无罪。</p>
-<p style="text-align: justify;">是否应邀请当年老师到场，李启明认为，国家赔偿决定没有作出这样的具体要求。</p>
-<p style="text-align: justify;">蒋佑华怀疑，这份公告能在多大程度上消除影响、恢复名誉。当天在场的乌龙村村干部也提出了类似疑问。他说，公告贴出来，实际上没几个人会去看。“恢复名誉，更多是让他们自己心里感觉得到恢复。实际上能有几个人看到呢？”</p>
-<h4>道歉分歧</h4>
-<p style="text-align: justify;">张贴公告之外，检察机关还要向蒋昊宇本人赔礼道歉。但这场当面道歉也不顺利。</p>
-<p style="text-align: justify;">根据现场录音，李启明提出，他代表检察院向蒋昊宇作口头赔礼道歉，但要求他先明确是否接受。他解释，如果蒋昊宇不接受，自己继续说下去也没有意义；如果接受，他再正式作出道歉。</p>
-<p style="text-align: justify;">蒋昊宇对这种道歉方式并不满意。他更希望检察院作出书面道歉，也认为公告和道歉都缺乏诚意。他认为，检察机关应该先把道歉的话说出来，再由当事人决定是否接受，而不是要求当事人先接受，检察机关才开始道歉。</p>
-<p style="text-align: justify;">几次沟通后，李启明没有继续道歉。他对蒋昊宇说：“你不接受，我说了也等于白说，那就是无效的，我今天的工作就白做了。”</p>
-<p style="text-align: justify;">蒋昊宇后来告诉南方周末记者，李启明反复询问他是否接受道歉，还说“你是成年人，要你表态，你已经20岁了，不能让你爷爷总是给你做主”，让他感到很大压力。他最终没有接受这次道歉。在他看来，检察机关的态度并不像是办错案后来道歉，反而像是在办案，要求他配合。“我觉得他们的态度并不诚恳。”蒋昊宇说。</p>
-<p style="text-align: justify;">双方“不欢而散”。检察院工作人员随后张贴公告，离开村委会。</p>
-<p style="text-align: justify;">如果当事人不接受，检察机关是否还需要再次道歉？在韩旭看来，如果此前的道歉没有完成，检察机关必须重新开展。但他强调，这不代表检察机关要无休止地道歉。法律虽然没有规定道歉的次数，“但只要办案方态度足够诚恳，绝大多数当事人都不会无理取闹，一般重新开展一两次就可以”。</p>
-<p style="text-align: justify;">蒋昊宇也希望检察机关继续履行道歉义务。他希望检察机关接下来在吉首市第二中学消除影响、恢复名誉时，还应当重新向他道歉，而且不能只采取口头形式。</p>
-<p style="text-align: justify;">如果检察院到吉首市第二中学张贴公告，是否还需要在学校向蒋昊宇赔礼道歉？韩旭认为，消除影响、恢复名誉和赔礼道歉都应当在侵权影响范围内履行。蒋昊宇的户籍所在地和就读学校都是重要地点，检察机关不能选择性履行。</p>
-<p style="text-align: justify;">蒋成旭对此有不同看法。他认为，张贴公告和赔礼道歉是两项不同的义务。公告面向的是当年知道此事的师生、村民，目的是消除影响、恢复名誉。赔礼道歉则是向蒋昊宇本人表达歉意。</p>
-<p style="text-align: justify;">蒋成旭认为，法律没有要求道歉地点必须与张贴公告的地点一致。如果检察院此前已经当面道歉，就不必在学校重复；如果还没有，就要补上。当然，如果双方愿意，检察院也可以在学校张贴公告时，当着当年老师的面说明情况并赔礼道歉。</p>
-<p style="text-align: justify;">对于公告是否需要修改，以及是否还会再次向蒋昊宇道歉，2026年12月9日，南方周末记者联系了李启明，截至发稿，未获回应。</p>
-<p style="text-align: justify;">蒋昊宇的代理律师王艳涛告诉南方周末记者，蒋家人接下来还计划继续追究相关人员的责任。</p>
-<p><img alt="如今，蒋昊宇在网上开设账号，发布反校园霸凌的内容。视频截图" border="0" height="960" src="https://images.infzm.com/cms/medias/image/26/12/12/f579bf1014.jpg" width="960" /></p>
-<p style="color: #999999; text-align: center;">如今，蒋昊宇在网上开设账号，发布反校园霸凌的内容。视频截图</p>
-<h4>名誉恢复</h4>
-<p style="text-align: justify;">公告贴出后，并没有一直留在村委会公告栏上。一个多小时后，蒋佑华将它取下，带回家保存。</p>
-<p style="text-align: justify;">他解释，取下公告，是因为公告使用了较多法律术语，担心村民看不懂，反而产生误解。更重要的是，他想把原件留作后续维权的证据。他复印了几份，准备在必要时向别人澄清蒋昊宇的案件经过。</p>
-<p style="text-align: justify;">一份公告，一场赔礼道歉，能在多大程度上消除影响、恢复名誉？在蒋佑华看来，这些做法远远达不到预期效果。蒋昊宇也认为，过去多年造成的影响不可能完全消除。但他希望，司法机关能以足够诚恳的态度道歉，是可以给他和家人一些心理宽慰的。</p>
-<p style="text-align: justify;">韩旭说，目前对消除影响、恢复名誉还没有统一的判定标准。从履行义务的角度看，赔偿义务机关只要在侵权影响范围内张贴公告、发布网站公示等，就可以视为完成了相关工作。但对当事人来说，错误羁押带来的心理创伤、名誉伤害，很难抹平。</p>
-<p style="text-align: justify;">“名誉补救的作用是有限的，没办法让一切回到案件没有发生之前的状态，这点我们要理性客观看待。”韩旭说。</p>
-<p style="text-align: justify;">蒋昊宇也不认为，一次道歉就能让过去的事情消失。</p>
-<p style="text-align: justify;">如今，蒋昊宇在网上使用“湖南吉首校园正当防卫案小蒋”这个账号，主要发布反校园霸凌的公益内容。他希望学校和家长重视校园欺凌，也希望其他遭遇类似事情的学生能够得到保护。</p>
-<p style="text-align: justify;">生活还要继续。拿到国家赔偿金后，蒋家建了一栋三层自建房，目前只装修了二楼，一楼和三楼仍是毛坯。建房是蒋佑华的想法。老家的旧房墙体开裂，成了危房。他希望把房子修好，给孙子留一个依靠，提振他的生活信心，“让他知道爷爷可以给他托底”。</p>
-<p style="text-align: justify;">剩余部分的装修，蒋昊宇打算以后工作赚钱了再慢慢完成。眼下，他准备先找一份普通工作，维持生活。谈到长远规划，他说自己还比较迷茫。</p>
-<p style="text-align: justify;">“不管怎么样，希望你从这件事情中间走出来，毕竟已经过去七个年头了，好好的过你的生活。希望你走出来，以后成为一个对社会有用的人，好好的孝敬你爷爷。”2026年11月20日，离开之前，李启明对蒋昊宇说。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 宽松世代又如何</title>
-        <link>https://www.huxiu.com/article/4913134.html?f=rss</link>
-        <guid isPermaLink="false">e4f7adcb21893fbdc591f074520714a58443ddcbb4de6263505c8bafd095d0a1</guid>
-        <pubDate>Sun, 13 Dec 2026 16:30:57 +0800</pubDate>
-        <author>刘知趣</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以日本宽松教育二十年社会实验为镜，剖析政策善意如何因家庭资源差异、终身雇用瓦解而加剧阶层分化与青年焦虑，对当下教育减负与就业困境有直接参照价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzU3OTU2ODY5MA==&amp;mid=2247487971&amp;idx=1&amp;sn=5530941570abd54bc281dc61e3623248&amp;chksm=fc0098eca898d2f9fb373e3298ea56d939233d2bfe21b460e148103149b246f84514c7385012#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 刘知趣 </span></a><span class="text-remarks">，作者：刘知趣</span></p><p><br /></p><p>2002年4月，日本文部科学省在全国公立中小学全面推行「宽松教育」（Yutori Education）。这项改革将中小学必修课程内容减少约30%，全面实行双休制，淡化分数排名，试图把学生从应试的高压中解放出来，培养自主探索的「生存能力」。</p><p><br /></p><p>第一批完整经历这场改革的年轻人，后来被称为是「宽松世代」（Yutori Generation）。2016年，同名日剧《宽松世代又如何》，讲述了这一代人长大后的真实处境：政策制定者原本想给他们一个自由、轻松的成长环境，但当这代人真正步入社会时，并没有迎来想象中的从容。</p><p><br /></p><p>公立学校少教的内容，需要家庭自行掏钱去上私立学校和课外补习；而终身雇用制的瓦解、劳务派遣和临时工岗的大量增加，企业也不再提供就业保障和耐心，年轻人在自由流动的表象下，陷入了更深的职业迷茫与生存焦虑。</p><p><br /></p><p>二十年前日本社会的这场试验，也有我们当下社会的几分样子。</p><p><br /></p><p>人们之所以总是很容易被「宽松」这个词打动，很大程度上，是因为上一代人吃够了「被管束」的苦。</p><p><br /></p><p>回看80后、90后的成长过程，很多人都会用「压抑」来形容。过去整个社会不太强调尊重「个体」这个概念，大家彼此之间有很多的干预和枷锁。美国心理学家伯妮斯·纽加顿（Bernice L.Neugarten）曾提出「社会时钟」的概念，说的就是社会默认一个人在什么年龄就必须做什么事，一旦没跟上节奏，就会面临周围人的审视与催促。</p><p><br /></p><p>正因为体验过这种被推着走的窒息感，当人们看到如今在「宽松」环境里成长起来的00后、10后这一代，在教育、职场、婚姻上都有了更为宽松的空间时，往往会认为这是一种时代的进步。但事实上，多数普通人的人生并没有因此变得更好。</p><p><br /></p><p>「宽松世代」看起来是给了个体更宽松的环境自由发展，实际上是学校、企业和公共机制都在后撤，把所有的责任都推给了个体自身和家庭，社会不再给予兜底。</p><p><br /></p><p>这确实可以让「天才」得到更好、更自由的发展，但也让普通人的人生有了更大的滑落空间。</p><p><br /></p><p class="text-big-title" label="大标题">|01学校不再替家长管孩子</p><p><br /></p><p>首先是在教育上。过去，60后、70后这代父母其实是很少直接参与到教育这件事本身。</p><p><br /></p><p>那时候的公立学校，把教育这件事全部都接了过去。你不好好学习、道德品质不好，老师是真的会教育，甚至是棍棒教育；父母知道了也不会觉得有什么，甚至会提二斤猪肉登门感谢老师。</p><p><br /></p><p>我记得很清楚，我上初中时有一次，春天桃花开得特别好，在上学的路上就顺手摘了几枝拿到了学校。后来被班主任知道了，是真的把我劈头盖脸收拾了一顿，然后告诉我说放学去跟那棵桃树道歉。现在想起来也觉得挺无厘头，但确实让我记住了这么做不对。</p><p><br /></p><p>包括说，时至今日，即便周围没人看着，我也不会随手扔垃圾，会议室没人就会随手把灯关掉。这也得益于小时候，我的老师在不断地去传递要爱护环境、节约用水用电、学不好习也得做好人这样的价值观；到了初高中，老师看到学生吃泡面，是会主动关心是不是没有生活费了的。那时候的老师，真的就是人生父母、指路明灯。</p><p><br /></p><p>在那样严苛的教育环境下，确实磨灭了一些「人才」，但这样的教育却也大大提高了国民素质的下限。</p><p><br /></p><p>现在的老师和学校，其实已经不再负责价值观传输了。</p><p><br /></p><p>什么是好的、什么是坏的，教育的责任已经全部还给了父母。当下主流的教育理念就是主张让孩子自己去探索喜欢的事物、去做判断。但实际上，孩子在18岁之前，都是处于一种混沌的状态，他就像是一块海绵，会不定向地从社会吸取价值观。</p><p><br /></p><p>如果家长不给孩子传输正确的价值观，那么孩子就会去短视频、社交平台和同学那里学。父母不对孩子的学习上心，老师就更不会管了。</p><p><br /></p><p>东京大学教育社会学家苅谷刚彦（Takehiko Kariya）在《教育改革与社会阶层》（Education Reform and Social Class in Japan）这本书中，通过长期的数据追踪，证实了这样一个结论：公立学校减少管束、把学习动力交给学生的「个人意愿」后，中上阶层的家庭，靠父母的投入依然能管住孩子的习惯；而普通家庭的孩子，在失去学校的督促后，课外学习时间和自控力会大幅下降，不同阶层之间拉开了一道明显的「激励鸿沟」（Incentive Divide）。</p><p><br /></p><p>如此看来，现在学校、社会确实尊重孩子的发展了，这也确实能让一些天才、奇才更好地被发现；但毕竟这群人是极其稀缺的，失去学校的管教和兜底，只会让天资一般、普通家庭的孩子的下限变得更低，责任全部都转移到了家庭身上。</p><p><br /></p><p class="text-big-title" label="大标题">|02职场不再替新人交学费</p><p><br /></p><p>其次是在职场上。过去的职场相当讲究「老带新」，哪怕是体制外完全市场化的工作，大家一般也会尽心尽力去带新人。</p><p><br /></p><p>这个过程中，领导难免会数落你几句；即便没有上下级关系，平级之间，对方也希望你能够快速上手把业务做成。</p><p><br /></p><p>这样关系其实是互利的：你学到了经验，把活儿干得更快，对方也能更轻松。</p><p><br /></p><p>如今的职场非常强调「尊重」个体，不能搞加班、不能打压、要鼓励式带新人。就像日剧《宽松世代又如何》里演的那样，坂间因为后辈操作订单失误且不以为然，严厉训斥了对方并带他登门道歉，结果第二天后辈就在群聊里发了辞职的消息，甚至还控告他职场霸凌。</p><p><br /></p><p>放在现实里也是一样，一言不合说不定就会被定义成职场PUA被「挂网上」，要么就是这人火速离职，留下一个烂摊子。</p><p><br /></p><p>几次折腾下来，大家在职场里都变得人心惶惶。一不小心，还会被贴上「不会带新人」的标签，那最稳妥的办法就是：尊重他人命运，新人随便发展。</p><p><br /></p><p>宾夕法尼亚大学管理学教授彼得·卡佩利（Peter Cappelli）在《为什么好人找不到工作》（Why Good People Can't Get Jobs）中做过统计：1979年，美国年轻雇员平均每年能获得约2.5周的企业内部培训；而现在，企业几乎砍掉了全部的新人培训投入，只想在市场上找不用培养的现成熟手。</p><p><br /></p><p>大家互相没什么感情，但是表面看起来彼此又更尊重了。总之就是随便，干不了可以走，觉得不爽也可以走；要是发现你没有积累起有价值的业务，那么就等下一轮优化提名额，所以离职率水涨船高。</p><p><br /></p><p>我发现从95后开始，在一个公司干满2年都已经算是时间不短的了。美国劳工统计局2024年的数据也显示，25~34岁的青年员工在同一家公司的中位在职时间已经跌到了2.7年。</p><p><br /></p><p>很多人走的时候，连招呼都不会打，就是在大家都下班走了之后把东西一收，仿佛从来没来过。工作成长、摸索业务和适应环境的责任，就此全部落到个体自己的身上。</p><p><br /></p><p class="text-big-title" label="大标题">|03不婚及离婚的隐形代价</p><p><br /></p><p>到了婚姻与亲密关系上，随着女性参与了更多的社会劳动，男女双方谁离了谁都能活。而传统婚姻确实捆绑了很多的责任和麻烦，走出这套框架，的确让一群事业非常成功的群体有了更多的选择，活得更轻松了。</p><p><br /></p><p>但走一条非常规的路，个体是需要付出很多代价的。普通人恰恰因为「普通」，要承受的代价甚至还要更大。</p><p><br /></p><p>这里的代价除了舆论之外，更多的是一些非常现实的难题：中年以后赚钱能力下降带来的经济压力、身体机能下降所需要的生活照料，以及长期的情感需求。</p><p><br /></p><p>很多人觉得说友谊也可以弥补。其实从现实来看，一段长久的友谊，经营所付出的成本、对人性的考验，并不比亲密关系低；而且友谊缺乏法律与共同财产的约束，稳定性远低于血缘和亲密关系。</p><p><br /></p><p>从前，社会对个体的要求很严苛，会严格要求一个人在什么年龄做什么事。那时候伴侣之间彼此的依赖性更高，结了婚就觉得是一辈子在一起的事情，不会想东想西，现在一言不合就可以分开，而这也会让普通人继续往下落的可能性变得更大。</p><p><br /></p><p>普林斯顿大学莎拉·麦克拉纳汉（Sara McLanahan）在《分化的命运》（Diverging Destinies）中提到过这种分化：第二次人口转变带来的婚育自由，让高学历、高收入群体依然维持着稳定的婚姻和双亲资源投入；而中下层普通群体则密集承受着高离婚率与单亲抚养的压力。</p><p><br /></p><p>明明之前你可能是一个人吃饱、全家不饿，离婚之后说不定还要独自带个孩子。无论男女，但凡是个负点责任的人，手头没多少积蓄、身边没人帮衬、还要拉扯孩子，这多少都会限制一个人再去职场打拼时可施展的空间。</p><p><br /></p><p class="text-big-title" label="大标题">|04尾声</p><p><br /></p><p>社会学家贝克（Ulrich Beck）在《风险社会》中提出过一个核心观点：现代社会的个体化进程，实质上是要求个人去为系统性的矛盾，寻找「个人传记式的解决方案」（Biographical Solutions to Systemic Contradictions）。</p><p><br /></p><p>很多时候我们看国外的国民素质似乎比国内更高、公共环境的要求更宽松，实际上，是因为国内很多事情有公共机制在给我们兜底。</p><p><br /></p><p>比如说在景区，一个人要是不小心从山上摔下去了，国内的景区说不定是要负责任的，所以到处都有护栏和管理员提醒；而国外这种宽松依赖什么？他们依赖的是商业保险。景区是不管的，悬崖边也不设护栏，每个人自己去买商业保险给自己兜底，自己对自己负责任。</p><p><br /></p><p>悬崖边不设护栏，只对装备精良的专业登山者意味着自由；对绝大多数的普通游客而言，那道护栏才是最后的安全底线。</p><p><br /></p><p>如此看来，这样的宽松世代其实很难真正帮到普通人。对于普通人来说，比起单纯地强调「自由发展」，更切实际的，是不要把所有的责任都推给个体和家庭，是有更多的「福利保障」来托底。</p><p><br /></p><p>就像与其放宽不婚不育的舆论环境，不如给生育这件事本身提供更多的社会保障。教育、养老、住房、医疗都是一样的道理。</p><p><br /></p><p>宽松世代，并不会让普通人的生活自动变好，不要被蒙蔽了眼睛。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 特朗普称撮合 TikTok 交易“为美国赚了 100 亿美元”，实际仅到账 25 亿</title>
-        <link>https://www.ithome.com/1/040/987.htm</link>
-        <guid isPermaLink="false">398eaa659b16cca402e4a8dd1a1ce016887f168c144fc4af5122182240891b2d</guid>
-        <pubDate>Sat, 12 Dec 2026 09:32:47 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以Axios调查核实特朗普‘赚100亿’说法，揭示实际到账仅25亿、剩余分期，并厘清该费用与儿童隐私和解金性质不同，事实密度高，具纠偏价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p>IT之家 12 月 12 日消息，据美国媒体 Axios 当地时间 12 月 10 日报道，美国总统唐纳德 · 特朗普周一表示，他通过促成 TikTok 美国业务交易，为美国赚取了 100 亿美元<span class="exch-money-value ">（IT之家注：现汇率约合 669.2 亿元人民币）</span>。</p><p>但实际上，多位知情人士透露，参与交易的投资者目前仅向美国财政部支付了 25 亿美元<span class="exch-money-value ">（现汇率约合 167.3 亿元人民币）</span>，剩余 75 亿美元<span class="exch-money-value ">（现汇率约合 501.9 亿元人民币）</span>预计将在未来三年内分期支付。</p><p>当地时间 12 月 7 日周一，特朗普出席肯尼迪中心荣誉奖活动时被问及白宫动用 TikTok 儿童隐私诉讼和解金为华盛顿建设项目提供资金一事，他回答称自己通过撮合 TikTok 交易为美国赚了 100 亿美元，称自己有权将相关资金用于改善美国基础设施。</p><p>Axios 在报道中指出，特朗普所提及的 100 亿美元与 TikTok 儿童隐私诉讼和解金是两笔性质完全不同的资金。这笔钱是甲骨文、银湖资本等投资者为获得 TikTok 美国业务控制权，而向美国财政部支付的一笔特殊费用。</p><p>据多位知情人士透露，投资者集团已于今年 1 月下旬向美国财政部汇款 25 亿美元，剩余 75 亿美元预计将通过后续分期付款完成，整个支付过程预计持续三年。该交易涉及的投资者包括甲骨文、银湖资本以及阿联酋投资机构 MGX 等。</p><p>Axios 称，这笔 100 亿美元并非由 TikTok 美国业务本身或字节跳动支付，而是由参与交易的投资者集团承担。美国政府此前也没有公开确认这笔费用的具体金额。</p><p>目前，这笔资金已经及未来将如何使用仍不明确。Axios 表示，该媒体就资金用途向美国财政部、白宫和司法部询问时，各部门相互转介，最终未能获得明确答复。</p><p><strong>相关阅读：</strong></p><ul class="small-size list-paddingleft-2"><li><p>《<a href="https://www.ithome.com/0/988/634.htm" target="_blank">封禁 3 年后迎来转折：美国政府设备重新允许使用 TikTok</a>》</p></li><li><p>《<a href="https://www.ithome.com/0/932/331.htm" target="_blank">美国人越来越爱看短剧，字节跳动 TikTok 被曝开启自制短剧业务</a>》</p></li><li><p>《<a href="https://www.ithome.com/0/915/652.htm" target="_blank">TikTok“美国方案”官宣：成立数据安全合资公司，字节保留算法知识产权</a>》</p></li><li><p>《<a href="https://www.ithome.com/0/906/156.htm" target="_blank">TikTok 内部信曝美国方案：字节跳动仍保留电商、广告业务，新合资公司仅负责数据安全</a>》</p></li><li><p>《<a href="https://www.ithome.com/0/884/482.htm" target="_blank">一半以上人都在刷：TikTok 美国移动月活用户数超 1.83 亿，领先 Facebook 和 Instagram</a>》</p></li></ul>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化</title>
-        <link>https://www.ithome.com/1/040/991.htm</link>
-        <guid isPermaLink="false">63bbefb82cc74b36e96117650300214dbacd157433e2623f8d387fc3b021cc12</guid>
-        <pubDate>Sat, 12 Dec 2026 09:53:33 +0000</pubDate>
-        <author>未知作者</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：披露Meta与英伟达联合优化TorchTitan训练栈的实测数据：64 GPU机架、8160亿参数MoE模型，软件优化贡献2倍加速，硬件升级再贡献2倍，对大规模训练性能调优有参考价值。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p>IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。</p><p style="text-align: center;"><img alt="图片 3" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/b6d32540-76d4-431b-8597-6b01cf0bb6b2.png" /></p><p>团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到了如下的测试数据。</p><p style="text-align: center;"><img alt="图片 2" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/5b639e79-3b6d-4262-a52d-3c6c7d8816de.jpg" /></p><p style="text-align: center;"><img alt="图片 1" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/401e171e-a631-4ead-b959-c4f4dc271fd8.jpg" /></p><p>Meta 与英伟达先在 GB300 硬件上的初始 MXFP8 基线做软件协同优化，就在原设备上获得了翻倍的吞吐量，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 5166 个 token，在 BF16 测试中测得每 GPU 每秒 3869 个 token；此后又在 Vera Rubin NVL72 上做进一步优化，最终让吞吐量再次翻倍，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 9754 token，在 BF16 测试中测得每 GPU 每秒 6450 个 token。这些仍然是早期数据，他们此后将继续进行优化。</p><p>此外，团队还展示了 Dist-MoE 的微基准测试，证明 Vera Rubin 在计算、内存和通信方面优于 GB300。团队使用专家宽度 6,144・平衡路由・每 GPU 2,048 个 token 为测试基准，结果如下：</p><p style="text-align: center;"><img alt="图片 5" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/888c74d8-3f00-4ef6-9e6b-7f160a7ed481.png" /></p><figcaption>训练基准（NVL72 上 64 个 GPU）</figcaption><p style="text-align: center;"><img alt="图片 6" class="nowebp" src="https://img.ithome.com/newsuploadfiles/2026/12/1c17ae51-0dbc-4395-b715-3e36e2de29ba.png" /></p><figcaption>推理基准（NVL72 上 16 GPU）</figcaption><p>NVIDIA GB300 NVL72 和 Vera Rubin NVL72 均针对混合专家模型设计。它们将快速低精度计算与高带宽 NVLink 连接相结合，而这正好是混合专家模型训练最需要的东西：前者为每个 token 所选专家提供高效计算，后者驱动 token 在分布于不同 GPU 上的专家之间快速移动。而 Vera Rubin NVL72 的 NVLink 6 的全对全带宽与 NVLink-C2C 的 CPU-GPU 高带宽链路则成为了 TorchTitan 优化利用的硬件特性。</p><p>TorchTitan 针对上述的硬件特性，对 Muse Spark Open 的训练进行了协同优化：</p><ul class=" list-paddingleft-2"><li><p>其一，利用参数分片，让每张卡只存一部分权重，上下文并行把长序列切开分给多卡，专家并行把 64 张卡分配给不同的专家子网络；</p></li><li><p>其二，优化混合专家架构中的动态路由，token 得以迅速且准确地定位自己该去的专家，无丢弃无等空位，通信与计算由同一个核完成；</p></li><li><p>其三，把前向的中间结果与优化器状态挪到 CPU 内存，而不是只留在显存中，靠 NVLink-C2C 这条 CPU 与 GPU 间的高带宽通道来通信，这让单机架塞入 8160 亿参数成为了可能。</p></li></ul><p>上述 PyTorch 与 TorchTitan 的改动已经合入上游，IT之家附上官方的 Muse Spark Open 816B 基准配方（BF16 与 MXFP8，均为 64 卡 Vera Rubin），以及发布说明链接如下：<br /><span class="link-text-start-with-http">https://github.com/pytorch/torchtitan/pull/6346</span>。</p><p>将来，团队将持续在 Vera Rubin 上扩展 TorchTitan 技术栈，加入可端到端提升大规模训练效率的功能：异步检查点、内核优化，在 MXFP8 注意力训练中保持严格因果性。而在文章发布的同时，团队已经实现了一个保持严格因果性的 MXFP8 核，取得了一定进展。</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[8.2分] 抖音的续约率，留住客户却不加分</title>
-        <link>https://www.huxiu.com/article/4912978.html?f=rss</link>
-        <guid isPermaLink="false">ac99462f4307bc73653b8ad83c54d819c414b670719d93890bc6f97d9216d908</guid>
-        <pubDate>Sat, 12 Dec 2026 16:00:38 +0800</pubDate>
-        <author>李爱中</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：8.2 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：文章深入拆解抖音电商服务商新规，指出T+30续约率的分母是已解约商家，实际衡量的是流失后回流，而非留存；并系统分析规则咬合与筛选效应，提供超越常规解读的增量洞察。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s/gtcyIXf0wLxfVqf4pMO3rw" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 爱中 谭 </span></a><span class="text-remarks">，作者：李爱中ivan｜泇鸣</span></p><p><br /></p><p>12月8日，抖音电商修订了一份关于运营类服务商的规则，给申请结算金额分成能力的服务商加了一道新门槛：过去6个月的T+30续约率，要高于平台当期要求。</p><p><br /></p><p>消息出来后，大部分研究的说法几乎是一个模子：“平台开始看服务商的持续服务能力”“续约率成了新的入场券”。也有写得更直接的：它衡量的不是服务商能接多少客户，而是客户愿不愿留下来。</p><p><br /></p><p>这些解读都对，但都漏了一个动作：没人去翻这把尺的分母。抖音在规则原文里把T+30写得清清楚楚。据规则原文，它是“商家解约后30天内再次与服务商达成合作”的比例。分母是已经解约的商家，分子是回头的人。它量的不是“留下来”，是“走了又回来”。</p><p><br /></p><p>一把尺要看清四处：它的分母是谁，它旁边有没有更直接的尺，它和规则里别的条款是不是咬合，这道门槛会把谁筛出去。四处翻完，尺子量的是什么，基本就藏不住了。</p><p><br /></p><p class="text-big-title" label="大标题">一、这是今年第二次收紧</p><p><br /></p><p>先把这次改了什么摆清楚。</p><p><br /></p><p>抖音电商在12月8日修订的是《【运营类服务商】结算金额分成能力（CPS）管理规则》。CPS是商家按订单结算货款、向服务商支付服务费的一种模式。分成比例由双方约定，在0到80%之间，服务费在商家货款结算后的第15天，自动划到服务商账户。</p><p><br /></p><p>这次修订动了四处：分成范围、分成方式授权、准入条件、能力关闭条件。对准入的改动最实。新增两条：入驻平台要超过365天，申请当期过去6个月的T+30续约率要高于平台当期要求。</p><p><br /></p><p>把现在这一版的准入条件列全，一共六条：当季和上一季都有银牌及以上牌级；团队不少于30位运营人员、独立经营的直播间不少于3个；在10万元运营类类目保证金之外，再缴50万元CPS功能保证金；过去12个自然月无违规，近3个月客诉少于2件；入驻超过365天；T+30续约率达标。</p><p><br /></p><p>对照今年4月那版公示，能看出改的方向。4月版的团队门槛是20位运营人员，这一版是30位，抬了五成。4月版的条件四写的是“近两个季度累计的违规积分少于60分”，这一版换成“过去12个自然月无违规、近3个月客诉少于2件”。规模抬了一档，质量那条从积分制改成了数件数。</p><p><br /></p><p>目前能查到的研究，大部分停在同一层，口径也高度一致：亿邦动力、甩手网、腾讯新闻、网易电商周报、速发稿，说的都是平台不再只看基础资质，开始看“持续服务能力”和“商家复签表现”。</p><p><br /></p><p>这不是错的。但如果到此为止，就只是把平台的话复述了一遍。真正值得看的，是第六条的尺怎么造的。</p><p><br /></p><p class="text-big-title" label="大标题">二、这把尺的分母，是已经走掉的商家</p><p><br /></p><p>先看分母。</p><p><br /></p><p>抖音在规则原文里给了定义：服务商发起申请当期过去6个月，T+30续约率＝商家解约后30天内再次与服务商达成合作的比例，须高于平台当期要求。具体要求及调整，以《结算金额分成能力操作手册》为准。</p><p><br /></p><p>把这句话拆开，分母和分子就露出来了。分母是过去6个月里已经跟这个服务商解约的商家；分子是这些解约商家里，30天内又跟同一家服务商签约的。</p><p><br /></p><p>它跟通常说的“续约率”不是一回事。常规续约率的分母是到期合同，量的是“留下”；T+30的分母是已经走掉的商家，量的是“召回”。</p><p><br /></p><p>一家服务商可以有很低的T+30，因为它服务的商家很少解约，几乎不产生分母。分母为零或者极小时整体怎么计分，规则没写；能确定的是，留住客户这件事不进分子，分子只收解约后30天内重新合作的商家。另一家可以有很高的T+30，因为商家频繁解约、又频繁被它签回来。这两种服务，谁更好？这把尺回答不了。它只回答一件事：回头的人记分，没走的人不计分。</p><p><br /></p><p>速发稿的解读是“量的不是接单量，是客户愿不愿留下来”。这是目前所有公开分析里最接近的一句，但停在“留客”两个字上：分母是已经解约的商家，它连“留下来”都没量到。</p><p><br /></p><p>名字叫“续约率”，量的动作却是“解约后回流”。</p><p><br /></p><p class="text-big-title" label="大标题">三、规则里还写着一把更直接的尺</p><p><br /></p><p>如果平台想知道一家服务商服务好不好，有没有更直接的办法？</p><p><br /></p><p>有。就在同一份规则里，准入条件四写着：过去12个自然月无违规，近3个月客诉数量少于2件，申请时没有未完结的客诉或投诉举报事项。</p><p><br /></p><p>这条今年改过一次。4月那版公示写的是“近两个季度累计的违规积分少于60分”；12月这版换成数客诉件数，窗口拉到12个月。从积分到件数，平台把“质量”交给了一个可以直接数的东西。</p><p><br /></p><p>客诉数量是一把直接的质量尺。一个服务商三个月里被投诉少于两件，说明它的服务在客户那里过得去。这比任何间接指标都更贴近“服务好不好”这件事本身。</p><p><br /></p><p>那么问题来了：既然规则里已经有客诉这把直接尺，为什么还要再加一把T+30？</p><p><br /></p><p>两种信号不是一回事。客诉低，说明留下来的客户没意见；T+30高，说明走掉的客户又回来了。前者量现在的体验，后者量把流失客户请回来的能力。一个服务商可以客诉很少、解约的客户却再也不回头，服务没问题，只是客户换个服务商照样能活；另一个客诉略多、解约客户30天内大批回来，未必是服务更好，可能只是更擅长把人签回来。</p><p><br /></p><p>这把尺补的不是客诉的空白。它补的是另一件事：这个服务商有没有能力，把已经失去的商家重新拉回来。</p><p><br /></p><p>这本身不是坏事。平台关心流失后的回流，有它的道理。问题是，当解读都把T+30翻译成“服务质量”时，这把量召回的尺被当成了量质量的尺。尺子和它声称量的东西，错开了。</p><p><br /></p><p class="text-big-title" label="大标题">四、同一份规则里，还写着一个“解绑再重绑”的动作</p><p><br /></p><p>规则第三章第2条讲合作商家数量与合作周期。平台对开通CPS能力的服务商，设了“通过CPS能力绑定合作的商家数量”和“通过CPS绑定合作的周期”两个上限，具体数字以操作手册为准，公开页没给。</p><p><br /></p><p>超限了怎么办？规则原文写的是：对不符合商家数量和合作周期要求的服务商，平台督促其进行包括但不限于“主动解除CPS绑定合作”“重新绑定合作”等调整。拒不配合调整的，为保障商家资金安全，平台有权关闭其结算金额分成能力、冻结其分成佣金和保证金账户。</p><p><br /></p><p>这是一句讲合规调整的话，但它给出的动作很具体：先解除，再绑定。</p><p><br /></p><p>把它和准入条件六并排放。T+30的分母是解约，分子是30天内重新合作。规则在第三章要求服务商做的那个调整，正好是准入条件六要计分的那个动作。</p><p><br /></p><p>两条规则各管各的：一条管绑定的商家数量和合作时长，一条管准入门槛。它们在同一个动作上会合，解绑，再绑回来。</p><p><br /></p><p>规则没有让谁为了分数去解绑重绑，也不该这么读。另一面是：在这套规则里，“解约再签”不是一个要回避的异常。它同时是合规调整的推荐动作，和考核指标的计分对象。一个动作被写进两处，一处当管理办法，一处当加分项。</p><p><br /></p><p class="text-big-title" label="大标题">五、这把尺奖励什么，不奖励什么</p><p><br /></p><p>把准入六条按“能不能靠时间攒出来”分一下，会看出两种东西。</p><p><br /></p><p>牌级、团队、保证金、无违规记录、365天，这几条都靠熬：熬时间、熬规模、熬合规，做得越久越稳。</p><p><br /></p><p>T+30不一样。它不奖励“一直合作”，它奖励“解约之后又回来”。一个服务商把商家服务到从不解约，这一条上既没有分子，也没有分母，拿不到分。另一个服务商换手频繁，但每次都能在30天内把商家签回来，这一条上就有分子。</p><p><br /></p><p>规则没有要求谁去制造解约。但对一个已经交了60万保证金、配了30人团队的服务商来说，激励的方向是清楚的：留下来的客户不产生分数，走掉又回来的客户产生分数。</p><p><br /></p><p>退出的成本，这一版刚刚抬过。60万交进去能退，但要先把所有绑定商家解绑、没有处理中的投诉，才能申请，审核通过后15个自然日才拿得回。一个够不上门槛的服务商，最省事的动作不是退场，是把分数做回来。</p><p><br /></p><p>分数做回来有三条路，来源各不相同。一是服务修复：把服务做好，走掉的愿意回来。二是解绑再签：先解绑，再很快签回来。三是竞争结构效应：服务商什么都不用做，门槛把能选的对象筛得越来越少，商家解约之后没几家可挑，回头的概率本身就被抬高。三条路，一条靠本事，一条靠动作，一条靠结构；尺子分不出这三者的区别，因为分子只看30天内有没有重新合作，不看这30天里发生了什么。</p><p><br /></p><p>边界在这里：没有证据说服务商在走第二条路，那需要后台数据。能说的是，尺子分不出两者，而它旁边那条规则，正好把“解绑再绑”写成了合规动作。</p><p><br /></p><p class="text-big-title" label="大标题">六、最后一道门槛，筛的不是规模，是客户结构</p><p><br /></p><p>把六条准入摊开，实际要过八道关：当季和上一季都有牌级、30位运营人员、3个独立直播间、10万元类目保证金加50万元功能保证金、12个自然月无违规、近3个月客诉少于2件、入驻超过365天，最后是T+30。</p><p><br /></p><p>前七道筛的是同一类东西：规模、合规、在平台上待的时间。小团队、新入场者、有过投诉的，会被这几道拦住。服务商圈子里的解读已经说到了这一层：“30位运营加3个直播间加60万保证金，本身就筛掉了大多数小团队。”</p><p><br /></p><p>第八道不一样。它不筛规模，筛客户结构。</p><p><br /></p><p>一个30人团队、保证金交足、两年无违规、客诉为零的服务商，如果客户都很稳、签了就不换，它在T+30上没有分子可用。反过来，一个客户换手频繁、每次都能快速签回的服务商，这一条上是高分。两道门槛并排，被筛掉的不是小的，是“客户不走”的。</p><p><br /></p><p>门槛的形状决定谁进谁出。这一道门槛的方向，和前面七道不是同一个。</p><p><br /></p><p>成本还会往外落一层。规则允许的调整动作是“主动解除绑定”再“重新绑定”，而重新绑定之后，规则要求服务商在第15天、第30天两次提醒商家查询分佣账单，确认服务效果和分成比例。一次解绑再绑，商家要重新授权、重新确认比例、重新留痕；平台对绑定数量和周期本来就有上限，超限就要调。这些动作的摩擦，最后落在商家的工作量上。</p><p><br /></p><p class="text-big-title" label="大标题">七、平台说，这是为了商家的资金安全</p><p><br /></p><p>站在平台一边，这同一组规则事实还有另一种读法：门槛是在保护商家，不是在筛什么召回能力。这套说法有它的完整逻辑。</p><p><br /></p><p>规则原文在讲能力关闭时写着：“为保障商家资金安全，平台有权关闭其结算金额分成能力、冻结其分成佣金/保证金账户、解除其与商家的结算金额分成绑定关系。”在平台看来，收紧准入、设置续约率门槛，是为了把不靠谱的服务商挡在门外，保护商家不被坑。这个立场站得住：CPS模式下服务商直接从商家货款里抽成，服务商靠不靠谱，直接关系商家钱袋子。</p><p><br /></p><p>平台还有一层理由：准入条件四的客诉门槛和T+30门槛是互补的。客诉管“别出事”，续约率管“能长久”，两把尺一起用，比单看一把稳妥。</p><p><br /></p><p>这套说法能解释平台为什么加门槛，但解释不了为什么把T+30叫作“服务质量”的尺。客诉量已经是直接的质量信号了；T+30额外量的，是解约后的回流。这两件事，平台的规则文本自己就分得很开。把一把量召回的尺，解读成一把量质量的尺，是解读的人替平台说了一句平台没说的话。</p><p><br /></p><p>平台完全可以把话挑明：要筛的就是召回能力。那是一句清楚的话。但一旦它被称为“持续服务能力”，读者就以为这是质量的又一个证明，而它其实不是。</p><p><br /></p><p class="text-big-title" label="大标题">八、同一个记号，另一家平台用在别处</p><p><br /></p><p>“T+30”不是抖音独有的写法。快手珠宝玉石行业的服务商规范里，T+30是新商支付GMV的核算窗口，30天内成交算不算数，量的是钱；快手的服务商评级里，留存另有指标，叫“新商留存”，量引进来的新商有没有留下，季度考核完成率低于60%，服务商会被清退。</p><p><br /></p><p>同一家平台，T+30用来算钱，留存换个名字量。抖音这一版，把“解约后30天内再合作”叫作“续约率”，T+30既是结算期限，又成了指标名。三处三义：算钱的窗口、算人的比例、一个被改过名的比例。</p><p><br /></p><p>名字决定读者怎么读数字。叫“续约率”，读成留客；叫“新商留存”，读成留下；叫“T+30支付GMV”，知道那是钱。抖音选了第一个，而它量的动作，离“留下”最远。</p><p><br /></p><p class="text-big-title" label="大标题">九、下次看到一个考核指标，先问四件事</p><p><br /></p><p>这套看法不只对抖音这一条规则有用。任何平台、任何机构推出一个新考核指标，都可以按同样的顺序读一遍。</p><p><br /></p><p>第一件，拆分母。别先看数字高不高，先看这个比例是拿谁做分母。分母是到期合同，量的是留下；分母是解约商家，量的是回头。分母一换，同一个数字说的是完全不同的事。看到“XX率”，先问一句“谁作分母”，多数误读到这里就能拦住。</p><p><br /></p><p>第二件，辨信号。看这个指标和旁边那些更直接的指标是不是一回事。这家平台已经有客诉量在量服务质量了，又加一个T+30，说明它要补的是另一个维度，这里补的是召回。弄明白一个指标“额外”抓的是什么，才知道它到底在奖励什么行为。</p><p><br /></p><p>第三件，查咬合。把新指标放回整份规则里，看同一个动作有没有在别处出现过。T+30要的动作是解绑再绑，规则第三章管超限调整，给的也是解绑再绑。一处当管理办法，一处当加分项，指标就不是悬空的，它长在一套规则里。</p><p><br /></p><p>第四件，看谁被筛掉。门槛不只筛掉不合格的，也会筛掉某个形状的服务商。前七道筛规模，第八道筛客户结构：被筛掉的是客户不走的那批，小团队倒在更前面。</p><p><br /></p><p>回到T+30这把尺。它是不是一把坏尺？未必。召回能力本来就是代运营行业里真实存在的一件事，值得被衡量。问题在于，当它被叫作“续约率”、被读成“服务质量”时，很少有人去翻它的分母。而分母一翻开，事情就变了：它量的不是留客，是回头；它奖励的不是留住，是找回。</p><p><br /></p><p>接下来一个季度，有三件事会让这个判断更清楚。第一件，看抖音会不会公开T+30的后台口径：如果回流率和客诉率、服务评分基本不相关，说明这把尺量的确实不是质量；如果显著正相关，那它抓的就是质量，这个判断要收回来。第二件，看规则生效后服务商的客诉和回流怎么走：如果门槛收紧后回流率整体抬高、而客诉没降，那“门槛制造回流”就更站得住。第三件，看有没有服务商把T+30写进对商家的报价或话术里。一旦它开始影响交易，就不只是一把考核尺，而是一把定价尺了。这三件事都不需要等待内部数据，公开渠道能跟。</p><p><br /></p><p>下次再看到平台宣布新增了一个考核指标，先别急着问它多高算好。先问四句：分母是谁，它和旁边的信号是不是一回事，规则里有没有同一个动作写着两遍，这道门槛会把谁筛出去。四句问完，一把尺到底量什么，基本就藏不住了。</p><p><br /></p><p>数据口径</p><p><br /></p><p>T+30的分母为近6个月内与服务商解约的商家，分子为其中解约后30天内再次与同一服务商合作的商家；门槛线“高于平台当期要求”，具体数字以《结算金额分成能力操作手册》为准，公开页面未给出。准入共六条：牌级（当季与上一季）、30位运营人员与3个独立直播间、10万元类目保证金加50万元功能保证金、12个月无违规与近3个月客诉少于2件、入驻超过365天、T+30达标。版本对照取自2026年4月14日公示通知（团队20位、近两个季度违规积分少于60分）与2026年12月8日生效版。分成比例0至80%，服务费在商家货款结算后第15天划付。T+30与客诉、服务评分的相关性目前无公开后台数据，这里对“门槛放大回流”只作机制判断，不作幅度推断。若分母为零或极小（服务期内几乎没有商家解约），按记零、不计入还是视为达标处理，公开规则未说明；这是判断成立与否的关键未知项，也是平台最该补一句的地方。</p><p><br /></p><p>参考资料</p><p><br /></p><p>[1]抖音电商学习中心《【运营类服务商】结算金额分成能力（CPS）管理规则》，2026-12-08修订版https://school.jinritemai.com/doudian/web/article/aJetK9ZH8o3g</p><p><br /></p><p>[2]抖音电商学习中心《关于修订〈【运营类服务商】结算金额分成能力（CPS）管理规则〉的公示通知》，2026-04-14 https://school.jinritemai.com/doudian/web/article/aJi1HiqEgnaW</p><p><br /></p><p>[3]亿邦动力《抖音CPS续约率设卡海外仓配商责任扩围｜邦小白日报》，2026-12-08 https://www.ebrun.com/20261208/728075.shtml</p><p><br /></p><p>[4]甩手网《抖音收紧运营服务商CPS准入与分成规则》，2026-12-08 https://www.shuaishou.com/school/infos86764.html</p><p><br /></p><p>[5]腾讯新闻《抖音收紧CPS准入门槛：服务商续约率也要达标》，2026-12-08 https://news.qq.com/rain/a/20261208A0B4ZR00</p><p><br /></p><p>[6]速发稿《抖音收紧CPS分成：抽佣只认两种，服务商续约率也要达标》，2026-12-08 https://sufagao.com/news/576</p><p><br /></p><p>[7]网易《全球电商第46周洞察（12.7-12.11）》，2026-12-11 https://www.163.com/dy/article/LDT0A05U05566WSJ.html</p><p><br /></p><p>[8]快手电商《26年珠宝玉石服务商管理规范》https://www.kwaixiaodian.com/mcn/announcement?id=102&amp;menuId=3</p><p><br /></p><p>[9]快手电商《快手电商服务商评级体系说明》https://www.kwaixiaodian.com/mcn/announcement?menuId=-1&amp;id=91</p>
-        </div>
-        ]]></description>
-    </item>
-    <item>
-        <title>[7.8分] 商业航天热，在珠海航展有了直观体现</title>
-        <link>https://www.huxiu.com/article/4912983.html?f=rss</link>
-        <guid isPermaLink="false">8e54faf8f945ba115db5e867ad2f25f8196452c2568aa4494e663e3af7f40b0d</guid>
-        <pubDate>Sat, 12 Dec 2026 16:35:46 +0800</pubDate>
-        <author>甲子光年</author>
-        <description><![CDATA[
-        <div style="background-color: #f1f5f9; border-left: 4px solid #2563eb; padding: 12px 16px; margin-bottom: 16px; border-radius: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 15px; margin-bottom: 6px;">
-                🎯 AI 深度评级：7.8 / 10.0
-            </div>
-            <div style="color: #334155; font-size: 14px; line-height: 1.6;">
-                <b>【精选推荐】</b>：以珠海航展商业航天首次独立成片为切口，梳理可重复使用火箭首飞时间表集中2026-2027、卫星企业业务重心转移等产业信号，提供一线观察增量事实。
-            </div>
-        </div>
-        <hr style="border: none; border-top: 1px dashed #cbd5e1; margin: 18px 0;" />
-        <div>
-            <p><span class="text-remarks" label="备注">本文来自微信公众号：</span><a href="https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&amp;mid=2247561240&amp;idx=1&amp;sn=9679c0d2b5f6362acdb52636d9f72ef1&amp;chksm=ff2a30a39472d941a984d2c187476a44c56044f1a23092b31e324ecc361bdd088113adb15e74#rd" rel="nofollow" style="text-decoration: none;" target="_blank"><span class="text-remarks"> 甲子光年 </span></a><span class="text-remarks">，作者：张麟，编辑：刘景丰，原文标题：《商业航天热，在珠海航展有了直观体现｜甲子光年》</span></p><p><br /></p><p>看不见的地方更值得关注。</p><p><br /></p><p>12月的珠海，阴天下雨，天气闷热，很多飞行表演被迫中断，但即便如此，观众们依然热情。</p><p><br /></p><p>2026年12月7日~13日，第十六届珠海航展（中国国际航空航天博览会）在珠海举办。任何一届航展上，飞行表演都是最吸引人们注意的活动，但对参展商来说，他们更在乎有没有潜在客户与合作伙伴在自己的展位前停留。</p><p><br /></p><p>就参展商的数量和占地面积来看，本届航展规模非常大，45万平方米的展览空间汇集了47个国家和地区的1022家企业，境外展商比上届翻了一倍。这其中既有让人兴奋的军用装备，也有商用航天和低空经济等民用领域的大量产品。</p><p><br /></p><p>尤其是商业航天产业，今年第一次以独立成片的方式出现在展馆动线中。过去商业火箭和卫星公司大多散落在省市展团的格子里，蹭一块展板、摆一个缩比模型，不仔细寻找的话普通观众甚至很容易将这些公司忽略。</p><p><br /></p><p>然而今年展馆里，火箭企业带来的主力展品几乎都是可重复使用型号，这些火箭的首飞时间表集中压在2026年底至2027年；此外，卫星企业也从过去主打通信、遥感变成今年炙手可热的太空算力和自主智能；当然也有一些服务商，卖的是太空交通管理和在轨保险。</p><p><br /></p><p>eVTOL同样有明显的变化：大客舱、长航程、混动系统的设计开始成为主流，之前那种一块电池、飞二三十公里的小飞机，退到了聚光灯的边缘。</p><p><br /></p><p>展位独立了、飞机变大了，这是令很多相关产业人士都欣喜的，但情绪背后，民用航空航天产品的经济账还得继续算下去。</p><p><br /></p><p class="text-big-title" label="大标题">1.商业航天，有了自己的展位</p><p><br /></p><p>今年，商业航天在11号展馆第一次获得了“独立”。</p><p><br /></p><p>西安中科西光航天科技集团有限公司（以下简称“中科西光”）副总经理雷腾告诉「甲子光年」：“今年我们有了自己的展位，虽然比较小但也很珍贵，而且今年商业航天在珠海航展上有了自己的分论坛，能看到这个行业受到了重视。”</p><p><br /></p><p>从近年行业变化看，2026是名副其实对的商业航天“大年”：</p><p><br /></p><p>一方面，商业航天产业规模突破新高。中国电子信息产业发展研究院、赛迪智库和泰伯智库等机构的研究报告显示，中国2020年商业航天产业规模首次突破1万亿元，2024年达到2.3万亿元，复合增长率约22%；2026年预计突破3.5万亿元；</p><p><br /></p><p>另一方面，可回收火箭从“验证”走到“跑通闭环”，发射量与组网节奏也创下创历史新高。2026年7月和8月，长征十号乙和蓝箭朱雀三号遥二分别完成一子级海上网系回收、一子级着陆腿方式陆地回收，中国商业航天正从技术验证跨入工程化复用新阶段；与此同时，2026年前9个月，我国航天发射达70次（2025年同期为59次），其中民商火箭完成16次。</p><p><br /></p><p>但需要注意的是，“大年”是产业叙事，不等于商业航天的商业突破。上文提到的产业规模，是“星、箭、场、测、用”全链条加上导航、遥感、通信等下游应用之后的整体规模，具体的卫星制造和商业火箭发射领域，其市场体量和增速都要明显收窄。</p><p><br /></p><p>赛迪论坛上披露的“核心产业规模”口径显示，2025年我国商业航天核心产业规模为1.01万亿元，同比增长仅近7%，远低于广义口径20%以上的增速。</p><p><br /></p><p>也就是说，在这个口径里，真正对应“火箭造出来、卫星打上去”的制造与发射环节，规模比不算大，大盘子的主体仍然是下游的导航和通信服务。</p><p><br /></p><p>造成这种反差感的原因有很多。首先准入端正在收紧，商业航天市场准入条件进一步明确，对研制、发射、测运控等环节实施分类管理，企业方面的反馈是“明确准入有助于稳定预期”，但跨部门审批的衔接效率仍是实际操作中的关注重点。</p><p><br /></p><p>火箭也是如此，蓝箭航天的朱雀三号在2026年8月完成入轨级子级地面回收闭环，回收状态近地轨道运力18.3吨。当回收复用从“加分项”变成头部企业已经交出的答卷，后来者靠一款仅仅“能入轨”的火箭拿到入场券的窗口正在关闭。</p><p><br /></p><p>对比前几年大干快上的发展节奏，现在商业航天市场已经冷静了许多。</p><p><br /></p><p>另一方面，能上天的卫星和火箭其实并不稀缺，但无论是哪一方，都尚未完成全面的且成熟的商业化。简单来说，火箭需要长期、稳定、高频地可回收；卫星需要长时间在轨并在应用端产生真实地商业价值，单纯的“上天”意义不大。</p><p><br /></p><p>比如中科西光，这家公司在轨卫星突破12颗，在本届航展上，其发布了两款软件产品——“西光光谱地球平台V1.0”和“西光地球移动APP”，而不是继续发布新的卫星，为的是把公司的战略重心从“造出来”往“用起来”挪。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-12/565ca681-3089-4dbf-b3b8-69e6a9c2100b.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">中科西光展位，图片来源：中科西光官方</p><p><br /></p><p>珠海航展上，商业航天的独立展位证明这个行业长大了，但长大和长壮之间，还隔着一道“造出来服务谁”的窄门。</p><p><br /></p><p class="text-big-title" label="大标题">2.小飞机退场，大飞机+混动成趋势</p><p><br /></p><p>低空经济展区的热度是另一回事。「甲子光年」在现场最明显的感受，是eVTOL变大了。</p><p><br /></p><p>如果把今年展馆里叫得上名字的eVTOL旗舰机型列一张表，会看到一种默契的设计语言：六座以上，混动或增程，航程五百公里起步。</p><p><br /></p><p>比如峰飞航空在本届航展首发的V5000“天际龙”，最大起飞重量5.7吨，除一名飞行员外可搭载九名乘客，客舱过道高1.85米，前后行李舱合计1200升，定位“低空公务机”，纯电版航程250公里，混动版1500公里。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-12/8d0ed8a4-7c0a-4e7d-91ab-b94ecffc0baa.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">峰飞航空V5000“天际龙”，图片来源：甲子光年拍摄</p><p><br /></p><p>追梦空天DF3000“游龙”以3吨级混动倾转构型出现，2026年5月完成混动模式首飞，最大设计航程1000公里。</p><p><br /></p><p>除此之外，混动构型还从eVTOL延伸到了传统的高空公务机或支线客机上。比如北京通飞，这家仅成立8个月的公司，在珠海航展上推出了Belyn100飞机的全尺寸模型，其定位为6至12座新能源公务机，最大航程3500公里，巡航速度840公里/小时，采用并联混合动力路线。</p><p><br /></p><p class="img-center-box"><img src="https://img.huxiucdn.com/article/content/26-12-12/3158561b-47ff-449f-99a3-2569c9fa4a91.png?imageView2/2/w/1000/format/png/interlace/1/q/85" /></p><p class="text-img-note" label="图片备注">北京通飞Belyn100飞机全尺寸模型，图片来源：甲子光年拍摄</p><p><br /></p><p>其工程师告诉「甲子光年」：“飞机滑行时，发动机叶片由电机驱动，发动机不启动，不发生燃料燃烧；起飞的时候电动机和发动机一起驱动叶轮，到了高空巡航时，飞机可以把电机关掉，让发动机按最优点工作。”</p><p><br /></p><p>据研制团队初步测算，飞行1000公里有望节油10%到15%，远期目标更高。</p><p><br /></p><p>从市场关注度来看，eVTOL的产业热潮似乎早已经过去。全球eVTOL私募融资在2021年达到顶峰，规模突破数十亿美元，催生了从Joby、Archer到Lilium、Volocopter的全阵营竞争。国内口径稍有滞后，2022年低空经济领域融资33起、金额121.9亿元，创下历史峰值。</p><p><br /></p><p>二级市场上，亿航智能的股价在2021年初一度冲至129美元以上，是那一轮热度的极端样本。</p><p><br /></p><p>但在此后，全球范围内的eVTOL资本狂欢开始变得冷静，虽然一些明星公司仍能保持一定的行业热度，但“普涨”的时代结束了。</p><p><br /></p><p>因此，现阶段eVTOL产业出现的“大飞机+混动”的产品趋势，才变得更值得分析。</p><p><br /></p><p>从产品本身来看，两座和四座纯电eVTOL已经退到了行业视线边缘，原因之一是运行许可的尺度。峰飞航空对「甲子光年」表示，两座的eVTOL即使部分机型已经进入了适航认证阶段，以目前中国对低空飞行器的管控力度来看，允许其大批量、大范围地飞行也不太现实。</p><p><br /></p><p>这个判断的理由，是eVTOL作为一个全新的航空器品类，适航标准的制定比较困难，但大飞机有“双发直升机”标准可供参考，适航认证和航线审批会更加有迹可循。</p><p><br /></p><p>此外，大型货运无人机产业已经开始走向成熟，由货到人的安全升级，要比重新定义一个产品类型的安全标准容易得多。</p><p><br /></p><p>第二个原因，是纯电小飞机的物理性能天花板。一个多旋翼构型的、两座纯电eVTOL，其续航里程一般不超过50公里，滞空时间一般不超过30分钟，这种性能设计决定了其注定只能应用于城市内短途“点对点”接驳和文旅观光。</p><p><br /></p><p>但这类需求的市场规模并不大，高客单价的东西往往会让公司赚不到钱。</p><p><br /></p><p>观察者网在2026年10月份的一篇文章中，援引了相关研究结果表示，通过模型比较纯电与串联混动的动力构型可以发现，在设定的情境下，航线越长、年客运量越高，串联混动成为合适选择的概率越大。</p><p><br /></p><p>尽管更大机型的固定成本和可变运营成本都更高，但在票价按乘客收取的机制下，增加座位数会提升运营利润率，原因在于收入会随载客量线性放大，而部分固定成本被更多座位分摊。</p><p><br /></p><p>大的机舱能够容纳更多乘客，混动系统能让eVTOL飞的更远，而这两者能让公司更容易赚钱。</p><p><br /></p><p>站在珠海航展展出的eVTOL机型中间能够发现，那种“两个人、一块电池、飞二三十公里”的产品，今年不再是定义行业方向的东西了。</p><p><br /></p><p class="text-big-title" label="大标题">3.展会之外</p><p><br /></p><p>12月7日，航展开幕当天，蓝色起源宣布成立26年来的首次外部股权融资，金额超过100亿美元、估值超1400亿美元；它2025年营收约8亿美元、2026年预计14亿美元，按此计算估值约为当年营收的100倍。规划中的两张网，一张是5408颗卫星的TeraWave，一张是51600颗卫星的轨道数据中心。</p><p><br /></p><p>而相比之下，2026年6月，蓝箭航天招股书披露，2023至2025年，公司营业收入分别为395万元、428万元、5210万元，归母净利润分别为-11.88亿元、-8.76亿元和-17.11亿元，累计亏损近38亿元，招股书也承认，报告期内“运载火箭发射服务收入难以覆盖单次飞行任务成本，存在‘亏损合同’情况”。</p><p><br /></p><p>相比估值的落差，国内外商业航天更大的差距在商业能力上。SpaceX、蓝色起源已经形成了稳定的营收能力，而国内商业航天企业还处在收入难以覆盖成本的阶段。一个很重要的原因是，国内商业航天还没形成“自家火箭打自家星座”的闭环，且外部需求端也没有形成大规模付费能力。</p><p><br /></p><p>珠海航展擅长制造可以被拍下来的瞬间。飞行表演、签约数字、首发首秀，都是展台的职责。但室内展馆里真正值得记下的东西，大多发生在镜头之外。</p><p><br /></p><p>这个行业需要回答的题目，正从“能不能造出来”变成“造出来给谁用”，毕竟像马斯克搞出来的那种“火箭+卫星+地面应用”的超级企业组合太少了。</p><p><br /></p><p>eVTOL也有类似的产业逻辑，大飞机和小飞机不是谁要淘汰谁，而是企业身处商业环境和监管节奏之间，需要重新排列自己的产品序列。北京通飞把混动的省油账拆成滑行、起飞、巡航三段的功率分配，这些细节比任何颠覆性叙事都更接近这个行业此刻的真实状态。</p><p><br /></p><p>下一届航展，独立展位或许更多，混动机型的座级或许更大，但衡量这两个行业前进尺度的，仍然在商业场中。</p><p><br /></p><p>（封面图来源：甲子光年拍摄）</p>
         </div>
         ]]></description>
     </item>

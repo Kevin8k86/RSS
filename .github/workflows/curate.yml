@@ -2,16 +2,9 @@ name: RSS AI Curator
 
 on:
   schedule:
-    # 每天一次：避开整点队列拥堵，提前至北京时间凌晨 04:17（UTC 20:17）触发
-    # 即使 GitHub Actions 队列延迟 3~4 小时，仍落在早晨 07:00~08:30 谷时半价时段内
+    # 每天一次：避开整点队列拥堵，北京时间凌晨 04:17（UTC 20:17）触发
     - cron: '17 20 * * *'
   workflow_dispatch: # 支持在 GitHub 页面随时手动点击立即触发
-    inputs:
-      force_run:
-        description: '是否忽略高峰期计费保护强制运行 (Force run during peak hours)'
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: write
@@ -28,23 +21,23 @@ jobs:
         with:
           python-version: '3.12'
 
-      # 缓存 SQLite 数据库，避免每次重新运行时对已处理的文章重复调用 API 消耗 Token
+      # 缓存 SQLite 数据库，避免每次重新运行时对已处理的文章重复评估
       - name: 缓存历史评估数据库
         uses: actions/cache@v4
         with:
           path: data/curator.db
-          key: curator-db-${{ github.run_id }}
+          key: curator-db-v2-${{ github.run_id }}
           restore-keys: |
+            curator-db-v2-
             curator-db-
 
       - name: 安装 Python 依赖
         run: |
           pip install -r requirements.txt
 
-      - name: 执行 AI 质量打分与筛选
+      - name: 执行 Gemini Decision 2 质量筛选
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          FORCE_RUN: ${{ inputs.force_run }}
         run: |
           mkdir -p data dist
           python main.py --run-once --config config.yaml

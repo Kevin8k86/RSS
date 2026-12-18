@@ -1,26 +1,25 @@
-# RSS AI Curator 配置文件
+# RSS AI Curator 配置文件 (Gemini Decision 2 极速高质筛选版)
 
 llm:
   api_key: "YOUR_API_KEY_HERE" # GitHub Actions 中通过 Secrets: LLM_API_KEY 注入
-  base_url: "https://api.deepseek.com"
-  model: "deepseek-chat"
+  base_url: "https://generativelanguage.googleapis.com/v1beta/decisions"
+  model: "gemini-decision-2"
 
 curator:
-  # 严格的主编打分及格线 (1.0 - 10.0 分)
-  score_threshold: 7.5
+  # Gemini Decision 2 校准后的质量及格线 (0.0 - 10.0 分，经实测校准：快讯 < 4.0，深度好文 >= 4.8)
+  score_threshold: 4.8
 
-  # 输出给 ReadYou 的最新精华文章保留条数 (保持 30-50 篇，满足深度精读需求)
+  # 软文/水文/标题党概率拦截上限（超过该概率直接淘汰）
+  fluff_threshold: 0.45
+
+  # 输出给 ReadYou 的最新高质量文章保留条数
   max_output_items: 50
 
   # 每天运行一次时，每个订阅源采集前 12 篇候选新闻（覆盖全天动态）
   max_entries_per_feed: 12
 
-  # 并发评估线程数
-  max_workers: 4
-
-  # 关闭高峰期拦截：避免 GitHub Actions 定时队列延迟撞进高峰时段导致整天漏更；
-  # 配合 curate.yml 提前至凌晨谷时触发，平时仍享谷时半价，偶发延迟也能正常出日报
-  enforce_offpeak: false
+  # 并发评估线程数（Decisions API 约 150ms/篇，6 线程数秒内完成）
+  max_workers: 6
 
 # 订阅源列表：全部严选权威纯中文媒体（涵盖时政、国际、科技、数码、财经、文娱、体育）
 feeds:
@@ -59,8 +58,8 @@ feeds:
     url: "https://feeds.bbci.co.uk/sport/rss.xml"
 
 output:
-  feed_title: "AI 深度精选专栏 (Daily Digest)"
-  feed_description: "大模型严格把关：纯中文深度好文精读 + 置顶全景日报速览"
+  feed_title: "AI 深度精选专栏"
+  feed_description: "Gemini Decision 2 严格把关：只推高质量纯中文好文"
   feed_link: "https://github.com/Kevin8k86/RSS"
   output_file: "dist/feed.xml"
 
